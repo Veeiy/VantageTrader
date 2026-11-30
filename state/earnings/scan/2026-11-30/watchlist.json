@@ -253,5 +253,47 @@
    "account breaker halted (held)",
    "no name passes the numbers: RBRK spread, CPRT no expiry"
   ]
+ },
+ "midday_0946": {
+  "at_utc": "2026-11-30T17:46:18Z",
+  "RBRK": {
+   "spot": 119.02,
+   "prev_close": 112.89,
+   "intraday_pct": 0.0543,
+   "K": 119,
+   "call": {
+    "bid": 7.4,
+    "ask": 8.3,
+    "oi": 4
+   },
+   "put": {
+    "bid": 7.5,
+    "ask": 8.3,
+    "oi": 2
+   },
+   "straddle_mid": 15.75,
+   "straddle_pct": 0.1323,
+   "atm_spread_pct": 0.1079,
+   "n_past_reports": 6,
+   "status": "passes the rule that dropped it this morning (spread 10.8%, was 29%) and has 6 past reports: sent to the analyst (batch B) for history, regime and wings",
+   "note": "a 1.5x fly on a 15.75 straddle is some 24 points wide: far above the 140.07 name ceiling at this account size, so the gate is expected to block it on the name cap as well as the breaker"
+  },
+  "CPRT": {
+   "spot": 32.555,
+   "intraday_pct": -0.0194,
+   "status": "still no 2026-12-04 expiry: dropped"
+  },
+  "macro": {
+   "at_utc": "2026-11-30T17:46:16Z",
+   "SPY": 0.0063,
+   "QQQ": 0.0121,
+   "IWM": 0.0001,
+   "VIX": 22.31,
+   "VIX_prev_close": 23.81,
+   "VIX_change": -0.063,
+   "note": "no veto at 09:46 PT"
+  },
+  "hand_orders_since_0916": "none",
+  "breaker": "halted (held): no opening order whatever the gate prints"
  }
 }
