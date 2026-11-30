@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-30T15:18:02Z",
+ "as_of": "2026-11-30T15:27:48Z",
  "account_value": 466.89,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -3307,5 +3307,33 @@
   "daemon": "account watch started (first of the day)",
   "paper_desk": "started 07:19 PT (the morning run had not started it); file state/earnings/daytrade/2026-11-30/paper_desk.jsonl",
   "pilot": "entry timer runs to 07:27 PT; the BREAKER HOLD is passed to its gate"
+ },
+ "pilot_2026-11-30": {
+  "at_utc": "2026-11-30T15:27:16Z",
+  "gate": "run with the breaker hold input, exit code 3",
+  "decision": "no_trade",
+  "blocked_by": [
+   "circuit_breaker"
+  ],
+  "would_also_block": [],
+  "vix_0725": 23.45,
+  "vix_prev_close": 23.81,
+  "IWM": 272.56,
+  "IWM_prev_close": 273.79,
+  "SPY_pct": 0.0022,
+  "fly_not_taken": {
+   "strikes": [
+    271,
+    273,
+    275
+   ],
+   "credit_mid": 1.15,
+   "credit_natural": 1.13,
+   "max_loss_floor_usd": 87.0,
+   "under_30pct_ceiling_140.07": true
+  },
+  "premium": {},
+  "candidate": "state/earnings/daytrade/2026-11-30/pilot_candidate_0727.json",
+  "note": "the breaker is the only block: every other gate passes. No order placed or reviewed. The desk's IWM fly is the day's paper comparison."
  }
 }
