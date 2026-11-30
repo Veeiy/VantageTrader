@@ -246,8 +246,8 @@
   "tier1_before_next_exit": "none (no FOMC decision, CPI or payrolls between now and Tue 06:45 PT; payrolls are Fri 12/04)",
   "note": "no veto at 06:39 PT"
  },
- "decision_0650": {
-  "at_utc": "2026-11-30T14:50Z",
+ "decision_0641": {
+  "at_utc": "2026-11-30T14:41Z",
   "decision": "no_trade",
   "reasons": [
    "account breaker halted (held)",
