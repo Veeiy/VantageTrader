@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-30T16:16:40Z",
+ "as_of": "2026-11-30T17:16:46Z",
  "account_value": 466.89,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -495,7 +495,7 @@
   "note": "Brad added 800. No new trade: the entry window closed at 12:35 PT and nothing else on the list has edge. The money is the exit cushion."
  },
  "hand_order_watch": {
-  "last_query_utc": "2026-11-30T16:16:40Z",
+  "last_query_utc": "2026-11-30T17:16:30Z",
   "known_hand_order_ids": [
    "6afb68fd-21cf-47fd-a743-31dc2466a80c",
    "6afb6910-9fcc-44e9-8235-050faabbdeac",
@@ -1809,13 +1809,16 @@
   "buying_power": 1894.61
  },
  "daemon": {
-  "started_utc": "2026-11-30T15:18:02Z",
+  "started_utc": "2026-11-30T17:16:46Z",
   "watching": "the account only (hand orders, positions that appear): the account is flat",
   "cycle_seconds": 240,
-  "ends_utc": "2026-11-30T17:25:00Z",
-  "replace": "the 09:15 PT run starts the next one (two hours, P063/P066); the day's watch ends 12:57 PT",
-  "watch_from_utc": "2026-11-30T15:17:00Z",
-  "known_hand_order_ids": "none today"
+  "ends_utc": "2026-11-30T19:22:00Z",
+  "replace": "the 11:15 PT run starts the last one of the day (to 12:57 PT)",
+  "watch_from_utc": "2026-11-30T17:16:00Z",
+  "known_hand_order_ids": "none today",
+  "earlier_today": [
+   "15:18:02Z to 17:25Z (first of the day, ends on its own clock)"
+  ]
  },
  "check_2026-11-20_0554_preopen": {
   "at_utc": "2026-11-20T13:55:33Z",
@@ -3343,5 +3346,14 @@
   "open_orders": "none",
   "daemon": "58 minutes old, running",
   "paper_desk": "running"
+ },
+ "check_2026-11-30_0916_hourly": {
+  "at_utc": "2026-11-30T17:16:46Z",
+  "positions": "flat",
+  "hand_orders_since_0816": "none",
+  "open_orders": "none",
+  "daemon": "replaced at 1h58m (P063); the first one stops on its own at 09:25 PT",
+  "paper_desk": "running",
+  "timers": "none needed: nothing expires today in the account"
  }
 }
