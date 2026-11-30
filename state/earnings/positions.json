@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-30T14:40:31Z",
+ "as_of": "2026-11-30T15:18:02Z",
  "account_value": 466.89,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -495,7 +495,7 @@
   "note": "Brad added 800. No new trade: the entry window closed at 12:35 PT and nothing else on the list has edge. The money is the exit cushion."
  },
  "hand_order_watch": {
-  "last_query_utc": "2026-11-30T14:38:50Z",
+  "last_query_utc": "2026-11-30T15:17:30Z",
   "known_hand_order_ids": [
    "6afb68fd-21cf-47fd-a743-31dc2466a80c",
    "6afb6910-9fcc-44e9-8235-050faabbdeac",
@@ -1809,12 +1809,12 @@
   "buying_power": 1894.61
  },
  "daemon": {
-  "started_utc": "2026-11-27T15:17:15Z",
-  "watching": "the account only (hand orders, positions that appear): nothing of the agent's is open",
+  "started_utc": "2026-11-30T15:18:02Z",
+  "watching": "the account only (hand orders, positions that appear): the account is flat",
   "cycle_seconds": 240,
-  "ends_utc": "2026-11-27T17:57:00Z",
-  "replace": "the only daemon of the day: early close at 10:00 PT, so it ends 09:57 PT and is not replaced (hourly_monitor.md EARLY-CLOSE DAYS, P099)",
-  "watch_from_utc": "2026-11-27T15:16:49Z",
+  "ends_utc": "2026-11-30T17:25:00Z",
+  "replace": "the 09:15 PT run starts the next one (two hours, P063/P066); the day's watch ends 12:57 PT",
+  "watch_from_utc": "2026-11-30T15:17:00Z",
   "known_hand_order_ids": "none today"
  },
  "check_2026-11-20_0554_preopen": {
@@ -3298,5 +3298,14 @@
   "pilot": "timer started for 07:27 PT; under the BREAKER HOLD the gate gets the hold input and no order is placed",
   "scan": "12 scanner rows saved; RBRK (pm) and CPRT (am 12/01) to the analyst for the paper record; VSTS and NIO dropped by the scanner; BMA and SMMT carry scanner dates that are not reports",
   "macro_0639": "SPY +0.44%, QQQ +0.89%, IWM +0.13%, VIX 23.45 (-1.5% from 23.81): no veto"
+ },
+ "check_2026-11-30_0717_hourly": {
+  "at_utc": "2026-11-30T15:18:02Z",
+  "positions": "flat",
+  "hand_orders_since_0638": "none",
+  "open_orders": "none",
+  "daemon": "account watch started (first of the day)",
+  "paper_desk": "started 07:19 PT (the morning run had not started it); file state/earnings/daytrade/2026-11-30/paper_desk.jsonl",
+  "pilot": "entry timer runs to 07:27 PT; the BREAKER HOLD is passed to its gate"
  }
 }
