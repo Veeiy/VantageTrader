@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-30T14:02:01Z",
+ "as_of": "2026-11-30T14:40:31Z",
  "account_value": 466.89,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -495,7 +495,7 @@
   "note": "Brad added 800. No new trade: the entry window closed at 12:35 PT and nothing else on the list has edge. The money is the exit cushion."
  },
  "hand_order_watch": {
-  "last_query_utc": "2026-11-30T14:02:01Z",
+  "last_query_utc": "2026-11-30T14:38:50Z",
   "known_hand_order_ids": [
    "6afb68fd-21cf-47fd-a743-31dc2466a80c",
    "6afb6910-9fcc-44e9-8235-050faabbdeac",
@@ -3281,5 +3281,22 @@
   "breaker": "held by the gates' manual input (see breaker): recording his sale would have cleared the engine's trailing count",
   "to_fix_before_any_reset": "the pilot's probe cap is 150 and the 30% line is 140.07 at this account size: the intraday gate does not apply the ceiling (P103 covered the earnings gate only)",
   "for_the_0636_report": "his ANT sale, the 990 out, the account at 466.89, the breaker hold and why, the caps at this size. No deadline on anything."
+ },
+ "check_2026-11-30_0636_exit": {
+  "at_utc": "2026-11-30T14:40:31Z",
+  "lease": "head (unchanged)",
+  "due_this_morning": "nothing: the account is flat",
+  "positions": "none, options or stock",
+  "hand_orders_since_0602": "none (option and equity orders, updated since 14:02:01Z)",
+  "account": {
+   "value": 466.89,
+   "cash": 466.89,
+   "buying_power": 466.89
+  },
+  "switches": "standby exit switch moved to Tue 12/01 07:25 PT and the plain alert to Tue 12/01 08:00 PT at 06:39 PT (nothing was due)",
+  "alerts": "none to pause or create: no position",
+  "pilot": "timer started for 07:27 PT; under the BREAKER HOLD the gate gets the hold input and no order is placed",
+  "scan": "12 scanner rows saved; RBRK (pm) and CPRT (am 12/01) to the analyst for the paper record; VSTS and NIO dropped by the scanner; BMA and SMMT carry scanner dates that are not reports",
+  "macro_0639": "SPY +0.44%, QQQ +0.89%, IWM +0.13%, VIX 23.45 (-1.5% from 23.81): no veto"
  }
 }

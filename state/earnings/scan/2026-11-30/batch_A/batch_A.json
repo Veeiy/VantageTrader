@@ -1,0 +1,59 @@
+{
+ "batch": "A",
+ "as_of_utc": "2026-11-30T14:40:20Z",
+ "dropped": [
+  {
+   "symbol": "CPRT",
+   "reason": "no_expiry",
+   "timing": "am",
+   "spot": 32.77,
+   "prev_close": 33.2,
+   "intraday_pct": -0.01295,
+   "atm_spread_pct": null,
+   "notes": "chain ab1c58c2-f73a-42c4-9cbb-95be8da5a49c has no 2026-12-04 expiry; nearest is 2026-12-18 (monthly only)"
+  },
+  {
+   "symbol": "RBRK",
+   "reason": "spread",
+   "timing": "pm",
+   "spot": 115.76,
+   "prev_close": 112.89,
+   "intraday_pct": 0.02542,
+   "atm_spread_pct": 0.2895,
+   "K": 116.0,
+   "strike_step": 1.0,
+   "chain_id": "b83fb66d-2b9d-447c-8947-dd8a2b93c67d",
+   "quotes_at_utc": "2026-11-30T14:40:07Z",
+   "call": {
+    "id": "f4e887f3-e98d-4194-a510-774815e0e8aa",
+    "bid": 6.9,
+    "ask": 9.4,
+    "oi": 17,
+    "last_trade_price": null,
+    "updated_at": "2026-11-30T14:40:06Z"
+   },
+   "put": {
+    "id": "3908bce8-73b5-4a26-a8e6-9a2a6fa8b4d1",
+    "bid": 6.1,
+    "ask": 8.0,
+    "oi": 3,
+    "last_trade_price": null,
+    "updated_at": "2026-11-30T14:40:07Z"
+   },
+   "straddle_mid": 15.2,
+   "straddle_pct": 0.1313,
+   "n_past_reports": 6,
+   "past_report_dates": [
+    "2025-06-05",
+    "2025-09-09",
+    "2025-12-04",
+    "2026-03-12",
+    "2026-06-04",
+    "2026-08-27"
+   ],
+   "notes": "early drop at STEP 2d (atm_spread_pct>0.25); no history/wings run, so no 140.07 check. Body OI only 17 call / 3 put. Option quotes return no last_trade_price field. Equity quote at 14:39:57Z (06:40 PT, 10 min after open)."
+  }
+ ],
+ "analyzed": [],
+ "errors": []
+}
