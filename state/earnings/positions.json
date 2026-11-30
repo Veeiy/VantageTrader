@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-30T15:27:48Z",
+ "as_of": "2026-11-30T16:16:40Z",
  "account_value": 466.89,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -495,7 +495,7 @@
   "note": "Brad added 800. No new trade: the entry window closed at 12:35 PT and nothing else on the list has edge. The money is the exit cushion."
  },
  "hand_order_watch": {
-  "last_query_utc": "2026-11-30T15:17:30Z",
+  "last_query_utc": "2026-11-30T16:16:40Z",
   "known_hand_order_ids": [
    "6afb68fd-21cf-47fd-a743-31dc2466a80c",
    "6afb6910-9fcc-44e9-8235-050faabbdeac",
@@ -3335,5 +3335,13 @@
   "premium": {},
   "candidate": "state/earnings/daytrade/2026-11-30/pilot_candidate_0727.json",
   "note": "the breaker is the only block: every other gate passes. No order placed or reviewed. The desk's IWM fly is the day's paper comparison."
+ },
+ "check_2026-11-30_0816_hourly": {
+  "at_utc": "2026-11-30T16:16:40Z",
+  "positions": "flat",
+  "hand_orders_since_0717": "none",
+  "open_orders": "none",
+  "daemon": "58 minutes old, running",
+  "paper_desk": "running"
  }
 }
