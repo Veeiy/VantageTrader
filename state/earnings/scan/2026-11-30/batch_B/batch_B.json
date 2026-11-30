@@ -1,0 +1,100 @@
+{
+ "batch": "B",
+ "as_of_utc": "2026-11-30T17:47:31Z",
+ "quotes_at_utc": "2026-11-30T17:47:16Z-17:47:29Z (equity 17:47:10Z last trade)",
+ "dropped": [],
+ "analyzed": [
+  {
+   "symbol": "RBRK",
+   "timing": "pm",
+   "spot": 119.0575,
+   "prev_close": 112.89,
+   "intraday_pct": 0.05463,
+   "K": 119.0,
+   "strike_step": 1,
+   "call": {
+    "id": "915323e6-b83d-435b-b4bf-2aa41f1d5385",
+    "bid": 7.4,
+    "ask": 8.3,
+    "oi": 4
+   },
+   "put": {
+    "id": "b8b447b1-537a-488f-b132-642139fee6d2",
+    "bid": 7.1,
+    "ask": 8.5,
+    "oi": 2
+   },
+   "straddle_mid": 15.65,
+   "straddle_pct": 0.13145,
+   "atm_spread_pct": 0.14696,
+   "hist_moves": [
+    -0.006696,
+    -0.180508,
+    0.224904,
+    -0.010922,
+    -0.046623,
+    -0.130536
+   ],
+   "avg_hist_move": 0.100031,
+   "median_hist_move": 0.08858,
+   "max_hist_move": 0.224904,
+   "n_hist": 6,
+   "regime_20d": 0.04147,
+   "edge_ratio": 0.8953,
+   "cap_per_contract": 175,
+   "wings": {
+    "call_strike": 134,
+    "put_strike": 104,
+    "call": {
+     "id": "e823fb68-b169-45f9-99e9-93d132436261",
+     "bid": 2.0,
+     "ask": 2.85
+    },
+    "put": {
+     "id": "9ce21297-bfe6-473f-be82-854c8acd09c2",
+     "bid": 2.0,
+     "ask": 2.5
+    },
+    "credit_mid": 10.975,
+    "credit_natural": 9.15,
+    "width": 15.0,
+    "max_loss_mid": 402.5,
+    "max_loss_natural": 585.0,
+    "breakevens": [
+     108.025,
+     129.975
+    ],
+    "tick": "0.05 below 3.00, 0.10 at/above 3.00 (min_ticks)"
+   },
+   "wings_1p5x": {
+    "call_strike": 142,
+    "put_strike": 96,
+    "call": {
+     "id": "9408fc83-cde4-49ed-88b5-1ebf1cc08a14",
+     "bid": 0.9,
+     "ask": 1.25
+    },
+    "put": {
+     "id": "bb051f67-91bf-4057-b1de-b90ec2b52616",
+     "bid": 0.9,
+     "ask": 1.15
+    },
+    "credit_mid": 13.55,
+    "credit_natural": 12.1,
+    "width": 23.0,
+    "max_loss_mid": 945.0,
+    "max_loss_natural": 1090.0,
+    "breakevens": [
+     105.45,
+     132.55
+    ],
+    "tick": "0.05 below 3.00, 0.10 at/above 3.00 (min_ticks)"
+   },
+   "same_fly": false,
+   "past_moves_beyond_breakevens": "3/6",
+   "past_moves_beyond_breakevens_1p5x": "3/6",
+   "notes": "Own quotes show atm_spread_pct 0.147 (not ~0.11 as stated; above 0.12, below 0.25 so no early drop); cap 175 (half-size tier edge 0.895 >0.85, spread >0.12). wings_1p5x 142C/96P (K+/-23.475 -> 142.475/95.525): max_loss_natural 1090.0 > cap 175 and > 140.07 ceiling. Stepped in to floor (0.9x straddle_mid=14.085 -> call >=133.085, put <=104.915): 134C/104P, max_loss_natural 585.0 still > cap 175 and > 140.07: DOES NOT FIT, gate blocks; not narrowed further. The two flies differ. Option quotes all stamped 17:47Z, OI tiny on body (4/2) and wings (0-11). Chain strike step 1 throughout 96-143."
+  }
+ ],
+ "errors": []
+}

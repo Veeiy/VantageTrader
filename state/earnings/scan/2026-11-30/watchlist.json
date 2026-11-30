@@ -193,16 +193,123 @@
   {
    "symbol": "RBRK",
    "timing": "pm",
-   "status": "dropped",
-   "blocked": "atm_spread_gt_25pct",
-   "spot": 115.76,
-   "intraday_pct": 0.02542,
-   "atm_spread_pct": 0.2895,
-   "K": 116,
-   "straddle_mid": 15.2,
-   "straddle_pct": 0.1313,
-   "body_quotes": "call 6.90/9.40 (OI 17), put 6.10/8.00 (OI 3) at 14:40:07Z",
-   "notes": "quotes ten minutes after the open; six past reports, so history would pass; re-priced at the 11:46 sweep for the paper record (P089), with a news check first if it passes the numbers"
+   "spot": 119.0575,
+   "prev_close": 112.89,
+   "intraday_pct": 0.05463,
+   "K": 119.0,
+   "strike_step": 1,
+   "straddle_mid": 15.65,
+   "straddle_pct": 0.13145,
+   "atm_spread_pct": 0.14696,
+   "hist_moves": [
+    -0.006696,
+    -0.180508,
+    0.224904,
+    -0.010922,
+    -0.046623,
+    -0.130536
+   ],
+   "avg_hist_move": 0.100031,
+   "median_hist_move": 0.08858,
+   "max_hist_move": 0.224904,
+   "n_hist": 6,
+   "regime_20d": 0.04147,
+   "edge_ratio": 0.8953,
+   "past_moves_beyond_breakevens": "3/6",
+   "quotes_at_utc": "2026-11-30T17:47:31Z",
+   "status": "analyzed",
+   "call": {
+    "id": "915323e6-b83d-435b-b4bf-2aa41f1d5385",
+    "bid": 7.4,
+    "ask": 8.3,
+    "oi": 4
+   },
+   "put": {
+    "id": "b8b447b1-537a-488f-b132-642139fee6d2",
+    "bid": 7.1,
+    "ask": 8.5,
+    "oi": 2
+   },
+   "wings_floor_0p9x": {
+    "call_strike": 134,
+    "put_strike": 104,
+    "call": {
+     "id": "e823fb68-b169-45f9-99e9-93d132436261",
+     "bid": 2.0,
+     "ask": 2.85
+    },
+    "put": {
+     "id": "9ce21297-bfe6-473f-be82-854c8acd09c2",
+     "bid": 2.0,
+     "ask": 2.5
+    },
+    "credit_mid": 10.975,
+    "credit_natural": 9.15,
+    "width": 15.0,
+    "max_loss_mid": 402.5,
+    "max_loss_natural": 585.0,
+    "breakevens": [
+     108.025,
+     129.975
+    ],
+    "tick": "0.05 below 3.00, 0.10 at/above 3.00 (min_ticks)"
+   },
+   "wings_1p5x": {
+    "call_strike": 142,
+    "put_strike": 96,
+    "call": {
+     "id": "9408fc83-cde4-49ed-88b5-1ebf1cc08a14",
+     "bid": 0.9,
+     "ask": 1.25
+    },
+    "put": {
+     "id": "bb051f67-91bf-4057-b1de-b90ec2b52616",
+     "bid": 0.9,
+     "ask": 1.15
+    },
+    "credit_mid": 13.55,
+    "credit_natural": 12.1,
+    "width": 23.0,
+    "max_loss_mid": 945.0,
+    "max_loss_natural": 1090.0,
+    "breakevens": [
+     105.45,
+     132.55
+    ],
+    "tick": "0.05 below 3.00, 0.10 at/above 3.00 (min_ticks)"
+   },
+   "gate": {
+    "run_at_utc": "2026-11-30T17:52Z",
+    "exit_code": 3,
+    "tier": "near_miss",
+    "blocked_by": [
+     "intraday_move_too_large",
+     "circuit_breaker",
+     "name_risk_cap",
+     "max_loss_exceeds_cap",
+     "exit_not_feasible"
+    ],
+    "gate_edge_ratio": 0.8951,
+    "name_cap_usd": 140.07,
+    "note": "both flies give the same five blocks; sector_same_direction was not supplied, so the 5 to 7% intraday band blocks"
+   },
+   "blocked": "intraday_move_5_to_7pct, name_risk_cap (30% ceiling 140.07), max_loss_exceeds_cap, exit_not_feasible, circuit_breaker",
+   "news_check": "not run: the name fails four rules besides the breaker, so there is no entry and no paper fly under P089",
+   "notes": "morning record (dropped at the 25% spread check, quotes 06:40 PT) kept under morning_0640",
+   "morning_0640": {
+    "symbol": "RBRK",
+    "timing": "pm",
+    "status": "dropped",
+    "blocked": "atm_spread_gt_25pct",
+    "spot": 115.76,
+    "intraday_pct": 0.02542,
+    "atm_spread_pct": 0.2895,
+    "K": 116,
+    "straddle_mid": 15.2,
+    "straddle_pct": 0.1313,
+    "body_quotes": "call 6.90/9.40 (OI 17), put 6.10/8.00 (OI 3) at 14:40:07Z",
+    "notes": "quotes ten minutes after the open; six past reports, so history would pass; re-priced at the 11:46 sweep for the paper record (P089), with a news check first if it passes the numbers"
+   }
   },
   {
    "symbol": "CPRT",
@@ -295,5 +402,19 @@
   },
   "hand_orders_since_0916": "none",
   "breaker": "halted (held): no opening order whatever the gate prints"
+ },
+ "analyst_midday": {
+  "quotes_at_utc": "2026-11-30T17:47Z",
+  "file": "state/earnings/scan/2026-11-30/batch_B/batch_B.json",
+  "result": "RBRK edge 0.895 (near-miss tier), spread 14.7%, +5.5% on the day; floor fly 104/119/134 max loss 585 natural, 1.5x fly 96/119/142 max loss 1,090 natural: neither fits 140.07"
+ },
+ "decision_0952": {
+  "at_utc": "2026-11-30T17:52Z",
+  "decision": "no_trade",
+  "reasons": [
+   "RBRK blocked by five rules, the breaker among them",
+   "CPRT no weekly expiry"
+  ],
+  "for_the_sweep": "nothing is breaker-only: the 11:46 sweep re-reads RBRK's intraday move and has no paper fly to book unless that changes and the size fits, which it cannot at 140.07"
  }
 }
