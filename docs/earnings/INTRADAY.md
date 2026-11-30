@@ -47,7 +47,7 @@ price and is skipped; 30 days is one market regime (a falling one).
 ## What the pilot does about it
 The honest reading is that a larger live fly would be a coin flip that pays costs. So:
 
-- **Probe tier (on).** One contract, max loss at most $150. Today the only name on the live
+- **Probe tier (on).** One contract, max loss at most $150 and never above 30% of the account value (P107, 2026-11-30: $140.07 at an account of $466.89; the same line binds the signal tier). Today the only name on the live
   list is IWM (about $26 of max loss when the wings are one strike wide, about $75 at two);
   other names join by the rule under "Which names" below. It buys what paper cannot
   give: real fills on eight single-leg orders in same-day options, the first same-day round

@@ -248,3 +248,43 @@ def test_selfcheck_flags_records_dated_ahead_of_the_clock(tmp_path):
     assert "P900" in next(c["detail"] for c in early["checks"] if c["check"] == "no_future_timestamps")
     on_time = health.selfcheck(**f, now=datetime(2026, 11, 13, 22, 39, tzinfo=timezone.utc))   # inside the 2-minute tolerance
     assert on_time["ok"] is True
+
+
+def test_selfcheck_flags_a_closed_earnings_fly_with_no_scoreboard_row(tmp_path):
+    # P106 (2026-11-28): six exits were scored into projections.jsonl and never reached the scoreboard
+    from datetime import datetime, timezone
+    f = _files(tmp_path)
+    m = [json.loads(line) for line in (tmp_path / "metrics.jsonl").read_text().splitlines() if line.strip()]
+    m += [{"trade_id": "OLD-1", "record": "exit", "ts": "2026-11-12T14:40:00Z", "symbol": "OLD", "live": True, "kind": "earnings"},
+          {"trade_id": "BBB-1", "record": "exit", "ts": "2026-11-18T14:38:00Z", "symbol": "BBB", "live": True, "kind": "earnings"},
+          {"trade_id": "IWM-0DTE-1", "record": "exit", "ts": "2026-11-18T18:58:00Z", "symbol": "IWM", "live": True,
+           "kind": "intraday_0dte"},
+          {"trade_id": "CCC-1", "record": "exit", "ts": "2026-11-20T14:40:00Z", "symbol": "CCC", "live": True, "kind": "earnings"}]
+    f["metrics"] = str(_write(tmp_path, "metrics.jsonl", m))
+    now = datetime(2026, 11, 20, 21, 30, tzinfo=timezone.utc)          # 13:30 PT on the day CCC was closed
+    cal = tmp_path / "projection_calibration.json"
+    assert "no calibration file" in next(c["detail"] for c in health.selfcheck(**f, now=now)["checks"]
+                                          if c["check"] == "closed_flies_scored")
+    cal.write_text(json.dumps({"scoreboard": []}))
+    out = health.selfcheck(**f, now=now)
+    bad = [c for c in out["checks"] if not c["ok"]]
+    assert [c["check"] for c in bad] == ["closed_flies_scored"]
+    assert "BBB-1" in bad[0]["detail"] and "CCC-1" not in bad[0]["detail"]     # today's exit is not due yet
+    assert "OLD-1" not in bad[0]["detail"] and "IWM" not in bad[0]["detail"]   # before the scoreboard; not an earnings fly
+    cal.write_text(json.dumps({"scoreboard": [{"trade_id": "BBB-1"}]}))
+    assert health.selfcheck(**f, now=now)["ok"] is True
+    late = health.selfcheck(**f, now=datetime(2026, 11, 21, 21, 30, tzinfo=timezone.utc))
+    assert "CCC-1" in next(c["detail"] for c in late["checks"] if c["check"] == "closed_flies_scored")
+
+
+def test_selfcheck_flags_a_check_in_time_written_ahead_of_the_clock(tmp_path):
+    # 2026-11-30: a decision was stamped 14:50Z at 14:40Z, from a guess and not from `date -u`
+    from datetime import datetime, timezone
+    f = _files(tmp_path)
+    pos = json.loads((tmp_path / "positions.json").read_text())
+    pos["check_2026-11-30_0650_exit"] = {"at_utc": "2026-11-30T14:50:00Z", "inner": [{"at_utc": "2026-11-30T14:30:00Z"}]}
+    (tmp_path / "positions.json").write_text(json.dumps(pos))
+    early = health.selfcheck(**f, now=datetime(2026, 11, 30, 14, 40, tzinfo=timezone.utc))
+    bad = [c for c in early["checks"] if not c["ok"]]
+    assert [c["check"] for c in bad] == ["no_future_timestamps"] and "check_2026-11-30_0650_exit" in bad[0]["detail"]
+    assert health.selfcheck(**f, now=datetime(2026, 11, 30, 14, 49, tzinfo=timezone.utc))["ok"] is True

@@ -345,3 +345,21 @@ def test_cli_intraday_status(tmp_path, capsys):
     code, d = _call(capsys, ["intraday-status", "--journal", str(j)])
     assert code == 0 and d["pilot"]["trades"] == 1 and d["pilot"]["pnl_usd"] == -20.0
     assert d["probe_names"] == ["IWM"] and d["signal_tier"] is False
+
+
+def test_the_30pct_ceiling_binds_the_pilot_on_a_small_account():
+    # P107 (2026-11-30): the probe cap is $150 and 30% of an account of $466.89 is $140.07. P103 put the
+    # ceiling in the earnings gate only; a 3-wide IWM fly risking about $143 would have passed the pilot.
+    wide = cand(wings={"call_strike": 277, "put_strike": 271,
+                       "call": {"bid": 0.06, "ask": 0.07}, "put": {"bid": 0.07, "ask": 0.08}})
+    c = cfg(intraday_max_wing_over_straddle=1.8)
+    big, code = intraday.evaluate(wide, c)
+    assert code == 0 and big["tier"] == "probe" and 140.07 < big["fly"]["max_loss_floor"] <= 150
+    small, code = intraday.evaluate(dict(wide, account_value=466.89, open_risk_usd=0, buying_power=466.89), c)
+    assert code == 3 and "max_loss_above_cap" in blocked(small) and small["tier"] is None
+    tier = next(g for g in small["gates"] if g.get("gate") == "tier" or g.get("name") == "tier")
+    assert tier["limit"]["name_ceiling_usd"] == 140.07 and tier["limit"]["probe_max_loss"] == 140.07
+    assert "30% per-name ceiling" in tier["note"]
+    # the usual 2-wide probe (max loss 76) is untouched at that account size
+    ok, code = intraday.evaluate(cand(account_value=466.89, open_risk_usd=0, buying_power=466.89), cfg())
+    assert code == 0 and ok["tier"] == "probe"

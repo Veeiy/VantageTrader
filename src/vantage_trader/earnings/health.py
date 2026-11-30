@@ -42,6 +42,7 @@ def _lease(path: str | None) -> str:
 
 FUTURE_TOLERANCE = timedelta(minutes=2)
 NAME_CEILING_FRAC = 0.30   # P044: the same line the gate applies to the agent's own entries
+SCOREBOARD_SINCE = "2026-11-17"   # P106: the first exits scored with the pre-report projection
 
 
 def _ts(value: Any) -> datetime | None:
@@ -57,7 +58,7 @@ def _ts(value: Any) -> datetime | None:
 
 def selfcheck(journal: str, metrics: str, positions: str, lessons: str, proposals: str,
               lease: str | None = None, now: datetime | None = None,
-              daytrade: str | None = None) -> dict[str, Any]:
+              daytrade: str | None = None, calibration: str | None = None) -> dict[str, Any]:
     checks: list[dict[str, Any]] = []
     loaded: dict[str, Any] = {}
 
@@ -149,6 +150,23 @@ def selfcheck(journal: str, metrics: str, positions: str, lessons: str, proposal
         t = _ts((loaded.get("positions") or {}).get("as_of"))
         if t is not None and t > clock + FUTURE_TOLERANCE:
             late.append(f"positions as_of {loaded['positions']['as_of']}")
+        # 2026-11-30: a check-in record was stamped ten minutes ahead of the clock from a guess.
+        # Every `at_utc` inside positions.json is a time the head read or should have read.
+
+        def walk(node: Any, where: str) -> None:
+            if isinstance(node, dict):
+                for k, v in node.items():
+                    if k == "at_utc":
+                        tv = _ts(v)
+                        if tv is not None and tv > clock + FUTURE_TOLERANCE:
+                            late.append(f"positions {where} at_utc {v}")
+                    else:
+                        walk(v, f"{where}.{k}" if where else str(k))
+            elif isinstance(node, list):
+                for v in node:
+                    walk(v, where)
+
+        walk(loaded.get("positions") or {}, "")
         if late:
             raise ValueError(f"{len(late)} record(s) dated ahead of the clock ({clock:%Y-%m-%dT%H:%MZ}): " + "; ".join(late[:5]))
         return "no record is dated ahead of the clock"
@@ -226,8 +244,37 @@ def selfcheck(journal: str, metrics: str, positions: str, lessons: str, proposal
                              + "; ".join(missing[:5]))
         return f"{files} earlier desk file(s) fully imported"
 
+    def closed_flies_scored() -> str:
+        # P106 (2026-11-28): six earnings exits were scored into projections.jsonl and never
+        # reached the calibration scoreboard, so its update rule did not run at five reflections.
+        path = Path(calibration) if calibration else Path(metrics).parent / "projection_calibration.json"
+        if not path.exists():
+            return "no calibration file"
+        try:
+            board = json.loads(path.read_text()).get("scoreboard") or []
+        except json.JSONDecodeError as e:
+            raise ValueError(f"calibration file is not valid JSON: {e}")
+        scored = {r.get("trade_id") for r in board if isinstance(r, dict)}
+        today = ls.pacific_today(now)
+        missing: list[str] = []
+        seen = 0
+        for r in loaded["metrics"]:
+            if r.get("record") != "exit" or r.get("kind") != "earnings" or not r.get("live", True):
+                continue
+            day = str(r.get("ts") or "")[:10]
+            # the row is written at the reflection of the exit day, so today's exits are not due yet
+            if day < SCOREBOARD_SINCE or day >= today:
+                continue
+            seen += 1
+            if r.get("trade_id") not in scored:
+                missing.append(f"{r.get('trade_id')} ({day})")
+        if missing:
+            raise ValueError("closed earnings fly with no row in the calibration scoreboard: " + "; ".join(missing[:6]))
+        return f"{seen} closed earnings fly(s) since {SCOREBOARD_SINCE} all on the scoreboard"
+
     run("no_future_timestamps", no_future_timestamps)
     if "metrics" in loaded:
+        run("closed_flies_scored", closed_flies_scored)
         run("exit_ratio_matches_mid", exit_ratio_matches_mid)
         run("paper_results_within_max_loss", paper_results_within_max_loss)
         run("paper_desk_imported", paper_desk_imported)

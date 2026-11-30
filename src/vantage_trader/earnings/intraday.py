@@ -68,6 +68,7 @@ from zoneinfo import ZoneInfo
 
 from . import journal as jr
 from . import rules, sizing
+from .gate import NAME_CEILING_FRAC
 from .config import EngineInputError, cancel_by_la_minutes, norm_symbol
 
 EPS = 1e-9
@@ -351,25 +352,37 @@ def evaluate(raw: Any, cfg: dict[str, Any], journal_events: list[dict[str, Any]]
     in_band = (cfg["intraday_signal_enabled"] and ratio is not None
                and (lo is None or ratio + EPS >= lo) and (hi is None or ratio <= hi + EPS))
     tier, tier_note, tier_reason = None, None, "no_tier"
+    # P044 / P103 / P107 (2026-11-30): no name carries more than 30% of the account value in max
+    # loss, the pilot's fly included. P103 put the line in the earnings gate only; at an account of
+    # $466.89 it is $140.07, under the probe cap of $150.
+    ceiling = round(NAME_CEILING_FRAC * c["account_value"], 2)
+    signal_cap = min(cfg["intraday_max_loss"], ceiling)
+    probe_cap = min(cfg["intraday_probe_max_loss"], ceiling)
+
+    def over(cap: float, tier_cap: float) -> str:
+        return (f"{cap}, the 30% per-name ceiling (P044) of an account of {c['account_value']}"
+                if cap < tier_cap else f"{cap}")
+
     if ml is None:
         tier_note = "no valid fly"
-    elif in_band and ml <= cfg["intraday_max_loss"] + EPS:
+    elif in_band and ml <= signal_cap + EPS:
         tier = "signal"
     elif cfg["intraday_probe_enabled"] and c["symbol"] in cfg["intraday_probe_names"] \
-            and ml <= cfg["intraday_probe_max_loss"] + EPS:
+            and ml <= probe_cap + EPS:
         tier = "probe"
     elif in_band:
-        tier_note, tier_reason = f"signal tier: max loss {ml} above {cfg['intraday_max_loss']}", "max_loss_above_cap"
+        tier_note, tier_reason = (f"signal tier: max loss {ml} above {over(signal_cap, cfg['intraday_max_loss'])}",
+                                  "max_loss_above_cap")
     elif not cfg["intraday_probe_enabled"]:
         tier_note, tier_reason = "no signal and the probe tier is off", "no_signal"
     elif c["symbol"] not in cfg["intraday_probe_names"]:
         tier_note, tier_reason = (f"no signal; probes only on {cfg['intraday_probe_names']}", "no_signal")
     else:
-        tier_note, tier_reason = (f"probe: max loss {ml} above {cfg['intraday_probe_max_loss']}",
+        tier_note, tier_reason = (f"probe: max loss {ml} above {over(probe_cap, cfg['intraday_probe_max_loss'])}",
                                   "max_loss_above_cap")
     add("tier", tier is not None, {"tier": tier, "premium_ratio": ratio, "max_loss_floor": ml},
         {"signal_band": [lo, hi] if cfg["intraday_signal_enabled"] else None,
-         "signal_max_loss": cfg["intraday_max_loss"], "probe_max_loss": cfg["intraday_probe_max_loss"],
+         "signal_max_loss": signal_cap, "probe_max_loss": probe_cap, "name_ceiling_usd": ceiling,
          "probe_names": cfg["intraday_probe_names"] if cfg["intraday_probe_enabled"] else []},
         note=tier_note, reason=tier_reason)
     # 14 one a day
