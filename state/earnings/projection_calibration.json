@@ -1,8 +1,8 @@
 {
  "version": 1,
- "as_of": "2026-11-30T21:25:18Z",
+ "as_of": "2026-11-30T21:33:16Z",
  "constants": {
-  "sigma_multiplier": 1.32,
+  "sigma_multiplier": 1.35,
   "sigma_uncertainty_log": 0.15,
   "wing_sigma_mult": 1.1,
   "realized_over_implied": 0.75,
@@ -52,7 +52,7 @@
     "AS-20261116-1": 1.22,
     "JD-20261116-1": 0.93,
     "HD-20261116-1": 1.26,
-    "TGT-20261117-1": 0.77,
+    "TGT-20261117-1": 1.05,
     "TJX-20261117-1": 1.5,
     "WMT-20261118-1": 1.37,
     "PANW-20261118-1": 1.22,
@@ -62,14 +62,14 @@
    "sources": "exit-read mids for all but PANW (owner package fills) and PDD (replay bar); HD is its 06:36 PT read, the like-for-like one",
    "last_ten": {
     "names": "LUNR to DKS",
-    "mean": 1.32,
+    "mean": 1.35,
     "median": 1.31,
-    "min": 0.77,
+    "min": 0.93,
     "max": 2.14
    },
-   "all_twelve_mean": 1.28,
-   "base_over_shown": "pre-report base (multiplier included) over the volatility shown: median 1.00 on the nine scored rows (TGT 1.62, JD 1.34, AS 1.03, PANW 1.07, HD 1.00, WMT 0.95, PDD 0.91, TJX 0.83, DKS 0.61). The 0.73 of P106 was the entry text's 1.1x base and the replay's stand-in, not this base.",
-   "caution": "when the stock is far from the body (TGT, TJX, DKS) the straddle is nearly all intrinsic value and its implied volatility is loosely pinned by wide quotes"
+   "all_twelve_mean": 1.31,
+   "base_over_shown": "pre-report base (multiplier included) over the volatility shown: median 1.00 on the nine scored rows (JD 1.34, TGT 1.19, PANW 1.07, AS 1.03, HD 1.00, WMT 0.95, PDD 0.91, TJX 0.83, DKS 0.61). The 0.73 of P106 was the entry text's 1.1x base and the replay's stand-in, not this base.",
+   "caution": "when the stock is far from the body (TGT, TJX, DKS) the straddle is nearly all intrinsic value and its implied volatility is loosely pinned by wide quotes The stock price must be the one the leg quotes were taken at: TGT read 0.77 against the price 12 seconds later and 1.05 against its own."
   }
  },
  "methods": {
@@ -92,9 +92,11 @@
    "in_band_50": true,
    "in_band_80": true,
    "move_over_expected": 1.18,
-   "sigma_actual_over_ambient": 1.42,
+   "sigma_actual_over_ambient": 1.22,
    "fill_minus_mid_usd_per_fly": -5.0,
-   "chain": "nickel_wide_chain_by_legs"
+   "chain": "nickel_wide_chain_by_legs",
+   "sigma_hand_worked_2026_11_17": 1.42,
+   "sigma_source": "exit read 06:36 PT of 11/17, recomputed 2026-11-30 on the code definition; the hand-worked value of the day is kept beside it"
   },
   {
    "date": "2026-11-17",
@@ -110,9 +112,11 @@
    "in_band_50": true,
    "in_band_80": true,
    "move_over_expected": 1.44,
-   "sigma_actual_over_ambient": 1.14,
+   "sigma_actual_over_ambient": 0.93,
    "fill_minus_mid_usd_per_fly": -3.3,
-   "chain": "penny_wide_chain_by_legs"
+   "chain": "penny_wide_chain_by_legs",
+   "sigma_hand_worked_2026_11_17": 1.14,
+   "sigma_source": "exit read 06:36 PT of 11/17, recomputed 2026-11-30 on the code definition; the hand-worked value of the day is kept beside it"
   },
   {
    "date": "2026-11-17",
@@ -129,10 +133,12 @@
    "in_band_50": true,
    "in_band_80": true,
    "move_over_expected": 0.73,
-   "sigma_actual_over_ambient": 1.48,
+   "sigma_actual_over_ambient": 1.26,
    "fill_minus_mid_usd_per_fly": 11.0,
    "chain": "nickel_wide_chain_by_legs",
-   "note": "errors are against the 06:36 PT read at the mid; the contracts were closed at 07:59 PT (the owner's package, at the mid) and 11:02 PT (the agent's legs, 11 over the mid)"
+   "note": "errors are against the 06:36 PT read at the mid; the contracts were closed at 07:59 PT (the owner's package, at the mid) and 11:02 PT (the agent's legs, 11 over the mid)",
+   "sigma_hand_worked_2026_11_17": 1.48,
+   "sigma_source": "exit read 06:36 PT of 11/17, recomputed 2026-11-30 on the code definition; the hand-worked value of the day is kept beside it"
   },
   {
    "date": "2026-11-18",
@@ -148,8 +154,8 @@
    "in_band_50": true,
    "in_band_80": true,
    "move_over_expected": 0.97,
-   "sigma_actual_over_ambient": 0.77,
-   "sigma_source": "exit read 06:36 PT, body mids of the leg quotes (the replay's first exit bar gives 0.82)",
+   "sigma_actual_over_ambient": 1.05,
+   "sigma_source": "exit read 06:36 PT, body mids of the leg quotes with the stock at 166.30, the price those quotes were taken at (the 157.5C was priced from parity at 166.30; the exit record's 167.40 is the stock 12 seconds later and gives 0.77). Replay bar 0.82",
    "fill_minus_mid_usd_per_fly": 153.0,
    "chain": "nickel_wide_chain_by_legs",
    "note": "the stock ran from 166.3 to 167.4 in the 12 seconds of the in-the-money call buyback: most of the 153 is that move, not the spread"
@@ -254,7 +260,7 @@
  ],
  "scoring": "At each exit record, per name: actual P/L after fees; error against A, B and C; whether it fell inside A's 50% and 80% bands; |move| / expected_abs_move; the volatility ratio as defined in evidence.sigma_like_for_like_at_exit (project-check's sigma_implied at the exit read over the ambient base, the projection's own multiplier taken out), with its source; fill against mid. Append one scoreboard row per name. selfcheck (closed_flies_scored, P106) fails on a closed earnings fly of an earlier day with no row.",
  "update_rules": [
-  "sigma_multiplier = the mean of sigma_actual_over_ambient_at_exit over the last 10 exits (all of them until there are 10)",
+  "sigma_multiplier = the mean of the scoreboard's sigma_actual_over_ambient over the last 10 exits (evidence.sigma_like_for_like_at_exit holds the series and its definition; the three exits before the scoreboard, RGTI, FLY and LUNR, count until ten rows exist)",
   "slippage_usd_per_fly = the mean of actual fill-against-mid by kind of chain over the last 10 exits of that kind",
   "after 10 scored names: keep the method with the smallest mean absolute error as the point estimate, and re-fit blend_weight_history to the realised moves",
   "after 10 scored names: if fewer than 6 of 10 fell inside the 80% band, lower t_dof to 3; if all 10 did, raise it to 6",
@@ -284,12 +290,13 @@
    "not_yet": "rules 3 and 4 wait for 10 scored names (3 so far: all three inside the 50% band; mean absolute error A 50, B 32, C 72)"
   },
   {
-   "at": "2026-11-30T21:25:18Z",
+   "at": "2026-11-30T21:33:16Z",
    "rule": "update rules 1 and 2 (P106, the catch-up of six exits)",
    "sigma_multiplier": {
     "from": 1.3,
-    "to": 1.32,
-    "evidence": "mean of the last ten exits on the like-for-like series = 1.32 (median 1.31, range 0.77 to 2.14); the hand-worked block would have given about 1.42"
+    "to": 1.35,
+    "evidence": "mean of the last ten exits on the like-for-like series = 1.35 (median 1.31, range 0.93 to 2.14); the hand-worked block would have given about 1.42",
+    "corrected_same_run": "first written as 1.32 with TGT at 0.77; TGT's leg quotes were taken with the stock at 166.30, not 167.40, which gives 1.05"
    },
    "slippage_usd_per_fly": {
     "nickel_wide_chain_by_legs": {

@@ -2426,7 +2426,7 @@
    "no P092": "the count stays as it is and the hold stays until 'reset breaker'"
   },
   "stops": "new earnings and non-earnings entries, and the same-day pilot. Exits are never held.",
-  "latch_question": "P109 (hard limit, logged 2026-11-30): whether a streak halt latches until his words. 'yes P109' / 'no P109'. Raised at the reflection with no deadline.",
+  "latch_question": "P109 (hard limit, logged 2026-11-30): whether a streak halt latches until his words. 'yes P109' keeps this halt until 'reset breaker'; 'no P109' ends it at once (trailing count 0 since his ANT sale). Raised at the reflection with no deadline.",
   "size_note": "At 466.89 the name cap is 140.07 (30% line) and the breaker's own floor of 400 is 66.89 away. A reset alone reopens the pilot (one fly of about 76 to 87) and almost no earnings fly: RBRK's narrowest allowed fly risked 509 on 2026-11-30."
  },
  "check_2026-11-24_0636_exit": {
@@ -3453,7 +3453,7 @@
    ],
    "reading": "flat to +16 before the cost of crossing; from 5-minute last-trade bars of the four legs, not quotes"
   },
-  "calibration": "six rows added (9 scored); sigma_multiplier 1.30 to 1.32 on one code-defined ratio; slippage constants moved inside the 20% limit (P106 done)",
+  "calibration": "six rows added (9 scored, one definition in the column); sigma_multiplier 1.30 to 1.35; slippage constants moved inside the 20% limit (P106 done)",
   "code": "pilot tiers capped at 30% of the account value (P107); selfcheck reads every at_utc and the scoreboard (P108, P106); 526 tests",
   "awaiting_brad_hard_limits": [
    "P109 (new: does a streak halt latch)",
