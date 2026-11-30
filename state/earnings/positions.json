@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-30T19:17:08Z",
+ "as_of": "2026-11-30T19:48:15Z",
  "account_value": 466.89,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -495,7 +495,7 @@
   "note": "Brad added 800. No new trade: the entry window closed at 12:35 PT and nothing else on the list has edge. The money is the exit cushion."
  },
  "hand_order_watch": {
-  "last_query_utc": "2026-11-30T19:16:30Z",
+  "last_query_utc": "2026-11-30T19:47:00Z",
   "known_hand_order_ids": [
    "6afb68fd-21cf-47fd-a743-31dc2466a80c",
    "6afb6910-9fcc-44e9-8235-050faabbdeac",
@@ -3382,5 +3382,17 @@
   "daemon": "third and last of the day started, to 20:57Z (12:57 PT); the second stops on its own at 19:22Z",
   "paper_desk": "running; results due 12:15 PT",
   "next": "11:46 PT sweep under the breaker hold; 12:15 PT run imports the desk file and starts the 12:57 last-look timer"
+ },
+ "check_2026-11-30_1147_sweep": {
+  "at_utc": "2026-11-30T19:48:15Z",
+  "positions": "flat",
+  "hand_orders": "none since 19:16:30Z",
+  "account_value": 466.89,
+  "buying_power": 466.89,
+  "decision": "no_trade (watchlist decision_1147)",
+  "rbrk": "117.13 (+3.8%), K 117 straddle 15.80, edge 0.872 near-miss; floor fly 102/117/132 max loss 509 at the floor against the 140.07 cap; four blocks, the breaker one of them",
+  "macro": "SPY +0.61%, QQQ +1.16%, IWM -0.09%, VIX 22.14 (-7.0%) at 19:47Z: no veto",
+  "standby_entry_switch": "Tue 2026-12-01 12:05 PT",
+  "next": "12:15 PT hourly (import the desk file, start the 12:57 timer); 12:17 backup answers \"covered\""
  }
 }

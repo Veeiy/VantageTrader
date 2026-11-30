@@ -416,5 +416,98 @@
    "CPRT no weekly expiry"
   ],
   "for_the_sweep": "nothing is breaker-only: the 11:46 sweep re-reads RBRK's intraday move and has no paper fly to book unless that changes and the size fits, which it cannot at 140.07"
+ },
+ "sweep_1147": {
+  "quotes_at_utc": "2026-11-30T19:47:38Z",
+  "macro": {
+   "at_utc": "2026-11-30T19:47:12Z",
+   "SPY": "+0.61% (732.77 vs 728.32)",
+   "QQQ": "+1.16% (658.52 vs 650.99)",
+   "IWM": "-0.09% (273.55 vs 273.79)",
+   "VIX": "22.14 at 19:47:16Z vs 23.81 (-7.0%)",
+   "veto": "none"
+  },
+  "RBRK": {
+   "spot": 117.13,
+   "prev_close": 112.89,
+   "intraday_move": 0.037559,
+   "K": 117,
+   "call": {
+    "id": "6048c492-c8a4-4721-827d-7e3413d24231",
+    "bid": 7.6,
+    "ask": 8.5
+   },
+   "put": {
+    "id": "430b4ea0-2a9e-4bae-9e66-b4217c1aece1",
+    "bid": 7.3,
+    "ask": 8.2
+   },
+   "straddle_mid": 15.8,
+   "straddle_pct": 0.134893,
+   "atm_spread": {
+    "call": 0.1118,
+    "put": 0.1161,
+    "straddle": 0.1139,
+    "worst": 0.1161
+   },
+   "edge_ratio": 0.872,
+   "tier": "near_miss",
+   "floor_fly_0p9x": {
+    "put_wing": 102,
+    "put_id": "fd64c607-19e3-4e51-a4b1-cfa64891e0aa",
+    "put": {
+     "bid": 1.75,
+     "ask": 2.75
+    },
+    "call_wing": 132,
+    "call_id": "b7d03f87-c74c-4105-8aa4-363fa72917c4",
+    "call": {
+     "bid": 2.35,
+     "ask": 3.2
+    },
+    "width": 15,
+    "width_over_straddle": 0.9494,
+    "credit_mid": 10.775,
+    "credit_natural": 8.95,
+    "max_loss_mid": 422.5,
+    "max_loss_floor": 508.7,
+    "max_loss_natural": 605.0,
+    "breakevens_mid": [
+     106.225,
+     127.775
+    ]
+   },
+   "gate": {
+    "input": "cand_RBRK_sweep.json",
+    "exit_code": 3,
+    "action": "no_trade",
+    "blocked_by": [
+     "circuit_breaker",
+     "name_risk_cap",
+     "max_loss_exceeds_cap",
+     "exit_not_feasible"
+    ],
+    "name_risk_cap": 140.07,
+    "contracts": 0,
+    "circuit_breaker_input": "breaker.hold_input"
+   },
+   "changed_since_0947": "the intraday move is back under 5% (3.8% against 5.5%), so that gate passes now; the three size blocks stand: the narrowest allowed fly risks 509 at the credit floor against a name cap of 140.07",
+   "breaker_only": false,
+   "paper_fly": "none (P089 books one only when the breaker is the sole block); no news check run, flags empty for the numbers only",
+   "wider_1p5x": "not re-quoted: it risks more than the floor fly, which already fails the cap"
+  },
+  "CPRT": "no weekly expiry (unchanged)"
+ },
+ "decision_1147": {
+  "at_utc": "2026-11-30T19:48:15Z",
+  "decision": "no_trade",
+  "sweep": "final (11:46 PT run)",
+  "reasons": [
+   "RBRK: circuit_breaker (held), name_risk_cap, max_loss_exceeds_cap, exit_not_feasible",
+   "CPRT: no weekly expiry"
+  ],
+  "orders": "none placed, none reviewed",
+  "paper_records": "none: no name is blocked by the breaker alone",
+  "standby_entry_switch": "moved to Tue 2026-12-01 12:05 PT"
  }
 }
