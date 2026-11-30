@@ -1,55 +1,14 @@
 {
- "as_of": "2026-11-28T17:25:18Z",
- "account_value": 1453.19,
- "cap_total_max_loss": 1453.19,
+ "as_of": "2026-11-30T14:02:01Z",
+ "account_value": 466.89,
+ "cap_total_max_loss": 466.89,
  "execution": {
   "multi_leg_orders": "blocked by Robinhood for agent-placed orders (2026-11-10)",
   "method": "single-leg limit orders: buy both wings first, then sell the body legs. To close: buy back the shorts first, then sell the wings. Never sell a wing while its short leg is open.",
   "approval": "single-leg orders need no customer approval while human_must_approve_trades=false",
   "deep_itm_note": "A short leg that is deep in the money cannot be bought back alone when its price is above the buying power (NVDA 175P on 2026-11-12: $1,545 against $994 at the open). Such a spread is held at its max loss (v1.2.2) until the short leg's ask x 100 is inside the buying power, then closed short leg first, with the wing sold at once as a marketable limit."
  },
- "open": [
-  {
-   "symbol": "ANT",
-   "trade_id": "ANT-20261120-H2",
-   "kind": "equity",
-   "lane": "owner_hand",
-   "structure": "long stock",
-   "quantity": 5,
-   "opened": "2026-11-20T11:57:07Z",
-   "avg_price": 89.9887,
-   "order_id": "6b003593-77bd-4fda-927d-0fd248fa38dd",
-   "max_loss_usd": 449.94,
-   "exit_reserve_usd": 0.0,
-   "plan": {
-    "exit": "Brad's call; the agent closes it only on his word"
-   },
-   "ceiling_P044": {
-    "share": 0.3096,
-    "note": "31.0% of the account at cost on 2026-11-27 (1,453.19); it was 23.1% after Brad's Sunday sale and went over 30% at the 2026-11-24 close when the account shrank. See ceiling_notice."
-   },
-   "hand_orders": [
-    {
-     "order_id": "6b0396fd-07ab-4d0f-b63c-045db846cb3d",
-     "side": "sell",
-     "quantity": 15,
-     "price": 91.1,
-     "filled_utc": "2026-11-23T01:29:33Z"
-    }
-   ],
-   "ceiling_notice": {
-    "told": "2026-11-27, in the reflection message (about 13:45 PT)",
-    "share_at_cost": 0.3096,
-    "account_value": 1453.19,
-    "over_since": "the 2026-11-24 close: 31.9% (449.94 of 1,409.47, after the DKS loss and his 200 out), 32.0% on 11/25 (1,407.58), 31.0% on 11/27 (1,453.19 at 13:13 PT); 23.1% on 11/23. Corrects the 32.0% written for 11/24 in the P103 ledger line.",
-    "trim": "1 share: 4 shares at cost are 359.95, 24.8% of the account",
-    "his_words": "'trim ANT' (the agent sells 1 share with a limit order), 'no ceiling' (the 30% line is set aside, P044), or nothing (his position stays as it is)",
-    "answer": null,
-    "ref": "P103",
-    "on_record_before_today": "nothing in the reflections of 11/24 and 11/25 or in positions.json"
-   }
-  }
- ],
+ "open": [],
  "blockers": [
   "2026-11-10: Robinhood rejects agent-placed multi-leg orders. Workaround in use: single-leg legging (see execution).",
   "2026-11-12 06:41 PT: retried a multi-leg order (4-leg close of the NVDA fly). Still refused: 'this account requires the customer to approve agent-placed trades, and a multi-leg strategy cannot be sent for approval yet \u2014 the order was NOT placed; place it in the Robinhood app, or place one-leg orders instead'. review_option_order accepts the same order; only placement is blocked.",
@@ -66,15 +25,16 @@
   "From Wed 2026-11-18 (P063, rules v1.16.5): the daemon's default wait is 240 s and no agent waits longer than 240 s in one piece; the hourly run replaces a daemon that has run two hours; the reflection fires at 13:12 PT and writes the usage line (python3 scripts/earnings/usage_scan.py --date <today> --append state/earnings/usage.jsonl).",
   "Wed 2026-11-18, iteration on exit timing (told Brad 2026-11-17 evening): after TGT and TJX are closed at the 06:36 run, keep their eight leg ids and read get_option_quotes for them once at the 07:15 hourly run and once at the 08:15 run; write one live_metrics row per fly and time, record 'shadow_exit' (close cost at mid and at natural, the stock, and the difference from the real exit). Read-only, no extra wake. After 10 flies the reflection compares 06:36 with the two later marks."
  ],
- "buying_power": 993.89,
+ "buying_power": 466.89,
  "risk": {
-  "total_max_loss_usd": 449.94,
+  "total_max_loss_usd": 0.0,
   "exit_reserves_usd": 0.0,
-  "used_usd": 449.94,
-  "cap_usd": 1453.19,
-  "free_usd": 1003.25,
-  "detail": "ANT 5 shares 449.94 at cost (owner hand), 31.0% of the account value of 1,453.19 read at 13:13 PT 2026-11-27 (ANT at 91.66 after hours).",
-  "cap_note": "Rules v1.11: the cap is the account value (Brad, 2026-11-13: 'I want you to be able to use the entire funds in the mcp account'). cap_usd is the account value at the last check; it is not lowered below the risk already open when marks fall (the cap binds at entry)."
+  "used_usd": 0.0,
+  "cap_usd": 466.89,
+  "free_usd": 466.89,
+  "detail": "Flat: no option and no stock position at 05:54 PT 2026-11-30.",
+  "cap_note": "Rules v1.11: the cap is the account value (Brad, 2026-11-13: 'I want you to be able to use the entire funds in the mcp account'). cap_usd is the account value at the last check; it is not lowered below the risk already open when marks fall (the cap binds at entry).",
+  "name_cap_now": "min(dollar cap, 30% of the account value) = 140.07 for any name (P103); the breaker's own floor is an account value of 400.00, 66.89 under today's 466.89"
  },
  "eod_note": "2026-11-13 close: PCG x5 open (fly 0.585 at closing mids, +$33.50; about flat on the day, account +$5). No fills today. Account 1,250.91, buying power 1,040.91, risk used 224. Two losses in a row stand (LUNR, NVDA): a third pauses new entries.",
  "watch": [
@@ -535,7 +495,7 @@
   "note": "Brad added 800. No new trade: the entry window closed at 12:35 PT and nothing else on the list has edge. The money is the exit cushion."
  },
  "hand_order_watch": {
-  "last_query_utc": "2026-11-27T21:13:40Z",
+  "last_query_utc": "2026-11-30T14:02:01Z",
   "known_hand_order_ids": [
    "6afb68fd-21cf-47fd-a743-31dc2466a80c",
    "6afb6910-9fcc-44e9-8235-050faabbdeac",
@@ -548,7 +508,9 @@
    "6aff2a9e-c13b-4e64-b513-66f713d46478",
    "6b003593-77bd-4fda-927d-0fd248fa38dd",
    "6b0396fd-07ab-4d0f-b63c-045db846cb3d",
-   "6b0469bb-1e7a-4ce5-bf40-7d70ad35e3d0"
+   "6b0469bb-1e7a-4ce5-bf40-7d70ad35e3d0",
+   "6b0cd9ef-f313-4e08-9ccf-00f3223cbd00",
+   "6b0cd9cb-d66a-4980-95e1-e821cbf885b1"
   ],
   "note": "P046. Every check-in queries get_option_orders and get_equity_orders with agent_initiated=false and created_at_gte=last_query_utc, then moves last_query_utc. The three ids are Brad's HD orders of 2026-11-16 (cancelled at 12.00, filled at 11.90 and 11.95)."
  },
@@ -767,17 +729,7 @@
    ]
   }
  ],
- "leftover_long_wings": [
-  {
-   "symbol": "DKS",
-   "trade_id": "DKS-20261123-1",
-   "leg": "120P",
-   "option_id": "67cbe4c8-8309-4eb7-8b3b-31850219d649",
-   "quantity": 1,
-   "expiry": "2026-11-27",
-   "plan": "PENDING EXPIRATION: no bid all session on 2026-11-27; get_option_positions at 13:13 PT shows pending_expiration_quantity 1 (DKS 164.60 at the last regular trade, 44 points above the strike). Confirm it gone at the Mon 2026-11-30 pre-open, then remove this entry."
-  }
- ],
+ "leftover_long_wings": [],
  "morning_note_2026-11-17": "06:36 PT timer run. JD x3 and AS x1 closed by legs between 06:38 and 06:40 PT: JD +$3.16, AS -$0.28. The day's one multi-leg attempt went to HD x2 and was refused at placement (the review passed). HD is Brad's to close: ticket and two pushes sent; a read-only agent watches HD and his orders until 12:57 PT. The switches stay where they are while HD is open. The same-day pilot is blocked while HD is open (exits_pending).",
  "switches_2026-11-17": {
   "standby_exit_switch": "fired 07:25 PT; the standby stood down (head holds the lease, JD and AS closed, HD held on Brad's own word) and re-armed it for Wed 2026-11-18 07:25 PT",
@@ -1361,6 +1313,15 @@
    "found": "2026-11-24 05:54 PT: cash 2,344.02 against 2,544.02 at 12:57 PT 2026-11-23, with no order in between",
    "effect": "Buying power 1,044.02 -> 844.02; account value and the total risk cap fall by 200. Not a trading result: realized P/L is unchanged.",
    "ledger": "get_banking_transactions: ROBINHOOD_TRANSFER +200.00 'From Brokerage' into Robinhood checking, 2026-11-23 22:26 PT, posted"
+  },
+  {
+   "date": "2026-11-27T17:22-08:00",
+   "direction": "out",
+   "usd": 990.0,
+   "by": "Brad",
+   "found": "2026-11-30 05:54 PT: cash 466.89 where 993.89 plus the ANT sale (463.00) would be 1,456.89",
+   "effect": "Account value and the total risk cap fall by 990. Not a trading result: realized P/L is unchanged.",
+   "ledger": "one posted transfer from the brokerage into his own bank account, Fri 2026-11-27 17:22 PT (looked up by date and amount only)"
   }
  ],
  "check_2026-11-18_0700": "The 500 drop in cash is Brad's own withdrawal (confirmed). Entries resume; the total risk cap is the account value, 1,898.01.",
@@ -2450,9 +2411,17 @@
  "breaker": {
   "state": "halted",
   "since": "2026-11-24T14:51:55Z",
-  "reason": "three losses in a row: ANT -110.72 (11/19, the journal's date), PDD -197.29 (11/20), DKS -275.33 (11/24)",
-  "lifted_by": "Brad saying 'reset breaker' (sets circuit_reset_ts, the config's human resume), or 'yes P092' (the ANT stock trade leaves the count: streak 2)",
-  "stops": "new earnings and non-earnings entries, and the same-day pilot ('The account breaker still stops the pilot')"
+  "reason": "three losses in a row on 2026-11-24: ANT -110.72 (11/19), PDD -197.29 (11/20), DKS -275.33 (11/24)",
+  "engine_count_now": "0 since 2026-11-30: Brad's own ANT sale (+13.06) closed as a winner, and the engine's rule is the trailing streak (tests/earnings/test_rules.py, test_breaker_three_losses_and_win_resets). Without the input below the gate prints 'sell' and the pilot's gate prints 'sell' (both run on a copy of the journal, 06:01 PT).",
+  "held_by": "the gates' own manual input: every candidate carries circuit_breaker = hold_input while state is halted (BREAKER HOLD in exit_scan.md, midday_scan.md, entry.md, entry_backup.md). No breaker code or count was changed.",
+  "hold_input": "halted 2026-11-24 06:52 PT at three losses in a row; held until Brad's words (reset breaker, or yes P092)",
+  "why_held": "Brad was told on 11/24, 11/25, 11/27 and 11/28 that only his word lifts it. His first ANT trade is what made the streak three; his second is what cleared the engine's count. Neither was an option trade.",
+  "lifted_by": {
+   "reset breaker": "sets circuit_reset_ts in config/earnings.yaml; state becomes clear and the input is dropped",
+   "yes P092": "the count leaves out his hand stock trades (PDD, DKS: 2); state becomes clear and the input is dropped",
+   "no P092": "the count stays as it is and the hold stays until 'reset breaker'"
+  },
+  "stops": "new earnings and non-earnings entries, and the same-day pilot. Exits are never held."
  },
  "check_2026-11-24_0636_exit": {
   "at_utc": "2026-11-24T14:53:37Z",
@@ -3215,7 +3184,14 @@
    "P099": "worked",
    "P083": "inconclusive"
   },
-  "gate_name_cap_now": "min(600, 0.30 x 1453.19) = 435.96 for a core earnings fly; 350 wide-spread, 300 half-size and 400 non-earnings are under it"
+  "gate_name_cap_now": "min(600, 0.30 x 1453.19) = 435.96 for a core earnings fly; 350 wide-spread, 300 half-size and 400 non-earnings are under it",
+  "official_closes_read_2026-11-30": {
+   "ANT": 91.88,
+   "DKS": 164.41,
+   "SPY": 728.32,
+   "QQQ": 650.99,
+   "IWM": 273.79
+  }
  },
  "next_2026-11-28_research": {
   "when": "Sat 2026-11-28 09:00 PT (trig_01KLhgm9Zmpwv2gFcbHkeFAv)",
@@ -3258,5 +3234,52 @@
   "url": "https://claude.ai/artifact/DmYhPS8UVrQM2uNi2ixCdH",
   "version": 9,
   "note": "chart P now spans -18 to +14 (every line is under zero at a 7% cost); header strip and research steps as of 2026-11-28"
+ },
+ "closed_2026-11-29": [
+  {
+   "symbol": "ANT",
+   "trade_id": "ANT-20261120-H2",
+   "closed_utc": "2026-11-30T02:05:36Z",
+   "by": "Brad, by hand",
+   "quantity": 5,
+   "price": 92.6,
+   "pnl_usd": 13.06,
+   "trade_total_usd": 29.7,
+   "ceiling_notice": "2026-11-27, in the reflection message (about 13:45 PT)",
+   "note": "The ceiling notice of 11/27 (31% of the account at cost) is closed by this sale; he gave no words on it."
+  }
+ ],
+ "check_2026-11-30_0554_preopen": {
+  "at_utc": "2026-11-30T14:02:01Z",
+  "lease": "head, taken 13:53:55Z",
+  "timer": "EXIT TIMER 06:36 PT started 05:54 PT with timer.sh",
+  "due_this_morning": "nothing: no position of any kind",
+  "hand_orders_since_fri_1313": "two ANT sell orders by Brad, Sun 18:04 to 18:05 PT: 5 at 92.77 cancelled, 5 at 92.60 filled. Recorded (journal, live_metrics).",
+  "positions": "none (the DKS 120 put is gone: expired worthless as expected)",
+  "cash": {
+   "now": 466.89,
+   "last_record": 993.89,
+   "explained": "993.89 - 990.00 (his transfer out, Fri 17:22 PT) + 463.00 (ANT sale) = 466.89"
+  },
+  "official_closes_2026-11-27": {
+   "ANT": 91.88,
+   "DKS": 164.41,
+   "SPY": 728.32,
+   "QQQ": 650.99,
+   "IWM": 273.79,
+   "RBRK": 112.89,
+   "CHA": 10.72
+  },
+  "premarket_0554": {
+   "ANT": 96.16,
+   "SPY": 730.19,
+   "QQQ": 653.96,
+   "IWM": 274.29,
+   "RBRK": 115.95,
+   "CHA": 11.19
+  },
+  "breaker": "held by the gates' manual input (see breaker): recording his sale would have cleared the engine's trailing count",
+  "to_fix_before_any_reset": "the pilot's probe cap is 150 and the 30% line is 140.07 at this account size: the intraday gate does not apply the ceiling (P103 covered the earnings gate only)",
+  "for_the_0636_report": "his ANT sale, the 990 out, the account at 466.89, the breaker hold and why, the caps at this size. No deadline on anything."
  }
 }
