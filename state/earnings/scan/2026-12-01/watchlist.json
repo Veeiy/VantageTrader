@@ -1,0 +1,318 @@
+{
+ "date": "2026-12-01",
+ "window": "Tue 12/01 after the close and Wed 12/02 before the open",
+ "expiry": "2026-12-04",
+ "breaker": "halted (held by the gate input): no opening order; a paper record only for a name whose sole block is the breaker (P089)",
+ "name_cap_today": 140.07,
+ "calendar_pm": [
+  "TCOM",
+  "NTAP",
+  "CRDO",
+  "HQY",
+  "NCNO",
+  "OKTA",
+  "MDB",
+  "ASAN",
+  "MRVL",
+  "GTLB",
+  "BOX"
+ ],
+ "calendar_am_next": [
+  "CBRL",
+  "M",
+  "BNS",
+  "CXM",
+  "BMO",
+  "SIG",
+  "DCI",
+  "VFS"
+ ],
+ "calendar_other": {
+  "reported_this_morning": [
+   "CPRT",
+   "VSTS",
+   "NIO"
+  ],
+  "tomorrow_pm_window": [
+   "SNOW",
+   "CRM",
+   "AI",
+   "AEO",
+   "BLBD",
+   "NTSK",
+   "FIVE",
+   "DSGX"
+  ]
+ },
+ "scanner_at_utc": "2026-12-01T14:36:50Z",
+ "scanner_total": 23,
+ "scanner_rows": [
+  {
+   "symbol": "MDB",
+   "ivRank": 0.6449,
+   "frontIV": 1.2575,
+   "backIV": 0.8006,
+   "date": "2026-12-01",
+   "timing": "pm"
+  },
+  {
+   "symbol": "SNOW",
+   "ivRank": 0.6576,
+   "frontIV": 1.0873,
+   "backIV": 0.693,
+   "date": "2026-12-02",
+   "timing": "pm"
+  },
+  {
+   "symbol": "ZS",
+   "ivRank": 0.4331,
+   "frontIV": 0.6557,
+   "backIV": 0.56,
+   "date": "2026-12-02",
+   "timing": null,
+   "note": "scanner date wrong: it reported 2026-11-23, next 2027-02-25 (get_earnings_results)"
+  },
+  {
+   "symbol": "FIVE",
+   "ivRank": 0.6266,
+   "frontIV": 0.6785,
+   "backIV": 0.5579,
+   "date": "2026-12-02",
+   "timing": "pm"
+  },
+  {
+   "symbol": "OKTA",
+   "ivRank": 0.7548,
+   "frontIV": 1.2024,
+   "backIV": 0.7762,
+   "date": "2026-12-01",
+   "timing": "pm"
+  },
+  {
+   "symbol": "CRM",
+   "ivRank": 0.7863,
+   "frontIV": 0.8525,
+   "backIV": 0.5554,
+   "date": "2026-12-02",
+   "timing": "pm"
+  },
+  {
+   "symbol": "NTAP",
+   "ivRank": 0.7751,
+   "frontIV": 0.8088,
+   "backIV": 0.6312,
+   "date": "2026-12-01",
+   "timing": "pm"
+  },
+  {
+   "symbol": "BMO",
+   "ivRank": 0.8358,
+   "frontIV": 0.339,
+   "backIV": 0.2604,
+   "date": "2026-12-02",
+   "timing": "am"
+  },
+  {
+   "symbol": "MRVL",
+   "ivRank": 0.5064,
+   "frontIV": 1.0177,
+   "backIV": 0.7725,
+   "date": "2026-12-01",
+   "timing": "pm"
+  },
+  {
+   "symbol": "CRDO",
+   "ivRank": 0.6248,
+   "frontIV": 1.3661,
+   "backIV": 1.0338,
+   "date": "2026-12-01",
+   "timing": "pm"
+  },
+  {
+   "symbol": "SIG",
+   "ivRank": 0.8978,
+   "frontIV": 0.8414,
+   "backIV": 0.7455,
+   "date": "2026-12-02",
+   "timing": "am"
+  },
+  {
+   "symbol": "BNS",
+   "ivRank": 0.7503,
+   "frontIV": 0.303,
+   "backIV": 0.256,
+   "date": "2026-12-02",
+   "timing": "am"
+  },
+  {
+   "symbol": "CBRL",
+   "ivRank": 0.5592,
+   "frontIV": 0.7752,
+   "backIV": 0.6317,
+   "date": "2026-12-02",
+   "timing": "am"
+  },
+  {
+   "symbol": "COO",
+   "ivRank": 0.7075,
+   "frontIV": 0.6818,
+   "backIV": 0.4822,
+   "date": "2026-12-02",
+   "timing": null,
+   "note": "reports 2026-12-03 pm (get_earnings_results): not in the window"
+  },
+  {
+   "symbol": "GTLB",
+   "ivRank": 0.7631,
+   "frontIV": 1.1978,
+   "backIV": 0.7794,
+   "date": "2026-12-01",
+   "timing": "pm"
+  },
+  {
+   "symbol": "BOX",
+   "ivRank": 0.7719,
+   "frontIV": 0.6511,
+   "backIV": 0.4862,
+   "date": "2026-12-01",
+   "timing": "pm"
+  },
+  {
+   "symbol": "TCOM",
+   "ivRank": 0.6125,
+   "frontIV": 0.4957,
+   "backIV": 0.3906,
+   "date": "2026-12-01",
+   "timing": "pm"
+  },
+  {
+   "symbol": "CPRT",
+   "ivRank": 0.4994,
+   "frontIV": 0.4354,
+   "backIV": 0.3788,
+   "date": "2026-12-01",
+   "timing": "am",
+   "note": "reported this morning before the open"
+  },
+  {
+   "symbol": "NTSK",
+   "ivRank": 0.3894,
+   "frontIV": 1.2628,
+   "backIV": 0.9318,
+   "date": "2026-12-02",
+   "timing": "pm"
+  },
+  {
+   "symbol": "M",
+   "ivRank": 0.718,
+   "frontIV": 0.766,
+   "backIV": 0.5456,
+   "date": "2026-12-02",
+   "timing": "am"
+  },
+  {
+   "symbol": "AEO",
+   "ivRank": 0.6803,
+   "frontIV": 0.9742,
+   "backIV": 0.6731,
+   "date": "2026-12-02",
+   "timing": "pm"
+  },
+  {
+   "symbol": "SMMT",
+   "ivRank": 0.4412,
+   "frontIV": 1.1988,
+   "backIV": 0.9599,
+   "date": "2026-12-01",
+   "timing": null,
+   "note": "scanner date wrong: it reported 2026-11-04, next 2027-02-22"
+  },
+  {
+   "symbol": "AI",
+   "ivRank": 0.4266,
+   "frontIV": 1.0882,
+   "backIV": 0.7367,
+   "date": "2026-12-02",
+   "timing": "pm"
+  }
+ ],
+ "in_window": [
+  "MDB",
+  "OKTA",
+  "NTAP",
+  "MRVL",
+  "CRDO",
+  "GTLB",
+  "BOX",
+  "TCOM",
+  "BMO",
+  "SIG",
+  "BNS",
+  "CBRL",
+  "M"
+ ],
+ "skipped": {
+  "dropped_by_the_scanner": [
+   "HQY",
+   "NCNO",
+   "ASAN",
+   "CXM",
+   "DCI",
+   "VFS"
+  ],
+  "on_the_scanner_outside_the_window": [
+   "SNOW",
+   "FIVE",
+   "CRM",
+   "NTSK",
+   "AEO",
+   "AI",
+   "COO",
+   "CPRT"
+  ],
+  "scanner_date_wrong": [
+   "ZS",
+   "SMMT"
+  ]
+ },
+ "to_analyst": [
+  "MDB",
+  "OKTA",
+  "NTAP",
+  "MRVL",
+  "CRDO",
+  "GTLB",
+  "BOX",
+  "TCOM",
+  "BMO",
+  "SIG",
+  "BNS",
+  "CBRL",
+  "M"
+ ],
+ "analyst": {
+  "batch": "A",
+  "dispatched": "06:37 PT",
+  "file": "state/earnings/scan/2026-12-01/batch_A/batch_A.json",
+  "brief": "state/earnings/scan/2026-12-01/brief_A.txt",
+  "note": "one analyst for 13 names; told the cap is 140.07 for every name, so it reports each name's floor fly (0.9x the straddle)"
+ },
+ "non_earnings_screen": {
+  "hits": {
+   "NLY": {
+    "ivRank": 0.936,
+    "iv_over_stat_vol": 1.453
+   }
+  },
+  "status": "not news-checked (P098: the breaker is halted)"
+ },
+ "macro_0637": {
+  "at_utc": "2026-12-01T14:37:47Z",
+  "SPY": "+0.27% (734.87 vs 732.92)",
+  "QQQ": "+0.33% (660.30 vs 658.15)",
+  "IWM": "+0.05% (273.74 vs 273.60)",
+  "VIX": "20.84 at 14:37:46Z vs 21.96 (-5.1%)",
+  "veto": "none"
+ },
+ "names": {}
+}

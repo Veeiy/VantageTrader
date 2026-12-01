@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01T13:54:26Z",
+ "as_of": "2026-12-01T14:38:14Z",
  "account_value": 466.89,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -495,7 +495,7 @@
   "note": "Brad added 800. No new trade: the entry window closed at 12:35 PT and nothing else on the list has edge. The money is the exit cushion."
  },
  "hand_order_watch": {
-  "last_query_utc": "2026-12-01T13:54:00Z",
+  "last_query_utc": "2026-12-01T14:36:30Z",
   "known_hand_order_ids": [
    "6afb68fd-21cf-47fd-a743-31dc2466a80c",
    "6afb6910-9fcc-44e9-8235-050faabbdeac",
@@ -3506,5 +3506,18 @@
   },
   "rbrk": "97.50 before the open, -16.5% from the 116.73 close: under the 102 put wing of the narrowest allowed fly (102/117/132, max loss 509 at the floor). It was blocked on size and by the hold, never taken, not booked on paper. Scored from option history at the morning run.",
   "for_the_0636_run": "nothing due; switches to move; scan for Tue pm / Wed am under the breaker hold and the 140.07 name cap"
+ },
+ "check_2026-12-01_0636_exit": {
+  "at_utc": "2026-12-01T14:38:14Z",
+  "started_by": "the pre-open timer, 06:36:09 PT",
+  "positions": "flat; nothing due",
+  "hand_orders": "none since 13:54Z",
+  "paper_plans_due": "none",
+  "switches": "standby exit to Wed 2026-12-02 07:25 PT, plain alert to Wed 2026-12-02 08:00 PT",
+  "pilot_timer": "07:27 PT (timer.sh)",
+  "paper_desk": "started 06:37 PT (waits for 07:15 itself)",
+  "scan": "23 scanner rows saved; 13 in the window sent to one analyst (batch A); NLY listed, not news-checked",
+  "rbrk": "99.18 at 06:37 PT, -15.0% from the 116.73 close",
+  "macro": "SPY +0.27%, QQQ +0.33%, IWM +0.05%, VIX 20.84 (-5.1%) at 06:37 PT: no veto"
  }
 }
