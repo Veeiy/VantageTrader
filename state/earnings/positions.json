@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01T20:43:25Z",
+ "as_of": "2026-12-01T20:57:12Z",
  "account_value": 0.0,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -495,7 +495,7 @@
   "note": "Brad added 800. No new trade: the entry window closed at 12:35 PT and nothing else on the list has edge. The money is the exit cushion."
  },
  "hand_order_watch": {
-  "last_query_utc": "2026-12-01T20:43:10Z",
+  "last_query_utc": "2026-12-01T20:57:00Z",
   "known_hand_order_ids": [
    "6afb68fd-21cf-47fd-a743-31dc2466a80c",
    "6afb6910-9fcc-44e9-8235-050faabbdeac",
@@ -3692,5 +3692,17 @@
   "at_utc": "2026-12-01T20:43:25Z",
   "hand_orders": "none since 20:15:40Z (options and equity, read by the head at 20:43:10Z)",
   "note": "the last account watch stopped 15 minutes early on a platform error; the last look at 12:57 PT closes the window"
+ },
+ "check_2026-12-01_1257_last_look": {
+  "at_utc": "2026-12-01T20:57:12Z",
+  "positions": "flat (options and shares)",
+  "option_orders_today": "none",
+  "equity_orders_today": "none (from 08:00Z, the start of the Pacific day)",
+  "portfolio": {
+   "total_value": 0.0,
+   "cash": 0.0,
+   "buying_power": 0.0
+  },
+  "new": "nothing; this also closes the 20:38Z to 20:57Z gap the last account watch left"
  }
 }
