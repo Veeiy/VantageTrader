@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01T19:49:57Z",
+ "as_of": "2026-12-01T20:15:53Z",
  "account_value": 0.0,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -495,7 +495,7 @@
   "note": "Brad added 800. No new trade: the entry window closed at 12:35 PT and nothing else on the list has edge. The money is the exit cushion."
  },
  "hand_order_watch": {
-  "last_query_utc": "2026-12-01T19:47:30Z",
+  "last_query_utc": "2026-12-01T20:15:40Z",
   "known_hand_order_ids": [
    "6afb68fd-21cf-47fd-a743-31dc2466a80c",
    "6afb6910-9fcc-44e9-8235-050faabbdeac",
@@ -3637,5 +3637,48 @@
   "macro": "SPY +0.84%, QQQ +1.74%, IWM +0.81%, VIX 19.30 (-12.1%) at 11:48 PT: no veto",
   "standby_entry_switch": "Wed 2026-12-02 12:05 PT",
   "next": "12:15 PT hourly (portfolio read, desk import, 12:57 timer); 12:17 backup answers covered; the reflection proposes what the daily cycle does while the account is empty"
+ },
+ "check_2026-12-01_1216_hourly": {
+  "at_utc": "2026-12-01T20:15:53Z",
+  "positions": "flat",
+  "open_orders": "none",
+  "hand_orders": "none since 19:47:30Z",
+  "portfolio": {
+   "total_value": 0.0,
+   "cash": 0.0,
+   "buying_power": 0.0,
+   "read_at_utc": "2026-12-01T20:15:45Z"
+  },
+  "paper_desk": {
+   "imported_utc": "2026-12-01T20:15:40Z",
+   "lines": 12,
+   "results": 4,
+   "pnl_mid_usd": -333.0,
+   "pnl_natural_usd": -356.0,
+   "mark_1015_mid_usd": -245.5,
+   "take_profit_at_1015": "none",
+   "flies": {
+    "SPY 730/734/738": [
+     -108,
+     -114
+    ],
+    "QQQ 656/661/666": [
+     -150.5,
+     -159
+    ],
+    "IWM 271/273/275": [
+     -78,
+     -81
+    ],
+    "IBIT 34/34.5/35": [
+     3.5,
+     -2
+    ]
+   },
+   "skipped": "NVDA, META, AAPL, AMZN, MSFT, AMD: no same-day expiry on a Tuesday",
+   "notes": "a rally day (SPY +0.7%, QQQ +1.3%, IWM +1.3% from entry): the three index bodies finished in the money on the call side; the natural floor cut in on QQQ and IWM"
+  },
+  "last_look_timer": "started for 12:57 PT (timer.sh)",
+  "daemon": "third of the day, running to 12:57 PT"
  }
 }
