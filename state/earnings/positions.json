@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01T17:48:21Z",
+ "as_of": "2026-12-01T18:16:24Z",
  "account_value": 466.89,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -495,7 +495,7 @@
   "note": "Brad added 800. No new trade: the entry window closed at 12:35 PT and nothing else on the list has edge. The money is the exit cushion."
  },
  "hand_order_watch": {
-  "last_query_utc": "2026-12-01T17:46:15Z",
+  "last_query_utc": "2026-12-01T18:16:15Z",
   "known_hand_order_ids": [
    "6afb68fd-21cf-47fd-a743-31dc2466a80c",
    "6afb6910-9fcc-44e9-8235-050faabbdeac",
@@ -3592,5 +3592,15 @@
   "others": "CRDO and GTLB on size; MDB, OKTA, MRVL on edge",
   "macro": "SPY +0.76%, QQQ +1.41%, IWM +0.94%, VIX 19.65 (-10.5%) at 09:46 PT: no veto",
   "pilot_not_taken": "IWM 276.17 at 09:46 PT, past the 275 wing of the 273/274/275 fly the hold kept out (max loss 27)"
+ },
+ "check_2026-12-01_1016_hourly": {
+  "at_utc": "2026-12-01T18:16:24Z",
+  "positions": "flat",
+  "open_orders": "none",
+  "hand_orders": "none since 17:46:15Z",
+  "daemon": "60 minutes old, running",
+  "paper_desk": "running (its 10:15 marks are being written)",
+  "pilot": "none open: no 10:57 exit timer",
+  "next": "11:15 hourly starts the last account watch; 11:46 sweep books M on paper if the breaker is still its only block"
  }
 }
