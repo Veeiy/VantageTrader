@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01T20:15:53Z",
+ "as_of": "2026-12-01T20:43:25Z",
  "account_value": 0.0,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -495,7 +495,7 @@
   "note": "Brad added 800. No new trade: the entry window closed at 12:35 PT and nothing else on the list has edge. The money is the exit cushion."
  },
  "hand_order_watch": {
-  "last_query_utc": "2026-12-01T20:15:40Z",
+  "last_query_utc": "2026-12-01T20:43:10Z",
   "known_hand_order_ids": [
    "6afb68fd-21cf-47fd-a743-31dc2466a80c",
    "6afb6910-9fcc-44e9-8235-050faabbdeac",
@@ -1829,7 +1829,14 @@
   "earlier_today": [
    "2026-12-01T15:16:57Z to 17:22Z (first of the day, ends on its own clock)",
    "2026-12-01T17:16:40Z to 19:22Z (second of the day, ends on its own clock)"
-  ]
+  ],
+  "stopped_early": {
+   "at_utc": "2026-12-01T20:42:34Z",
+   "last_good_poll_utc": "2026-12-01T20:38:27Z",
+   "why": "the platform's permission check returned no verdict six times in a row on the daemon's read-only calls (not a refusal); it handed back rather than lose its summary",
+   "gap": "20:38:27Z to 20:57Z. Not restarted: inside the last hour of the day (P066). Covered by the head: orders read at 20:43:10Z (none) and again at the 12:57 PT last look.",
+   "cycles": 22
+  }
  },
  "check_2026-11-20_0554_preopen": {
   "at_utc": "2026-11-20T13:55:33Z",
@@ -3680,5 +3687,10 @@
   },
   "last_look_timer": "started for 12:57 PT (timer.sh)",
   "daemon": "third of the day, running to 12:57 PT"
+ },
+ "check_2026-12-01_1243_daemon_gap": {
+  "at_utc": "2026-12-01T20:43:25Z",
+  "hand_orders": "none since 20:15:40Z (options and equity, read by the head at 20:43:10Z)",
+  "note": "the last account watch stopped 15 minutes early on a platform error; the last look at 12:57 PT closes the window"
  }
 }
