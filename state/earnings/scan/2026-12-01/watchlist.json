@@ -295,7 +295,26 @@
   "dispatched": "06:37 PT",
   "file": "state/earnings/scan/2026-12-01/batch_A/batch_A.json",
   "brief": "state/earnings/scan/2026-12-01/brief_A.txt",
-  "note": "one analyst for 13 names; told the cap is 140.07 for every name, so it reports each name's floor fly (0.9x the straddle)"
+  "note": "one analyst for 13 names; told the cap is 140.07 for every name, so it reports each name's floor fly (0.9x the straddle)",
+  "handed_back": "06:43 PT",
+  "as_of_utc": "2026-12-01T14:41:07Z",
+  "dropped_no_expiry": [
+   "NTAP",
+   "BOX",
+   "TCOM",
+   "BMO",
+   "SIG",
+   "BNS",
+   "CBRL"
+  ],
+  "analyzed": [
+   "MDB",
+   "OKTA",
+   "MRVL",
+   "CRDO",
+   "GTLB",
+   "M"
+  ]
  },
  "non_earnings_screen": {
   "hits": {
@@ -314,5 +333,473 @@
   "VIX": "20.84 at 14:37:46Z vs 21.96 (-5.1%)",
   "veto": "none"
  },
- "names": {}
+ "names": {
+  "MDB": {
+   "timing": "pm",
+   "spot": 326.605,
+   "prev_close": 327.89,
+   "intraday_pct": -0.0039,
+   "K": 327.5,
+   "strike_step": 2.5,
+   "straddle_mid": 49.575,
+   "straddle_pct": 0.1518,
+   "atm_spread_pct": 0.0595,
+   "hist_moves": [
+    0.128423,
+    0.379584,
+    0.222337,
+    -0.222393,
+    0.030306,
+    -0.135441
+   ],
+   "avg_hist_move": 0.1864,
+   "median_hist_move": 0.1789,
+   "max_hist_move": 0.379584,
+   "n_hist": 6,
+   "regime_20d": 0.0337,
+   "edge_ratio": 1.445,
+   "past_moves_beyond_breakevens": null,
+   "notes": "edge_ratio > 1.10: no wings quoted; ATM ask size 1 on both legs; body quotes 14:38:18-20Z; strike_step 2.5 inferred from 325/327.5 only (326/327 not probed).",
+   "call": {
+    "id": "f9d4180f-06b8-44a8-b512-0ec8cdd6e027",
+    "bid": 23.95,
+    "ask": 25.45,
+    "oi": 255
+   },
+   "put": {
+    "id": "7214d50d-0267-43f6-98fa-f81661bc0693",
+    "bid": 24.15,
+    "ask": 25.6,
+    "oi": 111
+   },
+   "floor_fly": null,
+   "gate_0643": {
+    "input": "cand_MDB_0650.json",
+    "exit_code": 3,
+    "tier": null,
+    "blocked_by": [
+     "long_straddle_off",
+     "circuit_breaker",
+     "no_wings",
+     "invalid_max_loss",
+     "max_loss_exceeds_cap",
+     "exit_not_feasible"
+    ],
+    "edge_ratio": 1.447,
+    "spread_worst_leg": 0.0607,
+    "name_risk_cap": 140.07,
+    "max_loss_floor": null,
+    "circuit_breaker_input": "breaker.hold_input",
+    "news": "not checked (flags empty for the numbers only)"
+   },
+   "blocked": "edge 1.45: no fly; at or above 1.25 it is listed for the long-straddle paper tally only (that side is off)"
+  },
+  "OKTA": {
+   "timing": "pm",
+   "spot": 211.45,
+   "prev_close": 216.2,
+   "intraday_pct": -0.022,
+   "K": 212.5,
+   "strike_step": 2.5,
+   "straddle_mid": 30.4,
+   "straddle_pct": 0.1438,
+   "atm_spread_pct": 0.1217,
+   "hist_moves": [
+    -0.161554,
+    0.016055,
+    0.054599,
+    0.110259,
+    0.301415,
+    0.286341
+   ],
+   "avg_hist_move": 0.155,
+   "median_hist_move": 0.1359,
+   "max_hist_move": 0.301415,
+   "n_hist": 6,
+   "regime_20d": 0.0425,
+   "edge_ratio": 1.269,
+   "past_moves_beyond_breakevens": null,
+   "notes": "edge_ratio > 1.10: no wings quoted; low ATM OI (32/35); atm spread just above 0.12",
+   "call": {
+    "id": "33db7e7c-dae9-4a11-abf5-62d63c765837",
+    "bid": 14.0,
+    "ask": 15.8,
+    "oi": 32
+   },
+   "put": {
+    "id": "95a3860a-53f9-4669-8b79-a6512ff8ea69",
+    "bid": 14.55,
+    "ask": 16.45,
+    "oi": 35
+   },
+   "floor_fly": null,
+   "gate_0643": {
+    "input": "cand_OKTA_0650.json",
+    "exit_code": 3,
+    "tier": null,
+    "blocked_by": [
+     "long_straddle_off",
+     "circuit_breaker",
+     "no_wings",
+     "invalid_max_loss",
+     "max_loss_exceeds_cap",
+     "exit_not_feasible"
+    ],
+    "edge_ratio": 1.2723,
+    "spread_worst_leg": 0.1226,
+    "name_risk_cap": 140.07,
+    "max_loss_floor": null,
+    "circuit_breaker_input": "breaker.hold_input",
+    "news": "not checked (flags empty for the numbers only)"
+   },
+   "blocked": "edge 1.27: no fly; listed for the long-straddle paper tally only"
+  },
+  "MRVL": {
+   "timing": "pm",
+   "spot": 147.5412,
+   "prev_close": 144.93,
+   "intraday_pct": 0.018,
+   "K": 148.0,
+   "strike_step": 1.0,
+   "straddle_mid": 14.975,
+   "straddle_pct": 0.1015,
+   "atm_spread_pct": 0.0434,
+   "hist_moves": [
+    -0.055547,
+    -0.186003,
+    0.078695,
+    0.183536,
+    0.030851,
+    -0.102837
+   ],
+   "avg_hist_move": 0.1062,
+   "median_hist_move": 0.0908,
+   "max_hist_move": -0.186003,
+   "n_hist": 6,
+   "regime_20d": 0.0676,
+   "edge_ratio": 1.232,
+   "past_moves_beyond_breakevens": null,
+   "notes": "edge_ratio > 1.10: no wings quoted",
+   "call": {
+    "id": "6748dc11-3fac-4daf-9de6-0000cd7e249e",
+    "bid": 7.25,
+    "ask": 7.55,
+    "oi": 533
+   },
+   "put": {
+    "id": "beb3c3c9-9126-4209-8827-09a425a996f8",
+    "bid": 7.4,
+    "ask": 7.75,
+    "oi": 56
+   },
+   "floor_fly": null,
+   "gate_0643": {
+    "input": "cand_MRVL_0650.json",
+    "exit_code": 3,
+    "tier": null,
+    "blocked_by": [
+     "no_edge",
+     "circuit_breaker",
+     "no_wings",
+     "invalid_max_loss",
+     "max_loss_exceeds_cap",
+     "exit_not_feasible"
+    ],
+    "edge_ratio": 1.2338,
+    "spread_worst_leg": 0.0462,
+    "name_risk_cap": 140.07,
+    "max_loss_floor": null,
+    "circuit_breaker_input": "breaker.hold_input",
+    "news": "not checked (flags empty for the numbers only)"
+   },
+   "blocked": "edge 1.23: above the 1.10 line"
+  },
+  "CRDO": {
+   "timing": "pm",
+   "spot": 120.6,
+   "prev_close": 120.43,
+   "intraday_pct": 0.0014,
+   "K": 121.0,
+   "strike_step": 1.0,
+   "straddle_mid": 16.7,
+   "straddle_pct": 0.1385,
+   "atm_spread_pct": 0.1437,
+   "hist_moves": [
+    0.147965,
+    0.073976,
+    0.101151,
+    -0.148135,
+    0.012826,
+    -0.200407
+   ],
+   "avg_hist_move": 0.1141,
+   "median_hist_move": 0.1246,
+   "max_hist_move": -0.200407,
+   "n_hist": 6,
+   "regime_20d": 0.0789,
+   "edge_ratio": 0.969,
+   "past_moves_beyond_breakevens": "4/6",
+   "notes": "half-size tier (0.85<edge<=1.10). 1.5x wings 146C/96P: credit mid 14.225, max loss mid 1077.5 / natural 1245 (146C 1.15/1.60, 96P 0.85/1.35) >> cap 140.07; stepped in to floor fly 137/105 (floor 0.9x16.70=15.03): max_loss_natural 650 does NOT fit 140.07 (gate blocks). Wing ticks 0.05, body legs 0.10. Floor fly is knife-edge: floor 15.03 vs 136/106 at 15 wide (fails either way).",
+   "call": {
+    "id": "ceb680a1-9a00-482e-9ae7-14509d408d58",
+    "bid": 7.9,
+    "ask": 9.1,
+    "oi": 287
+   },
+   "put": {
+    "id": "5392b20f-9292-4adb-a9bb-ef1a1ff82da4",
+    "bid": 7.6,
+    "ask": 8.8,
+    "oi": 52
+   },
+   "floor_fly": {
+    "call_strike": 137.0,
+    "put_strike": 105.0,
+    "call": {
+     "id": "490bf6fb-069b-4bbe-b7c7-efa2884ebbf3",
+     "bid": 2.6,
+     "ask": 3.3
+    },
+    "put": {
+     "id": "49b11e1a-4bc2-4d79-b4bb-b8e52eb4a843",
+     "bid": 2.3,
+     "ask": 2.7
+    },
+    "credit_mid": 11.25,
+    "credit_natural": 9.5,
+    "width": 16.0,
+    "max_loss_mid": 475.0,
+    "max_loss_natural": 650.0,
+    "breakevens": [
+     109.75,
+     132.25
+    ],
+    "tick": 0.05
+   },
+   "gate_0643": {
+    "input": "cand_CRDO_0650.json",
+    "exit_code": 3,
+    "tier": "near_miss",
+    "blocked_by": [
+     "circuit_breaker",
+     "name_risk_cap",
+     "max_loss_exceeds_cap",
+     "exit_not_feasible"
+    ],
+    "edge_ratio": 0.971,
+    "spread_worst_leg": 0.1463,
+    "name_risk_cap": 140.07,
+    "max_loss_floor": 565.0,
+    "circuit_breaker_input": "breaker.hold_input",
+    "news": "not checked (flags empty for the numbers only)"
+   },
+   "blocked": "size: the floor fly 105/121/137 risks 565 at the credit floor against 140.07 (near-miss tier); also the breaker hold"
+  },
+  "GTLB": {
+   "timing": "pm",
+   "spot": 45.95,
+   "prev_close": 46.22,
+   "intraday_pct": -0.0058,
+   "K": 46.0,
+   "strike_step": 0.5,
+   "straddle_mid": 6.525,
+   "straddle_pct": 0.142,
+   "atm_spread_pct": 0.2375,
+   "hist_moves": [
+    -0.105958,
+    -0.073545,
+    -0.127738,
+    -0.061798,
+    -0.02797,
+    0.0998
+   ],
+   "avg_hist_move": 0.0828,
+   "median_hist_move": 0.0867,
+   "max_hist_move": -0.127738,
+   "n_hist": 6,
+   "regime_20d": 0.0173,
+   "edge_ratio": 0.686,
+   "past_moves_beyond_breakevens": "3/6",
+   "notes": "atm_spread 0.2375 (wide, <0.25). 1.5x wings 56C/36P: 36P has no bid (0/0.75), 56C 0.05/0.85; credit mid 5.70, max loss mid 430 >> cap; stepped in to floor fly 52/40 (floor 0.9x6.525=5.87): max_loss_mid 157.5, natural 290, does NOT fit 140.07 (gate blocks). 40P bid size 1; low ATM call OI 19. Tick 0.05 (body 0.10).",
+   "call": {
+    "id": "a0e7adeb-06d4-49c3-8e47-b71c8565a990",
+    "bid": 3.0,
+    "ask": 3.8,
+    "oi": 19
+   },
+   "put": {
+    "id": "5264429d-270d-48c9-8927-19913797f140",
+    "bid": 2.75,
+    "ask": 3.5,
+    "oi": 125
+   },
+   "floor_fly": {
+    "call_strike": 52.0,
+    "put_strike": 40.0,
+    "call": {
+     "id": "3a6ac621-bddd-4fb6-9da6-4028665f7054",
+     "bid": 0.8,
+     "ask": 1.35
+    },
+    "put": {
+     "id": "c70a520a-b5d9-48b2-8b4f-3aea780a5c10",
+     "bid": 0.75,
+     "ask": 1.3
+    },
+    "credit_mid": 4.425,
+    "credit_natural": 3.1,
+    "width": 6.0,
+    "max_loss_mid": 157.5,
+    "max_loss_natural": 290.0,
+    "breakevens": [
+     41.575,
+     50.425
+    ],
+    "tick": 0.05
+   },
+   "gate_0643": {
+    "input": "cand_GTLB_0650.json",
+    "exit_code": 3,
+    "tier": "core",
+    "blocked_by": [
+     "circuit_breaker",
+     "name_risk_cap",
+     "exit_not_feasible"
+    ],
+    "edge_ratio": 0.6864,
+    "spread_worst_leg": 0.24,
+    "name_risk_cap": 140.07,
+    "max_loss_floor": 192.9,
+    "circuit_breaker_input": "breaker.hold_input",
+    "news": "not checked (flags empty for the numbers only)"
+   },
+   "blocked": "size: the floor fly 40/46/52 risks 193 at the credit floor against 140.07; also the breaker hold. Edge 0.69, spread 24%"
+  },
+  "M": {
+   "timing": "am",
+   "spot": 24.62,
+   "prev_close": 24.71,
+   "intraday_pct": -0.0036,
+   "K": 24.5,
+   "strike_step": 0.5,
+   "straddle_mid": 2.06,
+   "straddle_pct": 0.0837,
+   "atm_spread_pct": 0.233,
+   "hist_moves": [
+    -0.003322,
+    0.20682,
+    -0.011008,
+    0.047281,
+    0.005999,
+    -0.046955
+   ],
+   "avg_hist_move": 0.0536,
+   "median_hist_move": 0.029,
+   "max_hist_move": 0.20682,
+   "n_hist": 6,
+   "regime_20d": 0.0318,
+   "edge_ratio": 0.753,
+   "past_moves_beyond_breakevens": "1/6",
+   "notes": "first read spread 0.363 >0.25, re-read ~1m50s later 0.233 (kept; second read used for all numbers). 1.5x wings 27.5C/21.5P: max loss natural 178 > 140.07; step 1 27C/22P: natural 154 > 140.07; step 2 = 26.5C/22.5P (also the floor fly, floor 0.9x2.06=1.854): natural 119 FITS 140.07. Only M is an am reporter (all 6 past reports am). History tool was run for M before its spread re-read; moves used since it survived. Re-read interval 1m49s (short of 2-3 min).",
+   "call": {
+    "id": "a927e8aa-b65f-40fa-963b-b5676731d3d8",
+    "bid": 1.01,
+    "ask": 1.23,
+    "oi": 1225
+   },
+   "put": {
+    "id": "527357aa-1da6-4d66-8a27-3616b703ad80",
+    "bid": 0.81,
+    "ask": 1.07,
+    "oi": 350
+   },
+   "floor_fly": {
+    "call_strike": 26.5,
+    "put_strike": 22.5,
+    "call": {
+     "id": "f347ae77-e002-4416-a6a9-f3bd6c596c01",
+     "bid": 0.27,
+     "ask": 0.6
+    },
+    "put": {
+     "id": "5f604d3d-40cc-4bf1-8752-584714f3ed2c",
+     "bid": 0.22,
+     "ask": 0.41
+    },
+    "credit_mid": 1.31,
+    "credit_natural": 0.81,
+    "width": 2.0,
+    "max_loss_mid": 69.0,
+    "max_loss_natural": 119.0,
+    "breakevens": [
+     23.19,
+     25.81
+    ],
+    "tick": 0.01
+   },
+   "gate_0643": {
+    "input": "cand_M_0650.json",
+    "exit_code": 3,
+    "tier": "core",
+    "blocked_by": [
+     "spread_too_wide",
+     "circuit_breaker"
+    ],
+    "edge_ratio": 0.7521,
+    "spread_worst_leg": 0.2766,
+    "name_risk_cap": 140.07,
+    "max_loss_floor": 79.48,
+    "circuit_breaker_input": "breaker.hold_input",
+    "news": "not checked (flags empty for the numbers only)"
+   },
+   "blocked": "spread and the breaker hold: the gate reads the worse leg at 27.7% (the straddle 23.3%), over the 25% line. Size fits: 22.5/24.5/26.5 risks 79 at the floor (17% of the account). If the spread comes in by the sweep it is a breaker-only name: news check first, then a paper record (P089)."
+  },
+  "NTAP": {
+   "dropped": "no_expiry",
+   "spot": 168.395,
+   "intraday_pct": -0.0048
+  },
+  "BOX": {
+   "dropped": "no_expiry",
+   "spot": 44.01,
+   "intraday_pct": -0.0034
+  },
+  "TCOM": {
+   "dropped": "no_expiry",
+   "spot": 40.46,
+   "intraday_pct": -0.0189
+  },
+  "BMO": {
+   "dropped": "no_expiry",
+   "spot": 159.65,
+   "intraday_pct": 0.0065
+  },
+  "SIG": {
+   "dropped": "no_expiry",
+   "spot": 111.75,
+   "intraday_pct": -0.0137
+  },
+  "BNS": {
+   "dropped": "no_expiry",
+   "spot": 85.14,
+   "intraday_pct": 0.007
+  },
+  "CBRL": {
+   "dropped": "no_expiry",
+   "spot": 75.515,
+   "intraday_pct": -0.0028
+  }
+ },
+ "decision_0644": {
+  "at_utc": "2026-12-01T14:44:07Z",
+  "decision": "no_trade",
+  "reasons": [
+   "account breaker halted (held)",
+   "MDB, OKTA, MRVL: edge above 1.10",
+   "CRDO, GTLB: the floor fly is over the 140.07 name cap",
+   "M: at-the-money spread over 25% on the worse leg",
+   "seven names have no 12/04 expiry"
+  ],
+  "for_midday_and_the_sweep": "re-quote M (reports Wed before the open): with a spread at or under 25% it is breaker-only and gets a news check, then a paper record at the sweep. GTLB needs a max loss at the floor of 140.07 or less (193 now)."
+ }
 }

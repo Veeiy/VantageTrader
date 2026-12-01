@@ -1,0 +1,200 @@
+{
+ "MDB": {
+  "exit": 3,
+  "action": "no_trade",
+  "tier": null,
+  "blocked_by": [
+   "long_straddle_off",
+   "circuit_breaker",
+   "no_wings",
+   "invalid_max_loss",
+   "max_loss_exceeds_cap",
+   "exit_not_feasible"
+  ],
+  "edge": 1.447,
+  "spread": 0.0607,
+  "name_cap": 140.07,
+  "fly": {
+   "body": null,
+   "put_wing": null,
+   "call_wing": null,
+   "width": null,
+   "width_over_straddle": null,
+   "credit_mid": null,
+   "credit_natural": null,
+   "credit_floor": null,
+   "max_loss_floor": null,
+   "max_loss_natural": null,
+   "limit_start": null,
+   "limit_floor": null,
+   "breakevens_mid": null
+  },
+  "contracts": 0,
+  "phase": null
+ },
+ "OKTA": {
+  "exit": 3,
+  "action": "no_trade",
+  "tier": null,
+  "blocked_by": [
+   "long_straddle_off",
+   "circuit_breaker",
+   "no_wings",
+   "invalid_max_loss",
+   "max_loss_exceeds_cap",
+   "exit_not_feasible"
+  ],
+  "edge": 1.2723,
+  "spread": 0.1226,
+  "name_cap": 140.07,
+  "fly": {
+   "body": null,
+   "put_wing": null,
+   "call_wing": null,
+   "width": null,
+   "width_over_straddle": null,
+   "credit_mid": null,
+   "credit_natural": null,
+   "credit_floor": null,
+   "max_loss_floor": null,
+   "max_loss_natural": null,
+   "limit_start": null,
+   "limit_floor": null,
+   "breakevens_mid": null
+  },
+  "contracts": 0,
+  "phase": null
+ },
+ "MRVL": {
+  "exit": 3,
+  "action": "no_trade",
+  "tier": null,
+  "blocked_by": [
+   "no_edge",
+   "circuit_breaker",
+   "no_wings",
+   "invalid_max_loss",
+   "max_loss_exceeds_cap",
+   "exit_not_feasible"
+  ],
+  "edge": 1.2338,
+  "spread": 0.0462,
+  "name_cap": 140.07,
+  "fly": {
+   "body": null,
+   "put_wing": null,
+   "call_wing": null,
+   "width": null,
+   "width_over_straddle": null,
+   "credit_mid": null,
+   "credit_natural": null,
+   "credit_floor": null,
+   "max_loss_floor": null,
+   "max_loss_natural": null,
+   "limit_start": null,
+   "limit_floor": null,
+   "breakevens_mid": null
+  },
+  "contracts": 0,
+  "phase": null
+ },
+ "CRDO": {
+  "exit": 3,
+  "action": "no_trade",
+  "tier": "near_miss",
+  "blocked_by": [
+   "circuit_breaker",
+   "name_risk_cap",
+   "max_loss_exceeds_cap",
+   "exit_not_feasible"
+  ],
+  "edge": 0.971,
+  "spread": 0.1463,
+  "name_cap": 140.07,
+  "fly": {
+   "body": 121.0,
+   "put_wing": 105.0,
+   "call_wing": 137.0,
+   "width": 16.0,
+   "width_over_straddle": 0.9581,
+   "credit_mid": 11.25,
+   "credit_natural": 9.5,
+   "credit_floor": 10.35,
+   "max_loss_floor": 565.0,
+   "max_loss_natural": 650.0,
+   "limit_start": 11.25,
+   "limit_floor": 10.35,
+   "breakevens_mid": [
+    109.75,
+    132.25
+   ]
+  },
+  "contracts": 0,
+  "phase": null
+ },
+ "GTLB": {
+  "exit": 3,
+  "action": "no_trade",
+  "tier": "core",
+  "blocked_by": [
+   "circuit_breaker",
+   "name_risk_cap",
+   "exit_not_feasible"
+  ],
+  "edge": 0.6864,
+  "spread": 0.24,
+  "name_cap": 140.07,
+  "fly": {
+   "body": 46.0,
+   "put_wing": 40.0,
+   "call_wing": 52.0,
+   "width": 6.0,
+   "width_over_straddle": 0.9195,
+   "credit_mid": 4.425,
+   "credit_natural": 3.1,
+   "credit_floor": 4.071,
+   "max_loss_floor": 192.9,
+   "max_loss_natural": 290.0,
+   "limit_start": 4.45,
+   "limit_floor": 4.1,
+   "breakevens_mid": [
+    41.575,
+    50.425
+   ]
+  },
+  "contracts": 0,
+  "phase": null
+ },
+ "M": {
+  "exit": 3,
+  "action": "no_trade",
+  "tier": "core",
+  "blocked_by": [
+   "spread_too_wide",
+   "circuit_breaker"
+  ],
+  "edge": 0.7521,
+  "spread": 0.2766,
+  "name_cap": 140.07,
+  "fly": {
+   "body": 24.5,
+   "put_wing": 22.5,
+   "call_wing": 26.5,
+   "width": 2.0,
+   "width_over_straddle": 0.9709,
+   "credit_mid": 1.31,
+   "credit_natural": 0.81,
+   "credit_floor": 1.2052,
+   "max_loss_floor": 79.48,
+   "max_loss_natural": 119.0,
+   "limit_start": 1.31,
+   "limit_floor": 1.21,
+   "breakevens_mid": [
+    23.19,
+    25.81
+   ]
+  },
+  "contracts": 0,
+  "phase": null
+ }
+}

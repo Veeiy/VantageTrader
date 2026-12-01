@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01T14:38:14Z",
+ "as_of": "2026-12-01T14:44:07Z",
  "account_value": 466.89,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -3518,6 +3518,7 @@
   "paper_desk": "started 06:37 PT (waits for 07:15 itself)",
   "scan": "23 scanner rows saved; 13 in the window sent to one analyst (batch A); NLY listed, not news-checked",
   "rbrk": "99.18 at 06:37 PT, -15.0% from the 116.73 close",
-  "macro": "SPY +0.27%, QQQ +0.33%, IWM +0.05%, VIX 20.84 (-5.1%) at 06:37 PT: no veto"
+  "macro": "SPY +0.27%, QQQ +0.33%, IWM +0.05%, VIX 20.84 (-5.1%) at 06:37 PT: no veto",
+  "watchlist": "analyst back 06:43 PT: 6 priced, 7 with no 12/04 expiry; no trade (decision_0644). M is the one name whose fly fits the cap; its spread blocks it for now."
  }
 }

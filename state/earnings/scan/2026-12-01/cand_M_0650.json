@@ -1,0 +1,44 @@
+{
+ "symbol": "M",
+ "timing": "am",
+ "spot": 24.62,
+ "prev_close": 24.71,
+ "K": 24.5,
+ "call": {
+  "bid": 1.01,
+  "ask": 1.23
+ },
+ "put": {
+  "bid": 0.81,
+  "ask": 1.07
+ },
+ "hist_moves": [
+  -0.003322,
+  0.20682,
+  -0.011008,
+  0.047281,
+  0.005999,
+  -0.046955
+ ],
+ "regime_20d": 0.0318,
+ "flags": [],
+ "macro_veto": false,
+ "circuit_breaker": "halted 2026-11-24 06:52 PT at three losses in a row; held until Brad's words (reset breaker, or yes P092)",
+ "account_value": 466.89,
+ "open_risk_usd": 0.0,
+ "buying_power": 466.89,
+ "note": "no news check yet: flags empty for the numbers only",
+ "wings": {
+  "call_strike": 26.5,
+  "put_strike": 22.5,
+  "call": {
+   "bid": 0.27,
+   "ask": 0.6
+  },
+  "put": {
+   "bid": 0.22,
+   "ask": 0.41
+  }
+ },
+ "tick": 0.01
+}

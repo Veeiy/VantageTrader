@@ -1,0 +1,31 @@
+{
+ "symbol": "OKTA",
+ "timing": "pm",
+ "spot": 211.45,
+ "prev_close": 216.2,
+ "K": 212.5,
+ "call": {
+  "bid": 14.0,
+  "ask": 15.8
+ },
+ "put": {
+  "bid": 14.55,
+  "ask": 16.45
+ },
+ "hist_moves": [
+  -0.161554,
+  0.016055,
+  0.054599,
+  0.110259,
+  0.301415,
+  0.286341
+ ],
+ "regime_20d": 0.0425,
+ "flags": [],
+ "macro_veto": false,
+ "circuit_breaker": "halted 2026-11-24 06:52 PT at three losses in a row; held until Brad's words (reset breaker, or yes P092)",
+ "account_value": 466.89,
+ "open_risk_usd": 0.0,
+ "buying_power": 466.89,
+ "note": "no news check yet: flags empty for the numbers only"
+}

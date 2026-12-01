@@ -1,0 +1,31 @@
+{
+ "symbol": "MRVL",
+ "timing": "pm",
+ "spot": 147.5412,
+ "prev_close": 144.93,
+ "K": 148.0,
+ "call": {
+  "bid": 7.25,
+  "ask": 7.55
+ },
+ "put": {
+  "bid": 7.4,
+  "ask": 7.75
+ },
+ "hist_moves": [
+  -0.055547,
+  -0.186003,
+  0.078695,
+  0.183536,
+  0.030851,
+  -0.102837
+ ],
+ "regime_20d": 0.0676,
+ "flags": [],
+ "macro_veto": false,
+ "circuit_breaker": "halted 2026-11-24 06:52 PT at three losses in a row; held until Brad's words (reset breaker, or yes P092)",
+ "account_value": 466.89,
+ "open_risk_usd": 0.0,
+ "buying_power": 466.89,
+ "note": "no news check yet: flags empty for the numbers only"
+}
