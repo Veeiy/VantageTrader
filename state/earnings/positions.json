@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-30T21:34:37Z",
+ "as_of": "2026-12-01T13:54:26Z",
  "account_value": 466.89,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -495,7 +495,7 @@
   "note": "Brad added 800. No new trade: the entry window closed at 12:35 PT and nothing else on the list has edge. The money is the exit cushion."
  },
  "hand_order_watch": {
-  "last_query_utc": "2026-11-30T21:27:00Z",
+  "last_query_utc": "2026-12-01T13:54:00Z",
   "known_hand_order_ids": [
    "6afb68fd-21cf-47fd-a743-31dc2466a80c",
    "6afb6910-9fcc-44e9-8235-050faabbdeac",
@@ -3462,7 +3462,14 @@
    "P050"
   ],
   "hand_orders_after_the_close": "none (queried from 20:57Z at 21:27Z)",
-  "hub": "refreshed 21:34Z: book v26, model v27; old blobs deleted"
+  "hub": "refreshed 21:34Z: book v26, model v27; old blobs deleted",
+  "closes_official": {
+   "SPY": 732.92,
+   "QQQ": 658.15,
+   "IWM": 273.6,
+   "RBRK": 116.73,
+   "note": "the reflection wrote the last regular trades (732.055, 658.00, 273.59, 116.87); the official closes came in overnight"
+  }
  },
  "tuesday_2026-12-01": {
   "preopen_0552": "lease, timer, cash check against 466.89, official 11/30 closes",
@@ -3472,5 +3479,32 @@
   "pilot": "07:27 PT gate with the hold input; the tier cap now reads min(150, 30% of the account)",
   "daemon": "P090 day 4 of 5",
   "switches": "standby exit Tue 07:25 PT, plain alert Tue 08:00 PT, standby entry Tue 12:05 PT (all set)"
+ },
+ "check_2026-12-01_0554_preopen": {
+  "at_utc": "2026-12-01T13:54:26Z",
+  "lease": "head, taken 13:53:55Z",
+  "timer": "EXIT TIMER 06:36 PT started 05:54 PT with timer.sh",
+  "due_this_morning": "nothing: no position of any kind",
+  "hand_orders_since_mon_1327": "none (options and equity, from 2026-11-30T21:27Z)",
+  "positions": "none",
+  "cash": {
+   "now": 466.89,
+   "last_record": 466.89,
+   "explained": "unchanged"
+  },
+  "official_closes_2026-11-30": {
+   "SPY": 732.92,
+   "QQQ": 658.15,
+   "IWM": 273.6,
+   "RBRK": 116.73
+  },
+  "premarket_0554": {
+   "SPY": 735.83,
+   "QQQ": 661.59,
+   "IWM": 274.51,
+   "RBRK": 97.5
+  },
+  "rbrk": "97.50 before the open, -16.5% from the 116.73 close: under the 102 put wing of the narrowest allowed fly (102/117/132, max loss 509 at the floor). It was blocked on size and by the hold, never taken, not booked on paper. Scored from option history at the morning run.",
+  "for_the_0636_run": "nothing due; switches to move; scan for Tue pm / Wed am under the breaker hold and the 140.07 name cap"
  }
 }
