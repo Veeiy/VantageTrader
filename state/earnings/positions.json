@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01T15:16:57Z",
+ "as_of": "2026-12-01T15:28:05Z",
  "account_value": 466.89,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -3526,5 +3526,41 @@
   "daemon": "first account watch of the day started (to 17:22Z); P090 day 4 of 5",
   "paper_desk": "running since 06:37 PT",
   "pilot": "timer set for 07:27 PT"
+ },
+ "pilot_2026-12-01": {
+  "at_utc": "2026-12-01T15:28:05Z",
+  "gate": "intraday-gate with the hold input: exit 3",
+  "blocked_by": [
+   "circuit_breaker"
+  ],
+  "order": "none placed, none reviewed",
+  "vix_0725": 20.46,
+  "vix_prev_close": 21.96,
+  "vix_change": "-6.8%",
+  "IWM": 273.7,
+  "quotes_at_utc": "2026-12-01T15:27:30Z",
+  "fly_not_taken": {
+   "strikes": [
+    273,
+    274,
+    275
+   ],
+   "credit_mid": 0.75,
+   "credit_natural": 0.73,
+   "max_loss_floor": 27.0,
+   "breakevens_mid": [
+    273.25,
+    274.75
+   ],
+   "leg_ids": {
+    "274C": "d735a8eb-28c3-49db-b933-cdbb803f1edd",
+    "274P": "a83ed4e5-3bcb-4245-a02f-0a9702198ae5",
+    "275C": "d8104efd-9495-4c65-a16f-d61dfd02ad30",
+    "273P": "29990846-4166-4e60-a9f6-9b853c607453"
+   },
+   "note": "a 1-wide fly: the straddle is 1.40 and the nearest listed wing is one strike out (0.71x). The reflection prices its legs at the 10:57 PT exit from 5-minute bars."
+  },
+  "candidate": "state/earnings/daytrade/2026-12-01/pilot_candidate_0727.json",
+  "exit_timer": "none: no fly is open"
  }
 }
