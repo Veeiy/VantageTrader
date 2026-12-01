@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01T21:21:49Z",
+ "as_of": "2026-12-01T21:25:19Z",
  "account_value": 0.0,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -3712,10 +3712,13 @@
   "ends": "at the first check-in that reads 400 or more, or finds a position, shares or an order",
   "his_words": {
    "full cycle": "the full text runs on an empty account too",
+   "paper only": "the same as full cycle (the word offered to him at 11:49 PT)",
    "watch on": "the account watch alone keeps running",
-   "pause": "the seven trading tasks are disabled until \"resume\""
+   "pause": "the seven trading tasks, the Saturday research task and the three one-shot switches are disabled",
+   "resume": "the tasks are enabled and the three switches re-armed for the next trading day"
   },
-  "asked_him": "2026-12-01 11:49 PT: pause or paper only; no answer yet. His answer replaces P112."
+  "asked_him": "2026-12-01 11:49 PT: pause or paper only; no answer yet. His answer replaces P112.",
+  "replaces": "the 11:49 PT line 'until you answer I keep the cycle running as is': from 2026-12-02 the short form runs unless he says 'full cycle' or 'paper only'"
  },
  "reflection_2026-12-01": {
   "at_utc": "2026-12-01T21:21:49Z",
@@ -3760,7 +3763,22 @@
     "pnl_prints": 63.0,
     "after_cost": -50.2
    },
-   "correction": "the pre-open and 06:37 messages called it a full loss of about 509 from the stock price; priced, it was about flat before costs"
+   "correction": "the pre-open and 06:37 messages called it a full loss of about 509 from the stock price; priced, it was about flat before costs",
+   "at_the_live_exit_window": {
+    "bars": "5-minute last-trade prints, 06:35 to 06:50 PT",
+    "stock": "102.36, 98.96, 100.23 at the three bar closes",
+    "floor_fly_close_cost": [
+     11.79,
+     12.5,
+     12.39
+    ],
+    "pnl_prints_usd": [
+     -45,
+     -116,
+     -105
+    ],
+    "reading": "a loss of about 45 to 115 on prints before the cost of legging (about 80 at 7% of the credit): not the 509 of the morning message and not flat"
+   }
   },
   "pilot_not_taken": {
    "fly": "IWM 273/274/275, credit 0.75 at the mid at 07:27 PT",

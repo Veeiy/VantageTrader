@@ -101,5 +101,39 @@
    "pnl_at_exit_bar_close_usd": 3.0,
    "max_loss_usd": 1583.0
   }
- ]
+ ],
+ "floor_fly_at_the_live_exit_window": {
+  "why": "the scoring bar is 07:00 PT; a live exit starts at 06:38 PT, when the stock was about 3 points lower",
+  "entry_credit_prints": 11.34,
+  "bars_5min_closes": {
+   "14:35Z": {
+    "stock": 102.36,
+    "117C": 0.4,
+    "117P": 15.6,
+    "102P": 4.2,
+    "132C": 0.01,
+    "cost": 11.79,
+    "pnl": -45
+   },
+   "14:40Z": {
+    "stock": 98.955,
+    "117C": 0.01,
+    "117P": 18.15,
+    "102P": 5.65,
+    "132C": 0.01,
+    "cost": 12.5,
+    "pnl": -116
+   },
+   "14:45Z": {
+    "stock": 100.2251,
+    "117C": 0.3,
+    "117P": 17.3,
+    "102P": 5.2,
+    "132C": 0.01,
+    "cost": 12.39,
+    "pnl": -105
+   }
+  },
+  "note": "thin single prints, legs not simultaneous"
+ }
 }
