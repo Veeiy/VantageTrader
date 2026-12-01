@@ -801,5 +801,225 @@
    "seven names have no 12/04 expiry"
   ],
   "for_midday_and_the_sweep": "re-quote M (reports Wed before the open): with a spread at or under 25% it is breaker-only and gets a news check, then a paper record at the sweep. GTLB needs a max loss at the floor of 140.07 or less (193 now)."
+ },
+ "midday_0947": {
+  "quotes_at_utc": "2026-12-01T17:46:12Z to 17:47:09Z",
+  "macro": {
+   "at_utc": "2026-12-01T17:46:15Z",
+   "SPY": "+0.76% (738.51 vs 732.92)",
+   "QQQ": "+1.41% (667.45 vs 658.15)",
+   "IWM": "+0.94% (276.17 vs 273.60)",
+   "VIX": "19.65 at 17:46:01Z vs 21.96 (-10.5%)",
+   "veto": "none"
+  },
+  "M": {
+   "spot": 25.09,
+   "intraday": "+1.5%",
+   "K": 25.0,
+   "body_moved": "from 24.5 this morning: the strike nearest spot is 25 now",
+   "legs": {
+    "25C": {
+     "id": "50632aa6-703a-4645-914c-c4f78f56447a",
+     "bid": 1.05,
+     "ask": 1.16
+    },
+    "25P": {
+     "id": "0aaaba09-2425-44f9-9d68-1866f00138ee",
+     "bid": 0.94,
+     "ask": 1.08
+    },
+    "28C": {
+     "id": "7a9eba73-ce43-45aa-9b1c-edc0184b0c3f",
+     "bid": 0.16,
+     "ask": 0.23
+    },
+    "22P": {
+     "id": "b25c6afa-761d-49f2-a1b7-a4fb8af1899f",
+     "bid": 0.07,
+     "ask": 0.16
+    },
+    "27.5C": {
+     "id": "aafe7861-3a2e-4328-b038-42ac950742b3",
+     "bid": 0.18,
+     "ask": 0.35
+    },
+    "22.5P": {
+     "id": "5f604d3d-40cc-4bf1-8752-584714f3ed2c",
+     "bid": 0.15,
+     "ask": 0.21
+    },
+    "27C": {
+     "id": "161ae287-44e8-43e0-b2e5-da58a0acbec9",
+     "bid": 0.25,
+     "ask": 0.4
+    },
+    "23P": {
+     "id": "a953ba57-de78-4106-bef7-90c6dae3882b",
+     "bid": 0.27,
+     "ask": 0.3
+    }
+   },
+   "straddle_mid": 2.115,
+   "straddle_pct": 0.0843,
+   "past_reports": 6,
+   "report": "2026-12-02 am, verified in get_earnings_results",
+   "gate": {
+    "input": "cand_M_0947.json",
+    "exit_code": 3,
+    "tier": "core",
+    "blocked_by": [
+     "circuit_breaker"
+    ],
+    "edge_ratio": 0.7467,
+    "intraday_move": 0.015378,
+    "spread": {
+     "call": 0.0995,
+     "put": 0.1386,
+     "straddle": 0.1182,
+     "worst": 0.1386
+    },
+    "fly": {
+     "put_wing": 22.0,
+     "body": 25.0,
+     "call_wing": 28.0,
+     "width": 3.0,
+     "width_over_straddle": 1.4184,
+     "credit_mid": 1.805,
+     "credit_natural": 1.6,
+     "credit_floor": 1.6606,
+     "max_loss_mid": 119.5,
+     "max_loss_floor": 133.94,
+     "max_loss_natural": 140.0,
+     "limit_start": 1.81,
+     "limit_floor": 1.67,
+     "breakevens_mid": [
+      23.195,
+      26.805
+     ]
+    },
+    "name_risk_cap": 140.07,
+    "name_target": 93.38
+   },
+   "reading": "BREAKER-ONLY: every other gate passes on the 1.5x wings (22/25/28, 1.42x the straddle). Max loss 133.94 at the credit floor is 28.7% of the account, inside the 30% line. The spread came in from 27.7% on the worse leg to 13.9%.",
+   "next": "news check dispatched 09:48 PT (state/earnings/scan/2026-12-01/news_M.json); the 11:46 sweep re-quotes, runs the gate and writes the paper record if the breaker is still the only block and no hard flag came back (P089). No live order while the hold stands."
+  },
+  "CRDO": {
+   "spot": 120.89,
+   "intraday": "+0.4%",
+   "K": 121.0,
+   "straddle_mid": 16.05,
+   "gate": {
+    "input": "cand_CRDO_0947.json",
+    "exit_code": 3,
+    "tier": "near_miss",
+    "blocked_by": [
+     "circuit_breaker",
+     "name_risk_cap",
+     "max_loss_exceeds_cap",
+     "exit_not_feasible"
+    ],
+    "edge_ratio": 1.0113,
+    "intraday_move": 0.00382,
+    "spread": {
+     "call": 0.0741,
+     "put": 0.0881,
+     "straddle": 0.081,
+     "worst": 0.0881
+    },
+    "fly": {
+     "put_wing": 105.0,
+     "body": 121.0,
+     "call_wing": 137.0,
+     "width": 16.0,
+     "width_over_straddle": 0.9969,
+     "credit_mid": 11.325,
+     "credit_natural": 10.15,
+     "credit_floor": 10.419,
+     "max_loss_mid": 467.5,
+     "max_loss_floor": 558.1,
+     "max_loss_natural": 585.0,
+     "limit_start": 11.35,
+     "limit_floor": 10.45,
+     "breakevens_mid": [
+      109.675,
+      132.325
+     ]
+    },
+    "name_risk_cap": 140.07,
+    "name_target": 46.69
+   },
+   "reading": "edge 1.01 (near-miss); the spread is in to 8.8% but the floor fly still risks 558 at the floor against 140.07"
+  },
+  "GTLB": {
+   "spot": 46.025,
+   "intraday": "-0.4%",
+   "K": 46.0,
+   "straddle_mid": 6.025,
+   "gate": {
+    "input": "cand_GTLB_0947.json",
+    "exit_code": 3,
+    "tier": "core",
+    "blocked_by": [
+     "circuit_breaker",
+     "name_risk_cap",
+     "exit_not_feasible"
+    ],
+    "edge_ratio": 0.7439,
+    "intraday_move": -0.004219,
+    "spread": {
+     "call": 0.1333,
+     "put": 0.1818,
+     "straddle": 0.1577,
+     "worst": 0.1818
+    },
+    "fly": {
+     "put_wing": 40.0,
+     "body": 46.0,
+     "call_wing": 52.0,
+     "width": 6.0,
+     "width_over_straddle": 0.9959,
+     "credit_mid": 4.225,
+     "credit_natural": 3.5,
+     "credit_floor": 3.887,
+     "max_loss_mid": 177.5,
+     "max_loss_floor": 211.3,
+     "max_loss_natural": 250.0,
+     "limit_start": 4.25,
+     "limit_floor": 3.9,
+     "breakevens_mid": [
+      41.775,
+      50.225
+     ]
+    },
+    "name_risk_cap": 140.07,
+    "name_target": 93.38
+   },
+   "reading": "edge 0.74; 40/46/52 risks 211 at the floor against 140.07 (a 5.5-wide fly would still be near 180: not quoted)"
+  },
+  "MDB": {
+   "spot": 333.75,
+   "intraday": "+1.8%",
+   "reading": "morning body 327.5 straddle 46.70 with the stock 6 points off it; edge stays far above 1.10 (1.45 this morning): not re-priced at a new body"
+  },
+  "OKTA": {
+   "spot": 206.74,
+   "intraday": "-4.4%",
+   "reading": "morning body 212.5 straddle 30.25 with the stock 6 points off it; edge 1.27 this morning, still above 1.10: not re-priced"
+  },
+  "MRVL": {
+   "spot": 152.49,
+   "intraday": "+5.2%",
+   "reading": "edge 1.23 this morning and now also up more than 5% on the day: blocked twice"
+  }
+ },
+ "decision_0948": {
+  "at_utc": "2026-12-01T17:48:21Z",
+  "decision": "no_trade",
+  "reasons": [
+   "account breaker halted (held): the only block on M",
+   "CRDO, GTLB: size",
+   "MDB, OKTA, MRVL: edge (MRVL also the intraday move)"
+  ],
+  "for_the_sweep": "M is the first breaker-only earnings name since 11/25: re-quote at 11:46, gate, news file, then a paper record with paper_plan.marks = the Wed 12/02 morning run. Run the exit-time projection for it (H015 data)."
  }
 }

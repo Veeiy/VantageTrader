@@ -1,0 +1,44 @@
+{
+ "symbol": "CRDO",
+ "timing": "pm",
+ "spot": 120.89,
+ "prev_close": 120.43,
+ "K": 121.0,
+ "call": {
+  "bid": 7.8,
+  "ask": 8.4
+ },
+ "put": {
+  "bid": 7.6,
+  "ask": 8.3
+ },
+ "wings": {
+  "call_strike": 137.0,
+  "put_strike": 105.0,
+  "call": {
+   "bid": 2.4,
+   "ask": 3.0
+  },
+  "put": {
+   "bid": 1.8,
+   "ask": 2.25
+  }
+ },
+ "hist_moves": [
+  0.147965,
+  0.073976,
+  0.101151,
+  -0.148135,
+  0.012826,
+  -0.200407
+ ],
+ "regime_20d": 0.0789,
+ "flags": [],
+ "macro_veto": false,
+ "circuit_breaker": "halted 2026-11-24 06:52 PT at three losses in a row; held until Brad's words (reset breaker, or yes P092)",
+ "tick": 0.05,
+ "account_value": 466.89,
+ "open_risk_usd": 0.0,
+ "buying_power": 466.89,
+ "note": "midday re-quote 09:46 to 09:47 PT; no news check yet (flags empty for the numbers only)"
+}

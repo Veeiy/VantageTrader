@@ -1,0 +1,193 @@
+{
+ "M": {
+  "exit": 3,
+  "action": "no_trade",
+  "tier": "core",
+  "blocked_by": [
+   "circuit_breaker"
+  ],
+  "phase": null,
+  "contracts": 0,
+  "metrics": {
+   "intraday_move": 0.015378,
+   "edge_ratio": 0.7467,
+   "avg_hist_move": 0.053564,
+   "regime_ratio": 0.5937
+  },
+  "implied": 0.084297,
+  "spread": {
+   "call": 0.0995,
+   "put": 0.1386,
+   "straddle": 0.1182,
+   "worst": 0.1386
+  },
+  "fly": {
+   "body": 25.0,
+   "call_wing": 28.0,
+   "put_wing": 22.0,
+   "width_call": 3.0,
+   "width_put": 3.0,
+   "width": 3.0,
+   "width_over_straddle": 1.4184,
+   "narrow_width_over_straddle": 1.4184,
+   "credit_mid": 1.805,
+   "credit_natural": 1.6,
+   "credit_floor": 1.6606,
+   "limit_start": 1.81,
+   "limit_floor": 1.67,
+   "tick": 0.01,
+   "limit_step": 0.05,
+   "max_loss_mid": 119.5,
+   "max_loss_natural": 140.0,
+   "max_loss_floor": 133.94,
+   "max_profit_mid": 180.5,
+   "breakevens_mid": [
+    23.195,
+    26.805
+   ],
+   "valid": true,
+   "fillable": true
+  },
+  "risk": {
+   "risk_cap": 466.89,
+   "open_risk_usd": 0.0,
+   "budget_before": 466.89,
+   "exit_reserve_per_contract": 50.0,
+   "spread_band_cap": 350.0,
+   "name_risk_cap": 140.07,
+   "name_ceiling_usd": 140.07,
+   "name_target": 93.38,
+   "this_trade_usd": 0.0,
+   "budget_left": 466.89
+  }
+ },
+ "CRDO": {
+  "exit": 3,
+  "action": "no_trade",
+  "tier": "near_miss",
+  "blocked_by": [
+   "circuit_breaker",
+   "name_risk_cap",
+   "max_loss_exceeds_cap",
+   "exit_not_feasible"
+  ],
+  "phase": null,
+  "contracts": 0,
+  "metrics": {
+   "intraday_move": 0.00382,
+   "edge_ratio": 1.0113,
+   "avg_hist_move": 0.114077,
+   "regime_ratio": 0.6916
+  },
+  "implied": 0.132765,
+  "spread": {
+   "call": 0.0741,
+   "put": 0.0881,
+   "straddle": 0.081,
+   "worst": 0.0881
+  },
+  "fly": {
+   "body": 121.0,
+   "call_wing": 137.0,
+   "put_wing": 105.0,
+   "width_call": 16.0,
+   "width_put": 16.0,
+   "width": 16.0,
+   "width_over_straddle": 0.9969,
+   "narrow_width_over_straddle": 0.9969,
+   "credit_mid": 11.325,
+   "credit_natural": 10.15,
+   "credit_floor": 10.419,
+   "limit_start": 11.35,
+   "limit_floor": 10.45,
+   "tick": 0.05,
+   "limit_step": 0.1,
+   "max_loss_mid": 467.5,
+   "max_loss_natural": 585.0,
+   "max_loss_floor": 558.1,
+   "max_profit_mid": 1132.5,
+   "breakevens_mid": [
+    109.675,
+    132.325
+   ],
+   "valid": true,
+   "fillable": true
+  },
+  "risk": {
+   "risk_cap": 466.89,
+   "open_risk_usd": 0.0,
+   "budget_before": 466.89,
+   "exit_reserve_per_contract": 50.0,
+   "spread_band_cap": null,
+   "name_risk_cap": 140.07,
+   "name_ceiling_usd": 140.07,
+   "name_target": 46.69,
+   "this_trade_usd": 0.0,
+   "budget_left": 466.89
+  }
+ },
+ "GTLB": {
+  "exit": 3,
+  "action": "no_trade",
+  "tier": "core",
+  "blocked_by": [
+   "circuit_breaker",
+   "name_risk_cap",
+   "exit_not_feasible"
+  ],
+  "phase": null,
+  "contracts": 0,
+  "metrics": {
+   "intraday_move": -0.004219,
+   "edge_ratio": 0.7439,
+   "avg_hist_move": 0.082802,
+   "regime_ratio": 0.2089
+  },
+  "implied": 0.130907,
+  "spread": {
+   "call": 0.1333,
+   "put": 0.1818,
+   "straddle": 0.1577,
+   "worst": 0.1818
+  },
+  "fly": {
+   "body": 46.0,
+   "call_wing": 52.0,
+   "put_wing": 40.0,
+   "width_call": 6.0,
+   "width_put": 6.0,
+   "width": 6.0,
+   "width_over_straddle": 0.9959,
+   "narrow_width_over_straddle": 0.9959,
+   "credit_mid": 4.225,
+   "credit_natural": 3.5,
+   "credit_floor": 3.887,
+   "limit_start": 4.25,
+   "limit_floor": 3.9,
+   "tick": 0.05,
+   "limit_step": 0.1,
+   "max_loss_mid": 177.5,
+   "max_loss_natural": 250.0,
+   "max_loss_floor": 211.3,
+   "max_profit_mid": 422.5,
+   "breakevens_mid": [
+    41.775,
+    50.225
+   ],
+   "valid": true,
+   "fillable": true
+  },
+  "risk": {
+   "risk_cap": 466.89,
+   "open_risk_usd": 0.0,
+   "budget_before": 466.89,
+   "exit_reserve_per_contract": 50.0,
+   "spread_band_cap": 350.0,
+   "name_risk_cap": 140.07,
+   "name_ceiling_usd": 140.07,
+   "name_target": 93.38,
+   "this_trade_usd": 0.0,
+   "budget_left": 466.89
+  }
+ }
+}
