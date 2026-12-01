@@ -1,0 +1,26 @@
+{
+ "symbol": "M",
+ "body": 25.0,
+ "call_wing": 28.0,
+ "put_wing": 22.0,
+ "credit": 1.785,
+ "quantity": 1,
+ "close": 25.075,
+ "spot_base": 25.075,
+ "sigma_base": 0.0728,
+ "spots": [
+  24.992,
+  30.261,
+  24.799,
+  26.261,
+  25.225,
+  23.898
+ ],
+ "sigmas": [
+  0.0597,
+  0.0728,
+  0.0895
+ ],
+ "slippage_usd": 4.8,
+ "wing_sigma_mult": 1.1
+}

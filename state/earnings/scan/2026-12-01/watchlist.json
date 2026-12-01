@@ -924,7 +924,8 @@
      "soft:2024_arkhouse_brigade_bid_ended",
      "soft:retail_peer_reports_same_week"
     ]
-   }
+   },
+   "stale_account_value": "The gate ran with account_value 466.89, read at the pre-open. Brad's transfer of 466.89 out had posted at 07:06 PT; the balance was 0. On the real balance M was blocked by four gates, not by the breaker alone."
   },
   "CRDO": {
    "spot": 120.89,
@@ -1044,5 +1045,185 @@
    "MDB, OKTA, MRVL: edge (MRVL also the intraday move)"
   ],
   "for_the_sweep": "M is the first breaker-only earnings name since 11/25: re-quote at 11:46, gate, news file, then a paper record with paper_plan.marks = the Wed 12/02 morning run. Run the exit-time projection for it (H015 data)."
+ },
+ "sweep_1148": {
+  "quotes_at_utc": "2026-12-01T19:48:14Z to 19:48:26Z",
+  "account": {
+   "total_value": 0.0,
+   "cash": 0.0,
+   "buying_power": 0.0,
+   "read_at_utc": "2026-12-01T19:47:40Z",
+   "why": "Brad's transfer of 466.89 out of the brokerage, posted 2026-12-01 07:06 PT (cash_flows in positions.json)"
+  },
+  "macro": {
+   "at_utc": "2026-12-01T19:48:17Z",
+   "SPY": "+0.84% (739.04 vs 732.92)",
+   "QQQ": "+1.74% (669.59 vs 658.15)",
+   "IWM": "+0.81% (275.82 vs 273.60)",
+   "VIX": "19.30 at 19:48:16Z vs 21.96 (-12.1%)",
+   "veto": "none"
+  },
+  "M": {
+   "spot": 25.075,
+   "intraday": "+1.5%",
+   "K": 25.0,
+   "legs": {
+    "25C": {
+     "id": "50632aa6-703a-4645-914c-c4f78f56447a",
+     "bid": 1.03,
+     "ask": 1.16
+    },
+    "25P": {
+     "id": "0aaaba09-2425-44f9-9d68-1866f00138ee",
+     "bid": 0.95,
+     "ask": 1.05
+    },
+    "28C": {
+     "id": "7a9eba73-ce43-45aa-9b1c-edc0184b0c3f",
+     "bid": 0.16,
+     "ask": 0.23
+    },
+    "22P": {
+     "id": "b25c6afa-761d-49f2-a1b7-a4fb8af1899f",
+     "bid": 0.08,
+     "ask": 0.15
+    }
+   },
+   "next_expiry_2026-12-11": {
+    "25C": {
+     "id": "4c5aa5ed-b9eb-48c2-8269-362aa9d7fad7",
+     "bid": 1.26,
+     "ask": 1.41,
+     "iv": 0.7793
+    },
+    "25P": {
+     "id": "eabc36d9-b018-42e6-a06d-3fbb471d9c91",
+     "bid": 1.09,
+     "ask": 1.27,
+     "iv": 0.7422
+    }
+   },
+   "straddle_mid": 2.095,
+   "flags": [
+    "soft:takeover_chatter_no_offer",
+    "soft:2024_arkhouse_brigade_bid_ended",
+    "soft:retail_peer_reports_same_week"
+   ],
+   "gate_as_the_account_stands": {
+    "input": "cand_M_1148_actual.json",
+    "exit_code": 3,
+    "blocked_by": [
+     "circuit_breaker",
+     "name_risk_cap",
+     "max_loss_exceeds_cap",
+     "exit_not_feasible"
+    ],
+    "account_value": 0.0
+   },
+   "gate_at_this_mornings_value": {
+    "input": "cand_M_1148_hypothetical.json",
+    "exit_code": 3,
+    "tier": "core",
+    "blocked_by": [
+     "circuit_breaker"
+    ],
+    "edge_ratio": 0.7534,
+    "spread": {
+     "call": 0.1187,
+     "put": 0.1,
+     "straddle": 0.1098,
+     "worst": 0.1187
+    },
+    "fly": {
+     "put_wing": 22.0,
+     "body": 25.0,
+     "call_wing": 28.0,
+     "width": 3.0,
+     "width_over_straddle": 1.432,
+     "credit_mid": 1.785,
+     "credit_natural": 1.6,
+     "credit_floor": 1.6422,
+     "max_loss_mid": 121.5,
+     "max_loss_floor": 135.78,
+     "max_loss_natural": 140.0,
+     "limit_start": 1.79,
+     "limit_floor": 1.65,
+     "breakevens_mid": [
+      23.215,
+      26.785
+     ]
+    },
+    "account_value": 466.89,
+    "label": "HYPOTHETICAL: what the gate reads at the 466.89 the account held until 07:06 PT. Not the state of the account."
+   },
+   "exit_time_projection": {
+    "input": "project_M_1148.json",
+    "output": "project_M_1148_out.json",
+    "front_iv": 1.1503,
+    "back_iv": 0.7607,
+    "ambient_daily_vol": 0.0312,
+    "sigma_multiplier": 1.35,
+    "sigma_base": 0.0728,
+    "by_past_move_usd_mid": [
+     45.22,
+     -101.49,
+     44.51,
+     23.88,
+     44.56,
+     26.36
+    ],
+    "average_mid": 13.8,
+    "average_after_slippage": 9.0,
+    "slippage_usd": 4.8,
+    "wins": "5 of 6",
+    "best": 45.2,
+    "worst": -101.5,
+    "reading": "a thin payoff: about +9 a contract on its own history against a max loss of 136; one past move in six (+20.7%) costs 101"
+   },
+   "paper_record": "none. P089 books a name whose only failed gate is the breaker; on the real balance four gates fail. The reflection of 12/02 scores M from option history with these leg ids."
+  },
+  "CRDO": {
+   "spot": 121.22,
+   "K": 121.0,
+   "straddle_mid": 17.65,
+   "edge_ratio": 0.9209,
+   "floor_fly_max_loss_mid": 422.5,
+   "blocked_by": [
+    "circuit_breaker",
+    "name_risk_cap",
+    "max_loss_exceeds_cap",
+    "exit_not_feasible"
+   ]
+  },
+  "GTLB": {
+   "spot": 46.11,
+   "K": 46.0,
+   "straddle_mid": 6.1,
+   "edge_ratio": 0.7356,
+   "floor_fly_max_loss_floor": 195.2,
+   "blocked_by": [
+    "circuit_breaker",
+    "name_risk_cap",
+    "max_loss_exceeds_cap",
+    "exit_not_feasible"
+   ]
+  },
+  "MDB": "335.56 (+2.3%): edge-blocked (1.45 this morning)",
+  "OKTA": "206.00 (-4.7%): edge-blocked (1.27)",
+  "MRVL": "155.04 (+7.0%): edge 1.23 and up more than 7% on the day"
+ },
+ "decision_1149": {
+  "at_utc": "2026-12-01T19:49:57Z",
+  "decision": "no_trade",
+  "sweep": "final (11:46 PT run)",
+  "reasons": [
+   "the account holds 0: total risk cap 0, name cap 0, no buying power",
+   "the breaker hold stands as well; under 400 of account value the engine halts on its own rule too",
+   "MDB, OKTA, MRVL: edge"
+  ],
+  "orders": "none placed, none reviewed",
+  "paper_records": "none: no name is blocked by the breaker alone on the real balance",
+  "correction": "the midday decision (decision_0948) called M breaker-only on an account value of 466.89 that had been stale since 07:06 PT; the pilot gate of 07:27 PT used the same stale figure",
+  "standby_entry_switch": "moved to Wed 2026-12-02 12:05 PT"
  }
 }

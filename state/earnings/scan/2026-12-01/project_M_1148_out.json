@@ -1,0 +1,74 @@
+{
+  "projections": [
+    {
+      "symbol": "M",
+      "quantity": 1.0,
+      "credit": 1.785,
+      "structure": {
+        "body": 25.0,
+        "call_wing": 28.0,
+        "put_wing": 22.0
+      },
+      "base": {
+        "spot": 25.075,
+        "sigma": 0.0728,
+        "legs": {
+          "body_call": 0.7651,
+          "body_put": 0.6901,
+          "wing_call": 0.0816,
+          "wing_put": 0.0403,
+          "close_cost": 1.3333
+        },
+        "close_cost": 1.3333,
+        "pnl_mid_usd": 45.17,
+        "pnl_after_slippage_usd": 40.37
+      },
+      "grid_pnl_mid_usd": [
+        {
+          "spot": 24.992,
+          "sigma_0.060": 63.92,
+          "sigma_0.073": 45.22,
+          "sigma_0.089": 26.69
+        },
+        {
+          "spot": 30.261,
+          "sigma_0.060": -110.45,
+          "sigma_0.073": -101.49,
+          "sigma_0.089": -89.25
+        },
+        {
+          "spot": 24.799,
+          "sigma_0.060": 63.07,
+          "sigma_0.073": 44.51,
+          "sigma_0.089": 26.07
+        },
+        {
+          "spot": 26.261,
+          "sigma_0.060": 32.86,
+          "sigma_0.073": 23.88,
+          "sigma_0.089": 13.33
+        },
+        {
+          "spot": 25.225,
+          "sigma_0.060": 62.76,
+          "sigma_0.073": 44.56,
+          "sigma_0.089": 26.43
+        },
+        {
+          "spot": 23.898,
+          "sigma_0.060": 38.27,
+          "sigma_0.073": 26.36,
+          "sigma_0.089": 13.32
+        }
+      ],
+      "range_pnl_mid_usd": [
+        -110.45,
+        63.92
+      ],
+      "assumptions": {
+        "wing_sigma_mult": 1.1,
+        "slippage_usd": 4.8
+      }
+    }
+  ]
+}

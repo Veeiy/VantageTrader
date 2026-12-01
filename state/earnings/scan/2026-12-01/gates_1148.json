@@ -1,0 +1,277 @@
+{
+ "M": {
+  "as_the_account_stands": {
+   "exit": 3,
+   "file": "state/earnings/scan/2026-12-01/cand_M_1148_actual.json",
+   "action": "no_trade",
+   "tier": "core",
+   "blocked_by": [
+    "circuit_breaker",
+    "name_risk_cap",
+    "max_loss_exceeds_cap",
+    "exit_not_feasible"
+   ],
+   "contracts": 0,
+   "prudential": [],
+   "edge": 0.7534,
+   "intraday": 0.014771,
+   "spread": {
+    "call": 0.1187,
+    "put": 0.1,
+    "straddle": 0.1098,
+    "worst": 0.1187
+   },
+   "fly": {
+    "put_wing": 22.0,
+    "body": 25.0,
+    "call_wing": 28.0,
+    "width": 3.0,
+    "width_over_straddle": 1.432,
+    "credit_mid": 1.785,
+    "credit_natural": 1.6,
+    "credit_floor": 1.6422,
+    "max_loss_mid": 121.5,
+    "max_loss_floor": 135.78,
+    "max_loss_natural": 140.0,
+    "limit_start": 1.79,
+    "limit_floor": 1.65,
+    "breakevens_mid": [
+     23.215,
+     26.785
+    ]
+   },
+   "risk": {
+    "risk_cap": 0.0,
+    "open_risk_usd": 0.0,
+    "budget_before": 0.0,
+    "exit_reserve_per_contract": 50.0,
+    "spread_band_cap": null,
+    "name_risk_cap": 0.0,
+    "name_ceiling_usd": 0.0,
+    "name_target": 0.0,
+    "this_trade_usd": 0.0,
+    "budget_left": 0.0
+   },
+   "fails": [
+    [
+     "circuit_breaker",
+     "None"
+    ],
+    [
+     "name_risk",
+     "target 0.0 (phase final): planned 0 more, 0 now, 0 later; held 0 with max loss 0.0; the 30% per-name ceiling (P044) is the limit here: 0.0 of an account of 0.0"
+    ],
+    [
+     "risk_budget",
+     "cap 0.0 - open risk 0.0 = 0.0; needs max loss at floor + $50 reserve per contract"
+    ],
+    [
+     "exit_feasible",
+     "one in-the-money short leg at the wing costs about 330.0 (1.1 x width x 100); buying power 0.0 less the entry leaves -135.78; at most 0 contract(s) fit"
+    ]
+   ]
+  },
+  "at_the_last_funded_value": {
+   "exit": 3,
+   "file": "state/earnings/scan/2026-12-01/cand_M_1148_hypothetical.json",
+   "action": "no_trade",
+   "tier": "core",
+   "blocked_by": [
+    "circuit_breaker"
+   ],
+   "contracts": 0,
+   "prudential": [],
+   "edge": 0.7534,
+   "intraday": 0.014771,
+   "spread": {
+    "call": 0.1187,
+    "put": 0.1,
+    "straddle": 0.1098,
+    "worst": 0.1187
+   },
+   "fly": {
+    "put_wing": 22.0,
+    "body": 25.0,
+    "call_wing": 28.0,
+    "width": 3.0,
+    "width_over_straddle": 1.432,
+    "credit_mid": 1.785,
+    "credit_natural": 1.6,
+    "credit_floor": 1.6422,
+    "max_loss_mid": 121.5,
+    "max_loss_floor": 135.78,
+    "max_loss_natural": 140.0,
+    "limit_start": 1.79,
+    "limit_floor": 1.65,
+    "breakevens_mid": [
+     23.215,
+     26.785
+    ]
+   },
+   "risk": {
+    "risk_cap": 466.89,
+    "open_risk_usd": 0.0,
+    "budget_before": 466.89,
+    "exit_reserve_per_contract": 50.0,
+    "spread_band_cap": null,
+    "name_risk_cap": 140.07,
+    "name_ceiling_usd": 140.07,
+    "name_target": 93.38,
+    "this_trade_usd": 0.0,
+    "budget_left": 466.89
+   },
+   "fails": [
+    [
+     "circuit_breaker",
+     "None"
+    ]
+   ]
+  }
+ },
+ "CRDO": {
+  "as_the_account_stands": {
+   "exit": 3,
+   "file": "state/earnings/scan/2026-12-01/cand_CRDO_1148_actual.json",
+   "action": "no_trade",
+   "tier": "near_miss",
+   "blocked_by": [
+    "circuit_breaker",
+    "name_risk_cap",
+    "max_loss_exceeds_cap",
+    "exit_not_feasible"
+   ],
+   "contracts": 0,
+   "prudential": [],
+   "edge": 0.9209,
+   "intraday": 0.00656,
+   "spread": {
+    "call": 0.0552,
+    "put": 0.0698,
+    "straddle": 0.0623,
+    "worst": 0.0698
+   },
+   "fly": {
+    "put_wing": 105.0,
+    "body": 121.0,
+    "call_wing": 137.0,
+    "width": 16.0,
+    "width_over_straddle": 0.9065,
+    "credit_mid": 11.775,
+    "credit_natural": 10.7,
+    "credit_floor": 10.833,
+    "max_loss_mid": 422.5,
+    "max_loss_floor": 516.7,
+    "max_loss_natural": 530.0,
+    "limit_start": 11.8,
+    "limit_floor": 10.85,
+    "breakevens_mid": [
+     109.225,
+     132.775
+    ]
+   },
+   "risk": {
+    "risk_cap": 0.0,
+    "open_risk_usd": 0.0,
+    "budget_before": 0.0,
+    "exit_reserve_per_contract": 50.0,
+    "spread_band_cap": null,
+    "name_risk_cap": 0.0,
+    "name_ceiling_usd": 0.0,
+    "name_target": 0.0,
+    "this_trade_usd": 0.0,
+    "budget_left": 0.0
+   },
+   "fails": [
+    [
+     "circuit_breaker",
+     "None"
+    ],
+    [
+     "name_risk",
+     "target 0.0 (phase final): planned 0 more, 0 now, 0 later; held 0 with max loss 0.0; near-miss tier: 0.5 of the target and of the cap; the 30% per-name ceiling ("
+    ],
+    [
+     "risk_budget",
+     "cap 0.0 - open risk 0.0 = 0.0; needs max loss at floor + $50 reserve per contract"
+    ],
+    [
+     "exit_feasible",
+     "one in-the-money short leg at the wing costs about 1760.0 (1.1 x width x 100); buying power 0.0 less the entry leaves -516.7; at most 0 contract(s) fit"
+    ]
+   ]
+  }
+ },
+ "GTLB": {
+  "as_the_account_stands": {
+   "exit": 3,
+   "file": "state/earnings/scan/2026-12-01/cand_GTLB_1148_actual.json",
+   "action": "no_trade",
+   "tier": "core",
+   "blocked_by": [
+    "circuit_breaker",
+    "name_risk_cap",
+    "max_loss_exceeds_cap",
+    "exit_not_feasible"
+   ],
+   "contracts": 0,
+   "prudential": [],
+   "edge": 0.7356,
+   "intraday": -0.00238,
+   "spread": {
+    "call": 0.1463,
+    "put": 0.1818,
+    "straddle": 0.1639,
+    "worst": 0.1818
+   },
+   "fly": {
+    "put_wing": 40.0,
+    "body": 46.0,
+    "call_wing": 52.0,
+    "width": 6.0,
+    "width_over_straddle": 0.9836,
+    "credit_mid": 4.4,
+    "credit_natural": 3.55,
+    "credit_floor": 4.048,
+    "max_loss_mid": 160.0,
+    "max_loss_floor": 195.2,
+    "max_loss_natural": 245.0,
+    "limit_start": 4.4,
+    "limit_floor": 4.05,
+    "breakevens_mid": [
+     41.6,
+     50.4
+    ]
+   },
+   "risk": {
+    "risk_cap": 0.0,
+    "open_risk_usd": 0.0,
+    "budget_before": 0.0,
+    "exit_reserve_per_contract": 50.0,
+    "spread_band_cap": 350.0,
+    "name_risk_cap": 0.0,
+    "name_ceiling_usd": 0.0,
+    "name_target": 0.0,
+    "this_trade_usd": 0.0,
+    "budget_left": 0.0
+   },
+   "fails": [
+    [
+     "circuit_breaker",
+     "None"
+    ],
+    [
+     "name_risk",
+     "target 0.0 (phase final): planned 0 more, 0 now, 0 later; held 0 with max loss 0.0; spread above 0.12; the 30% per-name ceiling (P044) is the limit here: 0.0 of"
+    ],
+    [
+     "risk_budget",
+     "cap 0.0 - open risk 0.0 = 0.0; needs max loss at floor + $50 reserve per contract"
+    ],
+    [
+     "exit_feasible",
+     "one in-the-money short leg at the wing costs about 660.0 (1.1 x width x 100); buying power 0.0 less the entry leaves -195.2; at most 0 contract(s) fit"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "symbol": "M",
+ "timing": "am",
+ "spot": 25.075,
+ "prev_close": 24.71,
+ "K": 25.0,
+ "call": {
+  "bid": 1.03,
+  "ask": 1.16
+ },
+ "put": {
+  "bid": 0.95,
+  "ask": 1.05
+ },
+ "wings": {
+  "call_strike": 28.0,
+  "put_strike": 22.0,
+  "call": {
+   "bid": 0.16,
+   "ask": 0.23
+  },
+  "put": {
+   "bid": 0.08,
+   "ask": 0.15
+  }
+ },
+ "hist_moves": [
+  -0.003322,
+  0.20682,
+  -0.011008,
+  0.047281,
+  0.005999,
+  -0.046955
+ ],
+ "regime_20d": 0.0318,
+ "flags": [
+  "soft:takeover_chatter_no_offer",
+  "soft:2024_arkhouse_brigade_bid_ended",
+  "soft:retail_peer_reports_same_week"
+ ],
+ "macro_veto": false,
+ "circuit_breaker": "halted 2026-11-24 06:52 PT at three losses in a row; held until Brad's words (reset breaker, or yes P092)",
+ "tick": 0.01,
+ "account_value": 0.0,
+ "open_risk_usd": 0.0,
+ "buying_power": 0.0,
+ "phase": "final",
+ "note": "sweep re-quote 11:48 PT; actual: account value 0"
+}

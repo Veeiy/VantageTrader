@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-01T19:16:49Z",
- "account_value": 466.89,
+ "as_of": "2026-12-01T19:49:57Z",
+ "account_value": 0.0,
  "cap_total_max_loss": 466.89,
  "execution": {
   "multi_leg_orders": "blocked by Robinhood for agent-placed orders (2026-11-10)",
@@ -25,14 +25,14 @@
   "From Wed 2026-11-18 (P063, rules v1.16.5): the daemon's default wait is 240 s and no agent waits longer than 240 s in one piece; the hourly run replaces a daemon that has run two hours; the reflection fires at 13:12 PT and writes the usage line (python3 scripts/earnings/usage_scan.py --date <today> --append state/earnings/usage.jsonl).",
   "Wed 2026-11-18, iteration on exit timing (told Brad 2026-11-17 evening): after TGT and TJX are closed at the 06:36 run, keep their eight leg ids and read get_option_quotes for them once at the 07:15 hourly run and once at the 08:15 run; write one live_metrics row per fly and time, record 'shadow_exit' (close cost at mid and at natural, the stock, and the difference from the real exit). Read-only, no extra wake. After 10 flies the reflection compares 06:36 with the two later marks."
  ],
- "buying_power": 466.89,
+ "buying_power": 0.0,
  "risk": {
   "total_max_loss_usd": 0.0,
   "exit_reserves_usd": 0.0,
   "used_usd": 0.0,
-  "cap_usd": 466.89,
-  "free_usd": 466.89,
-  "detail": "Flat: no option and no stock position at 05:54 PT 2026-11-30.",
+  "cap_usd": 0.0,
+  "free_usd": 0.0,
+  "detail": "Flat, and the account holds 0 since 07:06 PT 2026-12-01 (his transfer out).",
   "cap_note": "Rules v1.11: the cap is the account value (Brad, 2026-11-13: 'I want you to be able to use the entire funds in the mcp account'). cap_usd is the account value at the last check; it is not lowered below the risk already open when marks fall (the cap binds at entry).",
   "name_cap_now": "min(dollar cap, 30% of the account value) = 140.07 for any name (P103); the breaker's own floor is an account value of 400.00, 66.89 under today's 466.89"
  },
@@ -495,7 +495,7 @@
   "note": "Brad added 800. No new trade: the entry window closed at 12:35 PT and nothing else on the list has edge. The money is the exit cushion."
  },
  "hand_order_watch": {
-  "last_query_utc": "2026-12-01T19:16:30Z",
+  "last_query_utc": "2026-12-01T19:47:30Z",
   "known_hand_order_ids": [
    "6afb68fd-21cf-47fd-a743-31dc2466a80c",
    "6afb6910-9fcc-44e9-8235-050faabbdeac",
@@ -1322,6 +1322,16 @@
    "found": "2026-11-30 05:54 PT: cash 466.89 where 993.89 plus the ANT sale (463.00) would be 1,456.89",
    "effect": "Account value and the total risk cap fall by 990. Not a trading result: realized P/L is unchanged.",
    "ledger": "one posted transfer from the brokerage into his own bank account, Fri 2026-11-27 17:22 PT (looked up by date and amount only)"
+  },
+  {
+   "date": "2026-12-01T07:06-08:00",
+   "direction": "out",
+   "usd": 466.89,
+   "by": "Brad",
+   "found": "2026-12-01 11:47 PT at the entry sweep: get_portfolio total value 0, cash 0, buying power 0 (read twice), against 466.89 at the 05:54 PT pre-open, with no order in between. Found 4 hours 41 minutes after it posted: no check-in between the pre-open and the sweep reads the portfolio, and the 07:27 and 09:47 gates reused the pre-open figure.",
+   "effect": "Account value 0: the total risk cap is 0 and no trade of any size is possible. Under 400 of account value the engine's own breaker rule halts as well, whatever the hold or P092/P109. Not a trading result: realized P/L is unchanged (since the start +108.69).",
+   "ledger": "get_banking_transactions, one narrow query (2026-12-01, 466 to 468): ROBINHOOD_TRANSFER +466.89 'From Brokerage', 2026-12-01 07:06 PT, posted",
+   "account": "still active and still the agent's account (get_accounts); no position, no open order"
   }
  ],
  "check_2026-11-18_0700": "The 500 drop in cash is Brad's own withdrawal (confirmed). Entries resume; the total risk cap is the account value, 1,898.01.",
@@ -2427,7 +2437,7 @@
   },
   "stops": "new earnings and non-earnings entries, and the same-day pilot. Exits are never held.",
   "latch_question": "P109 (hard limit, logged 2026-11-30): whether a streak halt latches until his words. 'yes P109' keeps this halt until 'reset breaker'; 'no P109' ends it at once (trailing count 0 since his ANT sale). Raised at the reflection with no deadline.",
-  "size_note": "At 466.89 the name cap is 140.07 (30% line) and the breaker's own floor of 400 is 66.89 away. A reset alone reopens the pilot (one fly of about 76 to 87) and almost no earnings fly: RBRK's narrowest allowed fly risked 509 on 2026-11-30."
+  "size_note": "2026-12-01: the account holds 0 (his 466.89 out at 07:06 PT). The engine's own rule halts under 400 of account value, so neither 'reset breaker' nor 'no P109' nor 'yes P092' opens anything until the account is funded again. With funds back the per-name line is 30% of the new value."
  },
  "check_2026-11-24_0636_exit": {
   "at_utc": "2026-11-24T14:53:37Z",
@@ -3564,7 +3574,8 @@
    "note": "a 1-wide fly: the straddle is 1.40 and the nearest listed wing is one strike out (0.71x). The reflection prices its legs at the 10:57 PT exit from 5-minute bars."
   },
   "candidate": "state/earnings/daytrade/2026-12-01/pilot_candidate_0727.json",
-  "exit_timer": "none: no fly is open"
+  "exit_timer": "none: no fly is open",
+  "stale_account_value": "The gate ran at 07:27 PT with account_value 466.89 from the 05:54 PT pre-open; the transfer out had posted at 07:06 PT. On a balance of 0 the pilot is blocked by its risk budget and the engine's breaker floor as well: the breaker hold was not the only block."
  },
  "check_2026-12-01_0816_hourly": {
   "at_utc": "2026-12-01T16:16:36Z",
@@ -3592,7 +3603,8 @@
   "m": "25.09 (+1.5%), K 25 straddle 2.115, edge 0.75; fly 22/25/28 credit 1.805 mid, max loss 133.94 at the floor (28.7% of the account): the breaker hold is its ONLY block. News check running.",
   "others": "CRDO and GTLB on size; MDB, OKTA, MRVL on edge",
   "macro": "SPY +0.76%, QQQ +1.41%, IWM +0.94%, VIX 19.65 (-10.5%) at 09:46 PT: no veto",
-  "pilot_not_taken": "IWM 276.17 at 09:46 PT, past the 275 wing of the 273/274/275 fly the hold kept out (max loss 27)"
+  "pilot_not_taken": "IWM 276.17 at 09:46 PT, past the 275 wing of the 273/274/275 fly the hold kept out (max loss 27)",
+  "stale_account_value": "M was called breaker-only on 466.89; the balance was 0 since 07:06 PT. Corrected at the sweep (watchlist decision_1149)."
  },
  "check_2026-12-01_1016_hourly": {
   "at_utc": "2026-12-01T18:16:24Z",
@@ -3612,5 +3624,18 @@
   "daemon": "third and last account watch started (to 20:57Z, 12:57 PT); the second stops on its own at 19:22Z",
   "paper_desk": "running; results due 12:15 PT",
   "next": "11:46 PT sweep under the breaker hold: M re-quoted, gated, booked on paper if the breaker is still its only block"
+ },
+ "check_2026-12-01_1148_sweep": {
+  "at_utc": "2026-12-01T19:49:57Z",
+  "positions": "flat",
+  "hand_orders": "none since 19:16:30Z",
+  "account_value": 0.0,
+  "buying_power": 0.0,
+  "cash_flow": "466.89 out by Brad, posted 07:06 PT (cash_flows)",
+  "decision": "no_trade (watchlist decision_1149): nothing can be sized on a balance of 0",
+  "m": "25.075, K 25 straddle 2.095, edge 0.75; at this morning 466.89 the 22/25/28 fly (max loss 136) had only the breaker against it; exit-priced average +9 a contract on its history, worst -101",
+  "macro": "SPY +0.84%, QQQ +1.74%, IWM +0.81%, VIX 19.30 (-12.1%) at 11:48 PT: no veto",
+  "standby_entry_switch": "Wed 2026-12-02 12:05 PT",
+  "next": "12:15 PT hourly (portfolio read, desk import, 12:57 timer); 12:17 backup answers covered; the reflection proposes what the daily cycle does while the account is empty"
  }
 }
