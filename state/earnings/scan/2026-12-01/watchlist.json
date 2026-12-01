@@ -901,7 +901,30 @@
     "name_target": 93.38
    },
    "reading": "BREAKER-ONLY: every other gate passes on the 1.5x wings (22/25/28, 1.42x the straddle). Max loss 133.94 at the credit floor is 28.7% of the account, inside the 30% line. The spread came in from 27.7% on the worse leg to 13.9%.",
-   "next": "news check dispatched 09:48 PT (state/earnings/scan/2026-12-01/news_M.json); the 11:46 sweep re-quotes, runs the gate and writes the paper record if the breaker is still the only block and no hard flag came back (P089). No live order while the hold stands."
+   "next": "news check dispatched 09:48 PT (state/earnings/scan/2026-12-01/news_M.json); the 11:46 sweep re-quotes, runs the gate and writes the paper record if the breaker is still the only block and no hard flag came back (P089). No live order while the hold stands.",
+   "news": {
+    "file": "news_M.json",
+    "checked_at_utc": "2026-12-01T17:48:50Z",
+    "recorded_at_utc": "2026-12-01T17:49:29Z",
+    "report": {
+     "date": "2026-12-02",
+     "timing": "am",
+     "confirmed_by_company": true,
+     "source": "https://www.macysinc.com/newsroom/news/news-details/2026/Macys-Inc--to-Report-Third-Quarter-2026-Results-on-December-2-2026/default.aspx"
+    },
+    "flags": [
+     "soft:takeover_chatter_no_offer",
+     "soft:2024_arkhouse_brigade_bid_ended",
+     "soft:retail_peer_reports_same_week"
+    ],
+    "hard_flags": [],
+    "strength": "weak: the search index held almost nothing dated in the last 10 days and the company, finviz, yahoo and marketbeat pages could not be opened from this network; the date is the company release as the search returned it plus the broker calendar (verified). Enough for a paper record; a live entry would want a firsthand read.",
+    "gate_flags_for_the_sweep": [
+     "soft:takeover_chatter_no_offer",
+     "soft:2024_arkhouse_brigade_bid_ended",
+     "soft:retail_peer_reports_same_week"
+    ]
+   }
   },
   "CRDO": {
    "spot": 120.89,
