@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01T21:25:19Z",
+ "as_of": "2026-12-01T21:28:51Z",
  "account_value": 0.0,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -2154,14 +2154,14 @@
   "SPY": "-3.1% (693.56): hard macro veto level"
  },
  "hub": {
-  "refreshed_utc": "2026-11-30T21:34:00Z",
+  "refreshed_utc": "2026-12-01T21:28:23Z",
   "book": {
-   "version": 26,
-   "blob": "198660690ba36042f027d068ac22dd6b"
+   "version": 27,
+   "blob": "962c1f61ca476041006fe15ad34b9ad5"
   },
   "model": {
-   "version": 27,
-   "blob": "be5f75fdc7e512448737dc18532d88a1"
+   "version": 28,
+   "blob": "e5b8602d1a4d45a347d83916493453eb"
   },
   "spots": 12,
   "quotes": 8,
@@ -3790,7 +3790,9 @@
   "awaiting_brad": [
    "pause / paper only (asked 11:49 PT)",
    "hard limits: P109, P092, P053, P050"
-  ]
+  ],
+  "hub": "book v27, model v28, refreshed 21:28Z; the export read clean (no account number, no banking detail)",
+  "final_review": "three fixes applied after the review: P112 words match what he was offered (paper only = full cycle; pause covers the switches and the Saturday task), the trigger wording, and RBRK priced at the live exit window"
  },
  "wednesday_2026-12-02": {
   "preopen_0552": "lease, timer, positions, hand orders, cash check against 0.00",
