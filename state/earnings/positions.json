@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01T18:16:24Z",
+ "as_of": "2026-12-01T19:16:49Z",
  "account_value": 466.89,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -495,7 +495,7 @@
   "note": "Brad added 800. No new trade: the entry window closed at 12:35 PT and nothing else on the list has edge. The money is the exit cushion."
  },
  "hand_order_watch": {
-  "last_query_utc": "2026-12-01T18:16:15Z",
+  "last_query_utc": "2026-12-01T19:16:30Z",
   "known_hand_order_ids": [
    "6afb68fd-21cf-47fd-a743-31dc2466a80c",
    "6afb6910-9fcc-44e9-8235-050faabbdeac",
@@ -1809,15 +1809,16 @@
   "buying_power": 1894.61
  },
  "daemon": {
-  "started_utc": "2026-12-01T17:16:40Z",
+  "started_utc": "2026-12-01T19:16:49Z",
   "watching": "the account only (hand orders, positions that appear): the account is flat",
   "cycle_seconds": 240,
-  "ends_utc": "2026-12-01T19:22:00Z",
-  "replace": "the 11:15 PT run starts the last one of the day (to 12:57 PT)",
-  "watch_from_utc": "2026-12-01T17:16:20Z",
+  "ends_utc": "2026-12-01T20:57:00Z",
+  "replace": "the last of the day: not replaced (P066)",
+  "watch_from_utc": "2026-12-01T19:16:30Z",
   "known_hand_order_ids": "none today",
   "earlier_today": [
-   "2026-12-01T15:16:57Z to 17:22Z (first of the day, ends on its own clock)"
+   "2026-12-01T15:16:57Z to 17:22Z (first of the day, ends on its own clock)",
+   "2026-12-01T17:16:40Z to 19:22Z (second of the day, ends on its own clock)"
   ]
  },
  "check_2026-11-20_0554_preopen": {
@@ -3602,5 +3603,14 @@
   "paper_desk": "running (its 10:15 marks are being written)",
   "pilot": "none open: no 10:57 exit timer",
   "next": "11:15 hourly starts the last account watch; 11:46 sweep books M on paper if the breaker is still its only block"
+ },
+ "check_2026-12-01_1116_hourly": {
+  "at_utc": "2026-12-01T19:16:49Z",
+  "positions": "flat",
+  "open_orders": "none",
+  "hand_orders": "none since 18:16:15Z",
+  "daemon": "third and last account watch started (to 20:57Z, 12:57 PT); the second stops on its own at 19:22Z",
+  "paper_desk": "running; results due 12:15 PT",
+  "next": "11:46 PT sweep under the breaker hold: M re-quoted, gated, booked on paper if the breaker is still its only block"
  }
 }
