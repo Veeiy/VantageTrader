@@ -363,3 +363,29 @@ def test_the_30pct_ceiling_binds_the_pilot_on_a_small_account():
     # the usual 2-wide probe (max loss 76) is untouched at that account size
     ok, code = intraday.evaluate(cand(account_value=466.89, open_risk_usd=0, buying_power=466.89), cfg())
     assert code == 0 and ok["tier"] == "probe"
+
+
+def test_cli_gates_block_a_balance_that_was_not_read_in_this_run(tmp_path, capsys):
+    # P111 (2026-12-01): the 07:27 and 09:47 gates ran on the pre-open balance after the account was emptied
+    from datetime import datetime, timedelta, timezone
+    p = tmp_path / "c.json"
+    args = ["intraday-gate", "--input", str(p), "--journal", str(tmp_path / "none.jsonl")]
+    p.write_text(json.dumps(IWM))
+    code, d = _call(capsys, args)
+    assert code == 0 and d["account_read"]["ok"] is None and "missing" in d["account_read"]["note"]
+    fresh = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    p.write_text(json.dumps(cand(account_read_utc=fresh)))
+    code, d = _call(capsys, args)
+    assert code == 0 and d["action"] == "sell" and d["account_read"]["ok"] is True
+    old = (datetime.now(timezone.utc) - timedelta(minutes=93)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    p.write_text(json.dumps(cand(account_read_utc=old)))
+    code, d = _call(capsys, args)
+    assert code == 3 and d["action"] == "no_trade" and d["contracts"] == 0
+    assert d["blocked_by"] == ["stale_account_value"] and d["account_read"]["age_minutes"] > 90
+    ahead = (datetime.now(timezone.utc) + timedelta(minutes=10)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    p.write_text(json.dumps(cand(account_read_utc=ahead)))
+    code, d = _call(capsys, args)
+    assert code == 3 and "stale_account_value" in d["blocked_by"]
+    p.write_text(json.dumps(cand(account_read_utc="yesterday")))
+    code, d = _call(capsys, args)
+    assert code == 2 and "error" in d

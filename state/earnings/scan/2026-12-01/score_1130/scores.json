@@ -1,0 +1,105 @@
+{
+ "method": "Entry = closes of the 2026-11-30 20:30Z bar; exit = opens of the 2026-12-01 15:00Z bar (07:00 PT); 30-minute last-trade prints, not mids, legs not simultaneous; the bar closes are beside them",
+ "stock": {
+  "entry_close": 116.87,
+  "exit_bar_open": 102.09,
+  "exit_bar_close": 101.07,
+  "open_0630": 98.625
+ },
+ "legs": {
+  "117C": {
+   "id": "6048c492-c8a4-4721-827d-7e3413d24231",
+   "entry": 8.5,
+   "exit_open": 0.4,
+   "exit_close": 0.33
+  },
+  "117P": {
+   "id": "430b4ea0-2a9e-4bae-9e66-b4217c1aece1",
+   "entry": 8.65,
+   "exit_open": 15.35,
+   "exit_close": 16.0
+  },
+  "102P": {
+   "id": "fd64c607-19e3-4e51-a4b1-cfa64891e0aa",
+   "entry": 2.78,
+   "exit_open": 4.15,
+   "exit_close": 4.2
+  },
+  "132C": {
+   "id": "b7d03f87-c74c-4105-8aa4-363fa72917c4",
+   "entry": 3.03,
+   "exit_open": 0.01,
+   "exit_close": 0.01
+  },
+  "101P": {
+   "id": "e62c186a-3e58-4971-be56-e1e2fd2159eb",
+   "entry": 2.23,
+   "exit_open": 3.55,
+   "exit_close": 3.65
+  },
+  "133C": {
+   "id": "2b2f9306-727c-419e-817a-72d639f799b0",
+   "entry": 2.75,
+   "exit_open": 0.01,
+   "exit_close": 0.01
+  },
+  "85P": {
+   "id": "7f796077-2905-4e4d-af15-a40cffc86633",
+   "entry": 0.25,
+   "exit_open": 0.2,
+   "exit_close": 0.18
+  },
+  "149C": {
+   "id": "7dfa546d-d8e9-4839-b9c8-36a275b05797",
+   "entry": 0.01,
+   "entry_bar_open": 0.73,
+   "exit_open": 0.01,
+   "exit_close": 0.01,
+   "note": "the 20:30Z bar closed at 0.01 after opening at 0.73 (the 20:00Z bar closed 0.65): a stray print. Both are recorded; the row uses 0.73, and 0.01 would add 72 to its result."
+  }
+ },
+ "rows": [
+  {
+   "trade_id": "RBRK-20261130-U1-floor",
+   "strikes": [
+    102.0,
+    117.0,
+    132.0
+   ],
+   "credit_mid": 11.34,
+   "exit_cost": 11.59,
+   "pnl_mid_usd": -25.0,
+   "pnl_after_cost_usd": -104.4,
+   "pnl_at_exit_bar_close_usd": -78.0,
+   "max_loss_usd": 366.0
+  },
+  {
+   "trade_id": "RBRK-20261130-U1-1x",
+   "strikes": [
+    101.0,
+    117.0,
+    133.0
+   ],
+   "credit_mid": 12.17,
+   "exit_cost": 12.19,
+   "pnl_mid_usd": -2.0,
+   "pnl_after_cost_usd": -87.2,
+   "pnl_at_exit_bar_close_usd": -50.0,
+   "max_loss_usd": 383.0
+  },
+  {
+   "trade_id": "RBRK-20261130-U1-2x",
+   "strikes": [
+    85.0,
+    117.0,
+    149.0
+   ],
+   "credit_mid": 16.17,
+   "exit_cost": 15.54,
+   "pnl_mid_usd": 63.0,
+   "pnl_after_cost_usd": -50.2,
+   "pnl_at_exit_bar_close_usd": 3.0,
+   "max_loss_usd": 1583.0
+  }
+ ]
+}

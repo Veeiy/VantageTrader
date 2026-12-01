@@ -112,6 +112,10 @@ the query returned Brad's three HD orders of the day (one cancelled at 12.00, fi
 and 11.95) and nothing else; every one shows `placed_agent: "user"`.
 What the head does with a `hand_order` report is in `prompts/hourly_monitor.md`, step 3.
 
+Empty account (P112, 2026-12-01): while the balance read at a check-in is under the engine's halt floor (400) and the
+account is flat, the account watch is not started. A hand trade needs funds first; funds are seen at the next check-in
+(within the hour) and that check-in starts the watch. Brad's word "watch on" keeps it running on an empty account.
+
 ## The same-day pilot fly (rules v1.15)
 When the morning run opens the pilot fly (`docs/earnings/INTRADAY.md`), add it to the running
 monitor's brief with `SendMessage`, or start the monitor with it: symbol IWM, the four legs

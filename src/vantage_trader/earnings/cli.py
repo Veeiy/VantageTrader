@@ -270,6 +270,40 @@ def _lessons_lease(path: str) -> dict[str, Any] | None:
     return None if current is None else lease.view(current, lease.pacific_today())
 
 
+ACCOUNT_READ_MAX_MINUTES = 15.0
+
+
+def _account_read(cand: Any, out: dict[str, Any], code: int) -> tuple[dict[str, Any], int]:
+    """P111 (2026-12-01): a gate's balance must have been read in the run that calls it.
+
+    On 2026-12-01 two gates ran on the account value of the pre-open read while the account had
+    been emptied by a transfer an hour earlier. A candidate that carries ``account_read_utc``
+    (the time of its get_portfolio call) is blocked when that read is older than 15 minutes or
+    dated ahead of the clock; one that does not carry it gets a note in the record.
+    """
+    raw = cand.get("account_read_utc") if isinstance(cand, dict) else None
+    if raw is None:
+        out["account_read"] = {"ok": None, "note": "account_read_utc missing: account_value and buying_power "
+                               "must come from a get_portfolio call made in this run (P111)"}
+        return out, code
+    try:
+        t = datetime.fromisoformat(str(raw).replace("Z", "+00:00"))
+    except ValueError:
+        raise EngineInputError("candidate.account_read_utc must be an ISO time")
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=timezone.utc)
+    age = (datetime.now(timezone.utc) - t).total_seconds() / 60.0
+    ok = -2.0 <= age <= ACCOUNT_READ_MAX_MINUTES
+    out["account_read"] = {"ok": ok, "age_minutes": round(age, 1), "limit_minutes": ACCOUNT_READ_MAX_MINUTES}
+    if not ok:
+        out["action"] = "no_trade"
+        out["contracts"] = 0
+        out["blocked_by"] = list(out.get("blocked_by") or []) + ["stale_account_value"]
+        if code == 0:
+            code = 3
+    return out, code
+
+
 def run(argv: list[str] | None = None) -> tuple[dict[str, Any], int]:
     args = build_parser().parse_args(argv)
     if args.cmd == "history":
@@ -331,7 +365,7 @@ def run(argv: list[str] | None = None) -> tuple[dict[str, Any], int]:
         out, code = gate_mod.evaluate(cand, cfg, journal.read_journal(jpath))
         out["phase_source"] = phase_source
         out["journal"] = {"path": jpath, "found": Path(jpath).exists()}
-        return out, code
+        return _account_read(cand, out, code)
     if args.cmd == "intraday-gate":
         if args.input == "-":
             try:
@@ -343,7 +377,7 @@ def run(argv: list[str] | None = None) -> tuple[dict[str, Any], int]:
         jpath = args.journal or cfg["journal_path"]
         out, code = intraday_mod.evaluate(cand, cfg, journal.read_journal(jpath))
         out["journal"] = {"path": jpath, "found": Path(jpath).exists()}
-        return out, code
+        return _account_read(cand, out, code)
     if args.cmd == "intraday-status":
         jpath = args.journal or cfg["journal_path"]
         state = intraday_mod.pilot_state(journal.read_journal(jpath), cfg)
