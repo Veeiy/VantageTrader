@@ -491,5 +491,25 @@
   ]
  },
  "decision_0637": "no entry possible: account value 0.00 is under the engine floor of 400, and the breaker hold stands. Nothing priced.",
- "midday_0945": "short form (P112): account value 0.00 and flat at the 17:45Z read; no re-quote, no analyst; nothing priced"
+ "midday_0945": "short form (P112): account value 0.00 and flat at the 17:45Z read; no re-quote, no analyst; nothing priced",
+ "decision_1146": {
+  "action": "no_trade",
+  "reason": "account under the floor: account value 0.00 against the engine floor of 400 (get_portfolio at 2026-12-02T19:46:45Z), flat, and the breaker hold stands",
+  "priced": "nothing: short form (P112)",
+  "names_in_window": [
+   "SNOW",
+   "FIVE",
+   "CRM",
+   "AI",
+   "AEO",
+   "NTSK",
+   "KR",
+   "PVH",
+   "HRL",
+   "VSXY",
+   "DG",
+   "RY",
+   "TD"
+  ]
+ }
 }
