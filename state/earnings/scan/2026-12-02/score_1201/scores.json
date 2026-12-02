@@ -1201,6 +1201,13 @@
     "pnl_usd": -1562
    }
   },
-  "reading": "Per contract at the 07:00 PT prints. Signal names (edge under 1.10): CRDO sweep +53, GTLB sweep -84, M sweep -61: -92 together, -221 after a 7% cost. Edge-blocked names at 1x wings: MDB -879, OKTA +808, MRVL +127: +56 together, -399 after cost, at max losses of 463 to 1,380 a contract. The only fly that fit the cap at the balance of the morning of 12/01 was M (max loss 103 at these prints): -61, and -30 to -40 at the live exit window."
+  "reading": "Per contract at the 07:00 PT prints. Signal names (edge under 1.10): CRDO sweep +53, GTLB sweep -84, M sweep -61: -92 together, -221 after a 7% cost. Edge-blocked names at 1x wings: MDB -879, OKTA +808, MRVL +127: +56 together, -399 after cost, at max losses of 463 to 1,380 a contract. The only fly that fit the cap at the balance of the morning of 12/01 was M (max loss 103 at these prints): -61, and -30 to -40 at the live exit window.",
+  "sweep_flies_summed_per_bar_usd": {
+   "07:00 PT bar open": -92,
+   "06:35 PT close": 204,
+   "06:40 PT close": -17,
+   "06:45 PT close": -80,
+   "note": "the sum of the three sweep flies depends on the minute; only M (the one that fit the cap at the old balance) lost on every bar"
+  }
  }
 }

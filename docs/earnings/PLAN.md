@@ -260,7 +260,7 @@ larger than the account. No money in or out.
   VIX traded at 30 or 25% up before 09:00 PT and was under both lines at 11:46 PT, against the
   rest; decided at 8 such days.
   (9) What a firing costs (P113, 2026-12-02). On the first empty-account day the head cost about
-  $50 with no agent running: six rewrites of its own 330k to 620k conversation inside a wake
+  $50 with no agent running: six rewrites of its own 229k to 620k conversation inside a wake
   ($38), each at a wake where the remote-session tool list was sent again. Saturday 2026-12-05:
   (a) from the transcripts of two weeks, do the rewrites follow the wakes or the clock; (b) price
   one firing in a fresh session that reads the repo (the texts already live there) against one

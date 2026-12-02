@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02T21:26:56Z",
+ "as_of": "2026-12-02T21:29:04Z",
  "account_value": 0.0,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -4028,7 +4028,7 @@
      -30
     ]
    },
-   "reading": "signal names -92 together on prints, -221 after costs; edge-blocked names +56 at 1x, -399 after costs; the one fly that fit the cap at the old balance (M) lost 61"
+   "reading": "the one fly that fit the cap at the old balance (M) lost on every bar read: 30 to 40 at the exit window, 61 at the 07:00 bar. The three signal flies together read -92 at the 07:00 bar and +204, -17 and -80 on the three exit-window bars; edge-blocked names +56 at 1x at the 07:00 bar, -399 after costs"
   },
   "usage": {
    "before_this_run_usd": 49.51,
@@ -4038,12 +4038,13 @@
    "rewrite_usd": 37.86,
    "subagents_usd_before_run": 0,
    "scoring_agent_usd": 3,
-   "finding": "six rewrites of a 333k to 620k conversation inside a wake, each at a wake where the remote-session tool list was sent again; not the hourly gaps and not the agents"
+   "finding": "six rewrites of a 229k to 620k conversation inside a wake, each at one of the 6 wakes (of 13) where the remote-session tool list was sent again; the 7 wakes without it stayed warm. Not the hourly gaps and not the agents."
   },
   "tasks": "the seven trading tasks enabled, last runs succeeded (get_trigger on each id, 21:15Z); the three switches stand at Thu 12/03 07:25, 08:00 and 12:05 PT",
   "ledger": "P112 verified did_not_work (kept); P113 proposed, approved, implemented; P111 one clause; evidence L026, L010, H009 x2",
   "awaiting_brad": "his answer on the empty account (pause / paper only / full cycle / watch on); hard limits P109, P092, P053, P050",
-  "hub": "book v28, model v29, refreshed 21:26Z; the export read clean (no account number, no banking detail)"
+  "hub": "book v28, model v29, refreshed 21:26Z; the export read clean (no account number, no banking detail)",
+  "final_review": "the combined figure for the signal names holds only at the 07:00 bar and is not sent; wake counts corrected (13 wakes, 6 with the re-sent tool list); ledger notes left as written (the P112 and P113 notes say 330k and \"six wakes without\")"
  },
  "thursday_2026-12-03": {
   "preopen_0552": "lease, timer, positions, hand orders since 2026-12-02T21:15:00Z, cash check against 0.00",
