@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02T19:46:54Z",
+ "as_of": "2026-12-02T19:47:05Z",
  "account_value": 0.0,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -3942,6 +3942,8 @@
   "balance": "0.00 against 0.00: no change",
   "positions": "no option position, no shares",
   "hand_orders": "none since 2026-12-02T19:16:00Z (option and equity orders, agent_initiated false)",
-  "not_run": "account watch, paper desk, last-look timer"
+  "not_run": "account watch, paper desk, last-look timer",
+  "decision": "no_trade: account under the floor (recorded in the watchlist file and pushed)",
+  "switch": "standby entry moved to Thu 2026-12-03 12:05 PT (enabled), at 19:46:59Z"
  }
 }
