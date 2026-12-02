@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02T21:26:17Z",
+ "as_of": "2026-12-02T21:26:56Z",
  "account_value": 0.0,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -2154,14 +2154,14 @@
   "SPY": "-3.1% (693.56): hard macro veto level"
  },
  "hub": {
-  "refreshed_utc": "2026-12-01T21:28:23Z",
+  "refreshed_utc": "2026-12-02T21:26:38Z",
   "book": {
-   "version": 27,
-   "blob": "962c1f61ca476041006fe15ad34b9ad5"
+   "version": 28,
+   "blob": "6de80ee9619526fb7013df2ab55992db"
   },
   "model": {
-   "version": 28,
-   "blob": "e5b8602d1a4d45a347d83916493453eb"
+   "version": 29,
+   "blob": "f0227510118cda06677eb30b410e2db8"
   },
   "spots": 12,
   "quotes": 8,
@@ -4042,7 +4042,8 @@
   },
   "tasks": "the seven trading tasks enabled, last runs succeeded (get_trigger on each id, 21:15Z); the three switches stand at Thu 12/03 07:25, 08:00 and 12:05 PT",
   "ledger": "P112 verified did_not_work (kept); P113 proposed, approved, implemented; P111 one clause; evidence L026, L010, H009 x2",
-  "awaiting_brad": "his answer on the empty account (pause / paper only / full cycle / watch on); hard limits P109, P092, P053, P050"
+  "awaiting_brad": "his answer on the empty account (pause / paper only / full cycle / watch on); hard limits P109, P092, P053, P050",
+  "hub": "book v28, model v29, refreshed 21:26Z; the export read clean (no account number, no banking detail)"
  },
  "thursday_2026-12-03": {
   "preopen_0552": "lease, timer, positions, hand orders since 2026-12-02T21:15:00Z, cash check against 0.00",
