@@ -1,0 +1,7 @@
+{"source":"get_equity_historicals 30minute regular 2026-12-01T14:30Z..2026-12-02T21:00Z",
+"MDB":{"entry_close_2030Z":336.64,"open_1430Z":295.41,"exit_1500Z_open":283.045,"exit_1500Z_close":279.54},
+"OKTA":{"entry_close_2030Z":206.60,"open_1430Z":201.94,"exit_1500Z_open":206.665,"exit_1500Z_close":205.51},
+"MRVL":{"entry_close_2030Z":153.83,"open_1430Z":144.60,"exit_1500Z_open":149.075,"exit_1500Z_close":148.15},
+"CRDO":{"entry_close_2030Z":117.14,"open_1430Z":109.155,"exit_1500Z_open":108.905,"exit_1500Z_close":106.55},
+"GTLB":{"entry_close_2030Z":47.55,"open_1430Z":58.52,"exit_1500Z_open":52.99,"exit_1500Z_close":50.175},
+"M":{"entry_close_2030Z":24.80,"open_1430Z":23.42,"exit_1500Z_open":21.96,"exit_1500Z_close":21.6899}}

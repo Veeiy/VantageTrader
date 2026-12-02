@@ -32,6 +32,7 @@ RATES = {
     "claude-haiku-5-5": (0.10, 0.50, 0.01, 0.125, 0.20),  # cache prices approximate
 }
 COLD_MIN_TOKENS = 30_000  # below this a call is too small to matter
+REWRITE_GAP_SECONDS = 300  # a cold call this soon after the last call is not an expired cache
 
 
 def read_calls(path: str) -> list[dict]:
@@ -134,6 +135,12 @@ def summarize(head: list[dict], agents: list[list[dict]], day: str) -> dict:
 
     h = [c for c in head if on_day(c)]
     h_cold = [c for c in h if is_cold(c)]
+    # A cold call seconds after another call of the head: the cache had not expired, the start of
+    # the request changed (on 2026-12-02 a tool server reconnected and its tool list was sent
+    # again), so the whole conversation was written a second time. Counted apart from idle starts.
+    last_ts = {id(c): (head[i - 1]["ts"] if i else None) for i, c in enumerate(head)}
+    h_rewrites = [c for c in h_cold if last_ts.get(id(c)) is not None
+                  and (c["ts"] - last_ts[id(c)]).total_seconds() <= REWRITE_GAP_SECONDS]
     by_model: dict[str, float] = {}
     unpriced: set[str] = set()
 
@@ -179,6 +186,8 @@ def summarize(head: list[dict], agents: list[list[dict]], day: str) -> dict:
             "output_usd": round(out_usd, 2),
             "cold_starts": len(h_cold),
             "cold_usd": round(sum(write_cost(c) for c in h_cold), 2),
+            "rewrites": len(h_rewrites),
+            "rewrite_usd": round(sum(write_cost(c) for c in h_rewrites), 2),
         },
         "subagents": {
             "agents": len(rows),
@@ -197,8 +206,12 @@ def line(s: dict) -> str:
     h, a = s["head"], s["subagents"]
     text = (f"usage {s['date']}: about ${s['est_usd']:.0f} at list prices. Head ${h['usd']:.0f}: "
             f"{h['calls']} calls, average conversation {h['conversation_avg_k']}k tokens, "
-            f"{h['cold_starts']} cold starts (${h['cold_usd']:.0f}). Subagents ${a['usd']:.0f} in "
-            f"{a['agents']} agents: {a['cold_wakes']} cold wakes (${a['cold_usd']:.0f})")
+            f"{h['cold_starts']} cold starts (${h['cold_usd']:.0f})")
+    if h.get("rewrites"):
+        text += (f", {h['rewrites']} of them rewrites inside a wake (${h['rewrite_usd']:.0f}: the cache "
+                 f"was warm seconds earlier)")
+    text += (f". Subagents ${a['usd']:.0f} in "
+             f"{a['agents']} agents: {a['cold_wakes']} cold wakes (${a['cold_usd']:.0f})")
     if a["largest"]:
         top = a["largest"][0]
         text += (f"; the largest started {top['start_pt'][6:]} ({top['calls']} calls, ${top['usd']:.0f}, "

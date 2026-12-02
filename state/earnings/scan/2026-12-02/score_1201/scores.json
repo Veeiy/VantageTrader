@@ -1,0 +1,1206 @@
+{
+ "method": "Read-only paper scoring from Robinhood market data only (get_equity_historicals and get_option_historicals, 30-minute regular-session bars; instruments from get_option_instruments, expiry 2026-12-04, all active). Entry = close of each leg's bar beginning 2026-12-01T20:30Z; exit = open of its bar beginning 2026-12-02T15:00Z (07:00 PT), with that bar's close also scored. Stock entry_spot = close of the 20:30Z 30-min bar, exit_spot = open of the 15:00Z bar. Body for 1x/2x rows = listed strike nearest the 20:30Z stock close; straddle = body call + body put entry prints; 1x/2x wings = listed strikes nearest body -/+ 1x and 2x straddle; sweep rows use the sweep strikes. Per 1 contract: credit = body C + body P - wings; exit_cost same on exit opens; pnl_mid = round((credit-exit_cost)*100); pnl_after_cost = pnl_mid - 7% of entry credit*100; max_loss = (wider side width - credit)*100; implied_move = at-close straddle / entry_spot (also used for sweep rows' width_over_straddle). Prices are last-trade prints, not mids, and the four legs are not simultaneous; the 12/02 14:30Z bars are mostly single flat prints and are not used.",
+ "names": {
+  "MDB": {
+   "stock": {
+    "entry_close": 336.64,
+    "exit_bar_open": 283.045,
+    "exit_bar_close": 279.54,
+    "open_1430Z": 295.41
+   },
+   "body_at_close": 337.5,
+   "straddle_entry": 47.38,
+   "wing_targets": {
+    "1x": [
+     290.12,
+     384.88
+    ],
+    "2x": [
+     242.74,
+     432.26
+    ]
+   },
+   "legs": {
+    "337.5C": {
+     "id": "20c22a81-78c7-480c-856b-5ba8ca8a1899",
+     "entry": 23.23,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      23.05,
+      23.23
+     ],
+     "exit_open": 0.58,
+     "exit_close": 0.13,
+     "note": ""
+    },
+    "337.5P": {
+     "id": "e08237e0-3d2b-4837-95ad-fe84f7250d31",
+     "entry": 24.15,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      24.5,
+      24.15
+     ],
+     "exit_open": 54.25,
+     "exit_close": 59.1,
+     "note": "exit open 54.25 is slightly below intrinsic (stock bar open 283.045 -> 54.455): non-simultaneous last-trade prints."
+    },
+    "290P": {
+     "id": "56b53eb9-15b4-433a-920f-e8b8a8ed47fe",
+     "entry": 6.8,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      6.75,
+      6.8
+     ],
+     "exit_open": 12.33,
+     "exit_close": 14.05,
+     "note": ""
+    },
+    "385C": {
+     "id": "01b0399d-9e05-441e-9a4f-a7d12f4d11f8",
+     "entry": 6.88,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      7.13,
+      6.88
+     ],
+     "exit_open": 0.01,
+     "exit_close": 0.01,
+     "note": ""
+    },
+    "242.5P": {
+     "id": "e4237420-8ed8-4c49-9592-0d0070981daa",
+     "entry": 0.78,
+     "entry_bar": "2026-12-01T19:30:00Z",
+     "bar_2030Z_open_close": [
+      0.01,
+      0.01
+     ],
+     "exit_open": 0.42,
+     "exit_close": 0.34,
+     "note": "20:30Z bar open 0.01 / close 0.01 (high 0.93); 20:00Z close also 0.01, while 18:00Z-19:30Z printed 0.70-0.84. Both 20:30Z open and close look like stray 0.01 prints, so the last plausible print is used: 19:30Z bar close 0.78. With 0.01 instead the 2x credit would be 0.77 higher."
+    },
+    "430C": {
+     "id": "4d625c8e-8141-4650-888b-347cb0bdafe1",
+     "entry": 1.6,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      1.68,
+      1.6
+     ],
+     "exit_open": 0.01,
+     "exit_close": 0.01,
+     "note": ""
+    }
+   },
+   "rows": [
+    {
+     "trade_id": "MDB-20261201-U1-1x",
+     "strikes": [
+      290,
+      337.5,
+      385
+     ],
+     "width_over_straddle": 1.003,
+     "credit_mid": 33.7,
+     "exit_cost": 42.49,
+     "exit_cost_at_bar_close": 45.17,
+     "pnl_mid_usd": -879,
+     "pnl_after_cost_usd": -1114.9,
+     "pnl_at_exit_bar_close_usd": -1147,
+     "max_loss_usd": 1380.0,
+     "entry_spot": 336.64,
+     "exit_spot": 283.045,
+     "realized_move": -0.15921,
+     "implied_move": 0.14074,
+     "realized_over_implied": 1.131,
+     "complete": true,
+     "note": ""
+    },
+    {
+     "trade_id": "MDB-20261201-U1-2x",
+     "strikes": [
+      242.5,
+      337.5,
+      430
+     ],
+     "width_over_straddle": 2.005,
+     "credit_mid": 45.0,
+     "exit_cost": 54.4,
+     "exit_cost_at_bar_close": 58.88,
+     "pnl_mid_usd": -940,
+     "pnl_after_cost_usd": -1255.0,
+     "pnl_at_exit_bar_close_usd": -1388,
+     "max_loss_usd": 5000.0,
+     "entry_spot": 336.64,
+     "exit_spot": 283.045,
+     "realized_move": -0.15921,
+     "implied_move": 0.14074,
+     "realized_over_implied": 1.131,
+     "complete": true,
+     "note": "Put wing 242.5P entry uses 19:30Z close 0.78 (stray 0.01 prints at 20:00Z/20:30Z); see leg note."
+    }
+   ]
+  },
+  "OKTA": {
+   "stock": {
+    "entry_close": 206.6,
+    "exit_bar_open": 206.665,
+    "exit_bar_close": 205.51,
+    "open_1430Z": 201.94
+   },
+   "body_at_close": 207.5,
+   "straddle_entry": 29.0,
+   "wing_targets": {
+    "1x": [
+     178.5,
+     236.5
+    ],
+    "2x": [
+     149.5,
+     265.5
+    ]
+   },
+   "legs": {
+    "207.5C": {
+     "id": "0615e904-5acd-4ec8-bff8-f2da8434f4d7",
+     "entry": 14.4,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      13.7,
+      14.4
+     ],
+     "exit_open": 5.7,
+     "exit_close": 5.55,
+     "note": ""
+    },
+    "207.5P": {
+     "id": "c856d069-a44b-4041-875a-05956ffcfad6",
+     "entry": 14.6,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      15.35,
+      14.6
+     ],
+     "exit_open": 7.68,
+     "exit_close": 7.23,
+     "note": ""
+    },
+    "177.5P": {
+     "id": "ffd482b9-ea4a-4ae6-8023-37b1691df080",
+     "entry": 3.63,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      3.8,
+      3.63
+     ],
+     "exit_open": 0.48,
+     "exit_close": 0.33,
+     "note": ""
+    },
+    "237.5C": {
+     "id": "4762e00c-6ed4-41a5-8dae-7bc8fc879457",
+     "entry": 4.4,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      4.13,
+      4.4
+     ],
+     "exit_open": 0.01,
+     "exit_close": 0.21,
+     "note": "exit bar open 0.01 (high 0.61, close 0.21) looks stale; 0.01 kept per method. Using 0.21 would make OKTA-1x pnl_mid +20 (808 -> 828)."
+    },
+    "150P": {
+     "id": "26fa6484-71b3-4f07-af5e-46161dd5a5c6",
+     "entry": 0.44,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      0.45,
+      0.44
+     ],
+     "exit_open": 0.03,
+     "exit_close": 0.02,
+     "note": ""
+    },
+    "265C": {
+     "id": "c984d8f9-182b-45ea-99a8-f3677970034e",
+     "entry": 0.96,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      0.92,
+      0.96
+     ],
+     "exit_open": 0.01,
+     "exit_close": 0.01,
+     "note": ""
+    }
+   },
+   "rows": [
+    {
+     "trade_id": "OKTA-20261201-U1-1x",
+     "strikes": [
+      177.5,
+      207.5,
+      237.5
+     ],
+     "width_over_straddle": 1.034,
+     "credit_mid": 20.97,
+     "exit_cost": 12.89,
+     "exit_cost_at_bar_close": 12.24,
+     "pnl_mid_usd": 808,
+     "pnl_after_cost_usd": 661.21,
+     "pnl_at_exit_bar_close_usd": 873,
+     "max_loss_usd": 903.0,
+     "entry_spot": 206.6,
+     "exit_spot": 206.665,
+     "realized_move": 0.00031,
+     "implied_move": 0.14037,
+     "realized_over_implied": 0.002,
+     "complete": true,
+     "note": ""
+    },
+    {
+     "trade_id": "OKTA-20261201-U1-2x",
+     "strikes": [
+      150,
+      207.5,
+      265
+     ],
+     "width_over_straddle": 1.983,
+     "credit_mid": 27.6,
+     "exit_cost": 13.34,
+     "exit_cost_at_bar_close": 12.75,
+     "pnl_mid_usd": 1426,
+     "pnl_after_cost_usd": 1232.8,
+     "pnl_at_exit_bar_close_usd": 1485,
+     "max_loss_usd": 2990.0,
+     "entry_spot": 206.6,
+     "exit_spot": 206.665,
+     "realized_move": 0.00031,
+     "implied_move": 0.14037,
+     "realized_over_implied": 0.002,
+     "complete": true,
+     "note": "Target put strike 149.5 is exactly between listed 149 and 150 (tie); 150 chosen (keeps both sides 57.5 wide)."
+    }
+   ]
+  },
+  "MRVL": {
+   "stock": {
+    "entry_close": 153.83,
+    "exit_bar_open": 149.075,
+    "exit_bar_close": 148.15,
+    "open_1430Z": 144.6
+   },
+   "body_at_close": 155,
+   "straddle_entry": 14.68,
+   "wing_targets": {
+    "1x": [
+     140.32,
+     169.68
+    ],
+    "2x": [
+     125.64,
+     184.36
+    ]
+   },
+   "legs": {
+    "155C": {
+     "id": "f1ac203b-e5ce-4cc1-9767-0b3966c02ab8",
+     "entry": 6.8,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      6.88,
+      6.8
+     ],
+     "exit_open": 2.5,
+     "exit_close": 2.17,
+     "note": ""
+    },
+    "155P": {
+     "id": "6b9fd16d-d41b-4545-a8c0-943e89a14567",
+     "entry": 7.88,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      7.58,
+      7.88
+     ],
+     "exit_open": 8.2,
+     "exit_close": 8.9,
+     "note": ""
+    },
+    "140P": {
+     "id": "470deb15-e0af-4a8d-b3de-e27e6145ca01",
+     "entry": 1.98,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      1.88,
+      1.98
+     ],
+     "exit_open": 1.28,
+     "exit_close": 1.59,
+     "note": ""
+    },
+    "170C": {
+     "id": "f4d9e6d9-4f74-4858-ae77-daf9a9aef570",
+     "entry": 2.33,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      2.24,
+      2.33
+     ],
+     "exit_open": 0.32,
+     "exit_close": 0.24,
+     "note": ""
+    },
+    "126P": {
+     "id": "8fda5a60-dcb1-452f-9c19-fc90458e420c",
+     "entry": 0.38,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      0.32,
+      0.38
+     ],
+     "exit_open": 0.1,
+     "exit_close": 0.11,
+     "note": ""
+    },
+    "185C": {
+     "id": "5858baea-b7c5-444e-ac04-60b2b5ce4acf",
+     "entry": 0.65,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      0.61,
+      0.65
+     ],
+     "exit_open": 0.03,
+     "exit_close": 0.02,
+     "note": ""
+    }
+   },
+   "rows": [
+    {
+     "trade_id": "MRVL-20261201-U1-1x",
+     "strikes": [
+      140,
+      155,
+      170
+     ],
+     "width_over_straddle": 1.022,
+     "credit_mid": 10.37,
+     "exit_cost": 9.1,
+     "exit_cost_at_bar_close": 9.24,
+     "pnl_mid_usd": 127,
+     "pnl_after_cost_usd": 54.41,
+     "pnl_at_exit_bar_close_usd": 113,
+     "max_loss_usd": 463.0,
+     "entry_spot": 153.83,
+     "exit_spot": 149.075,
+     "realized_move": -0.03091,
+     "implied_move": 0.09543,
+     "realized_over_implied": 0.324,
+     "complete": true,
+     "note": ""
+    },
+    {
+     "trade_id": "MRVL-20261201-U1-2x",
+     "strikes": [
+      126,
+      155,
+      185
+     ],
+     "width_over_straddle": 2.044,
+     "credit_mid": 13.65,
+     "exit_cost": 10.57,
+     "exit_cost_at_bar_close": 10.94,
+     "pnl_mid_usd": 308,
+     "pnl_after_cost_usd": 212.45,
+     "pnl_at_exit_bar_close_usd": 271,
+     "max_loss_usd": 1635.0,
+     "entry_spot": 153.83,
+     "exit_spot": 149.075,
+     "realized_move": -0.03091,
+     "implied_move": 0.09543,
+     "realized_over_implied": 0.324,
+     "complete": true,
+     "note": ""
+    }
+   ]
+  },
+  "CRDO": {
+   "stock": {
+    "entry_close": 117.14,
+    "exit_bar_open": 108.905,
+    "exit_bar_close": 106.55,
+    "open_1430Z": 109.155
+   },
+   "body_at_close": 117,
+   "straddle_entry": 17.55,
+   "wing_targets": {
+    "1x": [
+     99.45,
+     134.55
+    ],
+    "2x": [
+     81.9,
+     152.1
+    ]
+   },
+   "legs": {
+    "117C": {
+     "id": "61881389-da5c-41a2-9ed1-bac496b3f619",
+     "entry": 8.9,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      10.95,
+      8.9
+     ],
+     "exit_open": 2.25,
+     "exit_close": 1.0,
+     "note": ""
+    },
+    "117P": {
+     "id": "dd00bc0e-f440-4b83-8a84-566830d2544b",
+     "entry": 8.65,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      7.0,
+      8.65
+     ],
+     "exit_open": 9.05,
+     "exit_close": 11.5,
+     "note": ""
+    },
+    "121C": {
+     "id": "ceb680a1-9a00-482e-9ae7-14509d408d58",
+     "entry": 7.2,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      8.75,
+      7.2
+     ],
+     "exit_open": 1.0,
+     "exit_close": 0.53,
+     "note": ""
+    },
+    "121P": {
+     "id": "5392b20f-9292-4adb-a9bb-ef1a1ff82da4",
+     "entry": 10.9,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      9.05,
+      10.9
+     ],
+     "exit_open": 13.05,
+     "exit_close": 15.2,
+     "note": ""
+    },
+    "105P": {
+     "id": "49b11e1a-4bc2-4d79-b4bb-b8e52eb4a843",
+     "entry": 3.5,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      2.6,
+      3.5
+     ],
+     "exit_open": 2.53,
+     "exit_close": 3.55,
+     "note": ""
+    },
+    "137C": {
+     "id": "490bf6fb-069b-4bbe-b7c7-efa2884ebbf3",
+     "entry": 2.65,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      3.3,
+      2.65
+     ],
+     "exit_open": 0.1,
+     "exit_close": 0.01,
+     "note": ""
+    },
+    "99P": {
+     "id": "485a11ae-7ac4-4509-9cc6-cbdce1df343b",
+     "entry": 1.98,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      1.38,
+      1.98
+     ],
+     "exit_open": 1.03,
+     "exit_close": 1.43,
+     "note": ""
+    },
+    "135C": {
+     "id": "a4ba1a0b-9d67-4ca8-83df-e9f2682879a8",
+     "entry": 2.98,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      3.8,
+      2.98
+     ],
+     "exit_open": 0.15,
+     "exit_close": 0.1,
+     "note": ""
+    },
+    "82P": {
+     "id": "64d5f2c9-582a-45a5-a816-53a973766e63",
+     "entry": 0.18,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      0.01,
+      0.18
+     ],
+     "exit_open": 0.01,
+     "exit_close": 0.01,
+     "note": "20:30Z bar open 0.01, close 0.18 (high 0.45); every earlier 12/01 bar from 18:00Z is 0.01 flat. Close 0.18 used: 0.01 is implausible for an 82P while the 99P traded 1.38-1.98 and stock fell to 115.78 in that bar. With the open 0.01 instead the 2x credit would be 0.17 higher. exit open/close 0.01; this contract printed 0.01 flat most of the time (stale-looking)."
+    },
+    "152.5C": {
+     "id": "21af9cbf-17d1-4037-b7af-5bd0fb47be0a",
+     "entry": 0.9,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      1.03,
+      0.9
+     ],
+     "exit_open": 0.01,
+     "exit_close": 0.01,
+     "note": ""
+    }
+   },
+   "rows": [
+    {
+     "trade_id": "CRDO-20261201-U1-sweep",
+     "strikes": [
+      105,
+      121,
+      137
+     ],
+     "width_over_straddle": 0.912,
+     "credit_mid": 11.95,
+     "exit_cost": 11.42,
+     "exit_cost_at_bar_close": 12.17,
+     "pnl_mid_usd": 53,
+     "pnl_after_cost_usd": -30.65,
+     "pnl_at_exit_bar_close_usd": -22,
+     "max_loss_usd": 405.0,
+     "entry_spot": 117.14,
+     "exit_spot": 108.905,
+     "realized_move": -0.0703,
+     "implied_move": 0.14982,
+     "realized_over_implied": 0.469,
+     "complete": true,
+     "note": "Sweep fly from the 11:48 PT sweep; priced on 20:30Z prints, not the sweep-time quotes."
+    },
+    {
+     "trade_id": "CRDO-20261201-U1-1x",
+     "strikes": [
+      99,
+      117,
+      135
+     ],
+     "width_over_straddle": 1.026,
+     "credit_mid": 12.59,
+     "exit_cost": 10.12,
+     "exit_cost_at_bar_close": 10.97,
+     "pnl_mid_usd": 247,
+     "pnl_after_cost_usd": 158.87,
+     "pnl_at_exit_bar_close_usd": 162,
+     "max_loss_usd": 541.0,
+     "entry_spot": 117.14,
+     "exit_spot": 108.905,
+     "realized_move": -0.0703,
+     "implied_move": 0.14982,
+     "realized_over_implied": 0.469,
+     "complete": true,
+     "note": ""
+    },
+    {
+     "trade_id": "CRDO-20261201-U1-2x",
+     "strikes": [
+      82,
+      117,
+      152.5
+     ],
+     "width_over_straddle": 2.023,
+     "credit_mid": 16.47,
+     "exit_cost": 11.28,
+     "exit_cost_at_bar_close": 12.48,
+     "pnl_mid_usd": 519,
+     "pnl_after_cost_usd": 403.71,
+     "pnl_at_exit_bar_close_usd": 399,
+     "max_loss_usd": 1903.0,
+     "entry_spot": 117.14,
+     "exit_spot": 108.905,
+     "realized_move": -0.0703,
+     "implied_move": 0.14982,
+     "realized_over_implied": 0.469,
+     "complete": true,
+     "note": "82P entry uses the 20:30Z close 0.18, not the open 0.01; see leg note."
+    }
+   ]
+  },
+  "GTLB": {
+   "stock": {
+    "entry_close": 47.55,
+    "exit_bar_open": 52.99,
+    "exit_bar_close": 50.175,
+    "open_1430Z": 58.52
+   },
+   "body_at_close": 47.5,
+   "straddle_entry": 6.35,
+   "wing_targets": {
+    "1x": [
+     41.15,
+     53.85
+    ],
+    "2x": [
+     34.8,
+     60.2
+    ]
+   },
+   "legs": {
+    "47.5C": {
+     "id": "03a32d4f-09d6-4e93-8ade-332208891fcf",
+     "entry": 3.15,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      3.03,
+      3.15
+     ],
+     "exit_open": 6.25,
+     "exit_close": 3.45,
+     "note": ""
+    },
+    "47.5P": {
+     "id": "a93890db-d592-4b21-a7db-575a8d66ed39",
+     "entry": 3.2,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      3.25,
+      3.2
+     ],
+     "exit_open": 0.25,
+     "exit_close": 0.83,
+     "note": ""
+    },
+    "46C": {
+     "id": "a0e7adeb-06d4-49c3-8e47-b71c8565a990",
+     "entry": 4.0,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      3.75,
+      4.0
+     ],
+     "exit_open": 7.65,
+     "exit_close": 4.75,
+     "note": ""
+    },
+    "46P": {
+     "id": "5264429d-270d-48c9-8927-19913797f140",
+     "entry": 2.33,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      2.48,
+      2.33
+     ],
+     "exit_open": 0.23,
+     "exit_close": 0.48,
+     "note": ""
+    },
+    "40P": {
+     "id": "c70a520a-b5d9-48b2-8b4f-3aea780a5c10",
+     "entry": 0.55,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      0.6,
+      0.55
+     ],
+     "exit_open": 0.01,
+     "exit_close": 0.01,
+     "note": ""
+    },
+    "52C": {
+     "id": "3a6ac621-bddd-4fb6-9da6-4028665f7054",
+     "entry": 1.28,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      1.48,
+      1.28
+     ],
+     "exit_open": 2.53,
+     "exit_close": 1.03,
+     "note": "exit bar open 2.53, close 1.03 (stock 52.99 -> 50.175); both consistent with the stock move."
+    },
+    "41P": {
+     "id": "cb48aeee-9772-446b-8671-d8f2b96b113a",
+     "entry": 0.73,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      0.83,
+      0.73
+     ],
+     "exit_open": 0.01,
+     "exit_close": 0.01,
+     "note": ""
+    },
+    "54C": {
+     "id": "72a1501d-7fe0-4ab6-a6ef-459a6ca10040",
+     "entry": 0.78,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      1.0,
+      0.78
+     ],
+     "exit_open": 1.65,
+     "exit_close": 0.43,
+     "note": ""
+    },
+    "35P": {
+     "id": "2e5aab43-07ff-4a4a-8e6a-4f09ddc48732",
+     "entry": 0.13,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      0.08,
+      0.13
+     ],
+     "exit_open": 0.01,
+     "exit_close": 0.01,
+     "note": ""
+    },
+    "60C": {
+     "id": "6c51a950-ddd4-43f5-9c25-27bb39749214",
+     "entry": 0.3,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      0.35,
+      0.3
+     ],
+     "exit_open": 0.25,
+     "exit_close": 0.08,
+     "note": ""
+    }
+   },
+   "rows": [
+    {
+     "trade_id": "GTLB-20261201-U1-sweep",
+     "strikes": [
+      40,
+      46,
+      52
+     ],
+     "width_over_straddle": 0.945,
+     "credit_mid": 4.5,
+     "exit_cost": 5.34,
+     "exit_cost_at_bar_close": 4.19,
+     "pnl_mid_usd": -84,
+     "pnl_after_cost_usd": -115.5,
+     "pnl_at_exit_bar_close_usd": 31,
+     "max_loss_usd": 150.0,
+     "entry_spot": 47.55,
+     "exit_spot": 52.99,
+     "realized_move": 0.11441,
+     "implied_move": 0.13354,
+     "realized_over_implied": 0.857,
+     "complete": true,
+     "note": "Sweep fly; priced on 20:30Z prints."
+    },
+    {
+     "trade_id": "GTLB-20261201-U1-1x",
+     "strikes": [
+      41,
+      47.5,
+      54
+     ],
+     "width_over_straddle": 1.024,
+     "credit_mid": 4.84,
+     "exit_cost": 4.84,
+     "exit_cost_at_bar_close": 3.84,
+     "pnl_mid_usd": 0,
+     "pnl_after_cost_usd": -33.88,
+     "pnl_at_exit_bar_close_usd": 100,
+     "max_loss_usd": 166.0,
+     "entry_spot": 47.55,
+     "exit_spot": 52.99,
+     "realized_move": 0.11441,
+     "implied_move": 0.13354,
+     "realized_over_implied": 0.857,
+     "complete": true,
+     "note": ""
+    },
+    {
+     "trade_id": "GTLB-20261201-U1-2x",
+     "strikes": [
+      35,
+      47.5,
+      60
+     ],
+     "width_over_straddle": 1.969,
+     "credit_mid": 5.92,
+     "exit_cost": 6.24,
+     "exit_cost_at_bar_close": 4.19,
+     "pnl_mid_usd": -32,
+     "pnl_after_cost_usd": -73.44,
+     "pnl_at_exit_bar_close_usd": 173,
+     "max_loss_usd": 658.0,
+     "entry_spot": 47.55,
+     "exit_spot": 52.99,
+     "realized_move": 0.11441,
+     "implied_move": 0.13354,
+     "realized_over_implied": 0.857,
+     "complete": true,
+     "note": ""
+    }
+   ]
+  },
+  "M": {
+   "stock": {
+    "entry_close": 24.8,
+    "exit_bar_open": 21.96,
+    "exit_bar_close": 21.6899,
+    "open_1430Z": 23.42
+   },
+   "body_at_close": 25,
+   "straddle_entry": 2.37,
+   "wing_targets": {
+    "1x": [
+     22.63,
+     27.37
+    ],
+    "2x": [
+     20.26,
+     29.74
+    ]
+   },
+   "legs": {
+    "25C": {
+     "id": "50632aa6-703a-4645-914c-c4f78f56447a",
+     "entry": 1.09,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      1.05,
+      1.09
+     ],
+     "exit_open": 0.02,
+     "exit_close": 0.02,
+     "note": ""
+    },
+    "25P": {
+     "id": "0aaaba09-2425-44f9-9d68-1866f00138ee",
+     "entry": 1.28,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      1.19,
+      1.28
+     ],
+     "exit_open": 3.09,
+     "exit_close": 3.35,
+     "note": ""
+    },
+    "22P": {
+     "id": "b25c6afa-761d-49f2-a1b7-a4fb8af1899f",
+     "entry": 0.17,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      0.18,
+      0.17
+     ],
+     "exit_open": 0.52,
+     "exit_close": 0.73,
+     "note": ""
+    },
+    "28C": {
+     "id": "7a9eba73-ce43-45aa-9b1c-edc0184b0c3f",
+     "entry": 0.23,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      0.24,
+      0.23
+     ],
+     "exit_open": 0.01,
+     "exit_close": 0.01,
+     "note": ""
+    },
+    "22.5P": {
+     "id": "5f604d3d-40cc-4bf1-8752-584714f3ed2c",
+     "entry": 0.29,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      0.28,
+      0.29
+     ],
+     "exit_open": 0.9,
+     "exit_close": 1.07,
+     "note": ""
+    },
+    "27.5C": {
+     "id": "aafe7861-3a2e-4328-b038-42ac950742b3",
+     "entry": 0.33,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      0.33,
+      0.33
+     ],
+     "exit_open": 0.01,
+     "exit_close": 0.01,
+     "note": ""
+    },
+    "20.5P": {
+     "id": "677f3b5d-61c9-40d3-8b1a-b17fbbcee6c7",
+     "entry": 0.04,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      0.05,
+      0.04
+     ],
+     "exit_open": 0.1,
+     "exit_close": 0.13,
+     "note": ""
+    },
+    "29.5C": {
+     "id": "4a4c914b-dd6f-4575-a06d-55e07541fc66",
+     "entry": 0.09,
+     "entry_bar": "2026-12-01T20:30:00Z",
+     "bar_2030Z_open_close": [
+      0.1,
+      0.09
+     ],
+     "exit_open": 0.01,
+     "exit_close": 0.01,
+     "note": ""
+    }
+   },
+   "rows": [
+    {
+     "trade_id": "M-20261201-U1-sweep",
+     "strikes": [
+      22,
+      25,
+      28
+     ],
+     "width_over_straddle": 1.266,
+     "credit_mid": 1.97,
+     "exit_cost": 2.58,
+     "exit_cost_at_bar_close": 2.63,
+     "pnl_mid_usd": -61,
+     "pnl_after_cost_usd": -74.79,
+     "pnl_at_exit_bar_close_usd": -66,
+     "max_loss_usd": 103.0,
+     "entry_spot": 24.8,
+     "exit_spot": 21.96,
+     "realized_move": -0.11452,
+     "implied_move": 0.09556,
+     "realized_over_implied": 1.198,
+     "complete": true,
+     "note": "Sweep fly; priced on 20:30Z prints. M reported 12/02 before the open."
+    },
+    {
+     "trade_id": "M-20261201-U1-1x",
+     "strikes": [
+      22.5,
+      25,
+      27.5
+     ],
+     "width_over_straddle": 1.055,
+     "credit_mid": 1.75,
+     "exit_cost": 2.2,
+     "exit_cost_at_bar_close": 2.29,
+     "pnl_mid_usd": -45,
+     "pnl_after_cost_usd": -57.25,
+     "pnl_at_exit_bar_close_usd": -54,
+     "max_loss_usd": 75.0,
+     "entry_spot": 24.8,
+     "exit_spot": 21.96,
+     "realized_move": -0.11452,
+     "implied_move": 0.09556,
+     "realized_over_implied": 1.198,
+     "complete": true,
+     "note": "At-close body is 25 again (stock 24.80), same body as the sweep fly."
+    },
+    {
+     "trade_id": "M-20261201-U1-2x",
+     "strikes": [
+      20.5,
+      25,
+      29.5
+     ],
+     "width_over_straddle": 1.899,
+     "credit_mid": 2.24,
+     "exit_cost": 3.0,
+     "exit_cost_at_bar_close": 3.23,
+     "pnl_mid_usd": -76,
+     "pnl_after_cost_usd": -91.68,
+     "pnl_at_exit_bar_close_usd": -99,
+     "max_loss_usd": 226.0,
+     "entry_spot": 24.8,
+     "exit_spot": 21.96,
+     "realized_move": -0.11452,
+     "implied_move": 0.09556,
+     "realized_over_implied": 1.198,
+     "complete": true,
+     "note": ""
+    }
+   ]
+  }
+ },
+ "problems": [
+  "MDB 242.5P (2x put wing): 12/01 20:30Z bar open and close both 0.01 (20:00Z close also 0.01) vs 0.70-0.84 earlier; entry uses 19:30Z close 0.78. With 0.01 instead: credit 45.77, pnl_mid -863. Treat MDB-2x as lower confidence.",
+  "OKTA 237.5C (1x call wing): 12/02 15:00Z bar open 0.01 looks stale (high 0.61, close 0.21); kept per method. With 0.21, OKTA-1x pnl_mid would be 828 instead of 808.",
+  "CRDO 82P (2x put wing): flat 0.01 prints all afternoon, 20:30Z close 0.18 used instead of open 0.01; exit 0.01 also stale-looking.",
+  "OKTA 2x put wing: target 149.5 tied between listed 149 and 150; 150 chosen.",
+  "MDB at-close body is 337.5 (stock 336.64), not the morning 327.5; OKTA body 207.5, not 212.5; MRVL body 155, not 148. Morning ids were not used.",
+  "MDB 337.5P exit open 54.25 is below intrinsic at the stock bar open (54.455): prints are not simultaneous.",
+  "12/02 14:30Z option bars are single flat prints (open=high=low=close) for every leg; only the 15:00Z bar is used for exit.",
+  "Many far wings exit at 0.01 (min print); fills there would be worse in practice.",
+  "Sweep rows are re-priced on 20:30Z prints, not on the 11:48 PT sweep quotes, so their credits differ from the live sweep."
+ ],
+ "head_checks": {
+  "at_utc": "2026-12-02T21:24:29Z",
+  "rows_recomputed_from_the_legs": "15 of 15 match (credit, exit cost, P/L, after-cost, bar-close P/L, max loss)",
+  "sweep_flies_at_the_live_exit_window": {
+   "why": "the scoring bar is 07:00 PT; a live exit starts at 06:38 PT. Five-minute last-trade prints, bar closes of 06:35, 06:40 and 06:45 PT; legs not simultaneous",
+   "flies": {
+    "CRDO": {
+     "strikes": [
+      105,
+      121,
+      137
+     ],
+     "entry_credit_prints": 11.95,
+     "bars_5min_closes": {
+      "14:35Z": {
+       "stock": 111.87,
+       "121C": 1.38,
+       "121P": 10.5,
+       "105P": 1.88,
+       "137C": 0.18,
+       "cost": 9.82,
+       "pnl": 213
+      },
+      "14:40Z": {
+       "stock": 109.2,
+       "121C": 1.18,
+       "121P": 12.9,
+       "105P": 2.8,
+       "137C": 0.18,
+       "cost": 11.1,
+       "pnl": 85
+      },
+      "14:45Z": {
+       "stock": 110.5,
+       "121C": 1.4,
+       "121P": 12.4,
+       "105P": 2.23,
+       "137C": 0.08,
+       "cost": 11.49,
+       "pnl": 46
+      }
+     },
+     "pnl_range_usd": [
+      46,
+      213
+     ]
+    },
+    "GTLB": {
+     "strikes": [
+      40,
+      46,
+      52
+     ],
+     "entry_credit_prints": 4.5,
+     "bars_5min_closes": {
+      "14:35Z": {
+       "stock": 55.0307,
+       "46C": 8.8,
+       "46P": 0.15,
+       "40P": 0.01,
+       "52C": 4.65,
+       "cost": 4.29,
+       "pnl": 21
+      },
+      "14:40Z": {
+       "stock": 55.03,
+       "46C": 9.25,
+       "46P": 0.08,
+       "40P": 0.01,
+       "52C": 4.2,
+       "cost": 5.12,
+       "pnl": -62
+      },
+      "14:45Z": {
+       "stock": 54.385,
+       "46C": 8.9,
+       "46P": 0.23,
+       "40P": 0.01,
+       "52C": 3.7,
+       "cost": 5.42,
+       "pnl": -92
+      }
+     },
+     "pnl_range_usd": [
+      -92,
+      21
+     ]
+    },
+    "M": {
+     "strikes": [
+      22,
+      25,
+      28
+     ],
+     "entry_credit_prints": 1.97,
+     "bars_5min_closes": {
+      "14:35Z": {
+       "stock": 22.3303,
+       "25C": 0.03,
+       "25P": 2.62,
+       "22P": 0.37,
+       "28C": 0.01,
+       "cost": 2.27,
+       "pnl": -30
+      },
+      "14:40Z": {
+       "stock": 22.125,
+       "25C": 0.03,
+       "25P": 2.9,
+       "22P": 0.55,
+       "28C": 0.01,
+       "note": "the 28C bar is interpolated",
+       "cost": 2.37,
+       "pnl": -40
+      },
+      "14:45Z": {
+       "stock": 22.315,
+       "25C": 0.03,
+       "25P": 2.71,
+       "22P": 0.42,
+       "28C": 0.01,
+       "cost": 2.31,
+       "pnl": -34
+      }
+     },
+     "pnl_range_usd": [
+      -40,
+      -30
+     ]
+    }
+   }
+  },
+  "long_straddle_side": {
+   "why": "H009: the two names at an edge ratio of 1.25 or more; the buy side is off",
+   "MDB": {
+    "edge": 1.445,
+    "entry": 47.38,
+    "exit": 54.83,
+    "pnl_usd": 745
+   },
+   "OKTA": {
+    "edge": 1.269,
+    "entry": 29.0,
+    "exit": 13.38,
+    "pnl_usd": -1562
+   }
+  },
+  "reading": "Per contract at the 07:00 PT prints. Signal names (edge under 1.10): CRDO sweep +53, GTLB sweep -84, M sweep -61: -92 together, -221 after a 7% cost. Edge-blocked names at 1x wings: MDB -879, OKTA +808, MRVL +127: +56 together, -399 after cost, at max losses of 463 to 1,380 a contract. The only fly that fit the cap at the balance of the morning of 12/01 was M (max loss 103 at these prints): -61, and -30 to -40 at the live exit window."
+ }
+}

@@ -60,3 +60,21 @@ def test_the_ledger_keeps_one_row_a_day(tmp_path):
     mod.append_row(str(ledger), {"date": "2026-11-17", "est_usd": 3.0})
     rows = [json.loads(x) for x in ledger.read_text().splitlines()]
     assert [(r["date"], r["est_usd"]) for r in rows] == [("2026-11-18", 2.0), ("2026-11-17", 3.0)]
+
+
+def test_a_cold_call_seconds_after_a_warm_one_is_a_rewrite_not_an_idle_start(tmp_path):
+    """2026-12-02: five wakes read the cache on their first call and wrote the whole conversation
+    again on the second, after a tool server reconnected. They are counted apart from idle starts."""
+    mod = _load()
+    proj = tmp_path / "proj"
+    proj.mkdir()
+    (proj / "abc.jsonl").write_text("\n".join([
+        _row("h1", "2026-12-02T13:53:00Z", "claude-fable-5-2", w1=200_000),              # the day's first: idle
+        _row("h2", "2026-12-02T16:15:48Z", "claude-fable-5-2", read=200_000, w1=2_000),  # an hour later: warm
+        _row("h3", "2026-12-02T16:15:50Z", "claude-fable-5-2", read=40_000, w1=210_000), # 2 s later: rewrite
+        _row("h4", "2026-12-02T17:16:00Z", "claude-fable-5-2", read=250_000, w1=1_000),
+    ]) + "\n")
+    s = mod.summarize(*mod.collect(str(tmp_path)), "2026-12-02")
+    assert (s["head"]["cold_starts"], s["head"]["rewrites"]) == (2, 1)
+    assert s["head"]["rewrite_usd"] == 3.36                # 210k tokens at $16 a million
+    assert "1 of them rewrites inside a wake" in mod.line(s)

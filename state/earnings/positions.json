@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02T20:16:29Z",
+ "as_of": "2026-12-02T21:26:17Z",
  "account_value": 0.0,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -34,7 +34,7 @@
   "free_usd": 0.0,
   "detail": "Flat, and the account holds 0 since 07:06 PT 2026-12-01 (his transfer out).",
   "cap_note": "Rules v1.11: the cap is the account value (Brad, 2026-11-13: 'I want you to be able to use the entire funds in the mcp account'). cap_usd is the account value at the last check; it is not lowered below the risk already open when marks fall (the cap binds at entry).",
-  "name_cap_now": "min(dollar cap, 30% of the account value) = 140.07 for any name (P103); the breaker's own floor is an account value of 400.00, 66.89 under today's 466.89"
+  "name_cap_now": "0 for any name: the account holds 0 (the cap is min(dollar cap, 30% of the account value), P103); the breaker's own floor is an account value of 400.00"
  },
  "eod_note": "2026-11-13 close: PCG x5 open (fly 0.585 at closing mids, +$33.50; about flat on the day, account +$5). No fills today. Account 1,250.91, buying power 1,040.91, risk used 224. Two losses in a row stand (LUNR, NVDA): a third pauses new entries.",
  "watch": [
@@ -495,7 +495,7 @@
   "note": "Brad added 800. No new trade: the entry window closed at 12:35 PT and nothing else on the list has edge. The money is the exit cushion."
  },
  "hand_order_watch": {
-  "last_query_utc": "2026-12-02T20:16:18Z",
+  "last_query_utc": "2026-12-02T21:15:00Z",
   "known_hand_order_ids": [
    "6afb68fd-21cf-47fd-a743-31dc2466a80c",
    "6afb6910-9fcc-44e9-8235-050faabbdeac",
@@ -3960,5 +3960,95 @@
   "positions": "no option position, no shares",
   "hand_orders": "none since 2026-12-02T19:46:40Z (option and equity orders, agent_initiated false)",
   "not_run": "account watch, paper desk, last-look timer"
+ },
+ "reflection_2026-12-02": {
+  "at_utc": "2026-12-02T21:26:17Z",
+  "form": "short (P112)",
+  "realized_by_agent_usd": 0.0,
+  "since_start_usd": 108.69,
+  "account_value": 0.0,
+  "account_read_utc": "2026-12-02T21:15:08Z",
+  "balance_reads_today": "11 of 13 wakes; the two \"covered\" replies leaned on reads 10 and 2 minutes old",
+  "hand_orders": "none since 00:00 UTC (option and equity, agent_initiated false)",
+  "closes": {
+   "SPY": 738.82,
+   "QQQ": 666.24,
+   "IWM": 276.96,
+   "note": "last regular trades 20:59:59Z; 12/01 official closes 739.05, 670.01, 275.52",
+   "VIX_settle": 18.38,
+   "VIX_0725_bar_open": 19.55
+  },
+  "same_hours": {
+   "SPY": "+0.22%",
+   "QQQ": "+0.50%",
+   "IWM": "+0.41%"
+  },
+  "scored_from_2026-12-01": {
+   "file": "state/earnings/scan/2026-12-02/score_1201/scores.json",
+   "rows": 15,
+   "recomputed": "15 of 15 from the legs",
+   "at_0700_prints_per_contract": {
+    "CRDO sweep 105/121/137": [
+     53,
+     -30.65
+    ],
+    "GTLB sweep 40/46/52": [
+     -84,
+     -115.5
+    ],
+    "M sweep 22/25/28": [
+     -61,
+     -74.79
+    ],
+    "MDB 1x": [
+     -879,
+     -1114.9
+    ],
+    "OKTA 1x": [
+     808,
+     661.21
+    ],
+    "MRVL 1x": [
+     127,
+     54.41
+    ]
+   },
+   "columns": "[P/L on prints, after a 7% cost]",
+   "at_the_live_exit_window_0635_0645": {
+    "CRDO": [
+     46,
+     213
+    ],
+    "GTLB": [
+     -92,
+     21
+    ],
+    "M": [
+     -40,
+     -30
+    ]
+   },
+   "reading": "signal names -92 together on prints, -221 after costs; edge-blocked names +56 at 1x, -399 after costs; the one fly that fit the cap at the old balance (M) lost 61"
+  },
+  "usage": {
+   "before_this_run_usd": 49.51,
+   "head_usd": 49.51,
+   "cold_starts": 7,
+   "rewrites": 6,
+   "rewrite_usd": 37.86,
+   "subagents_usd_before_run": 0,
+   "scoring_agent_usd": 3,
+   "finding": "six rewrites of a 333k to 620k conversation inside a wake, each at a wake where the remote-session tool list was sent again; not the hourly gaps and not the agents"
+  },
+  "tasks": "the seven trading tasks enabled, last runs succeeded (get_trigger on each id, 21:15Z); the three switches stand at Thu 12/03 07:25, 08:00 and 12:05 PT",
+  "ledger": "P112 verified did_not_work (kept); P113 proposed, approved, implemented; P111 one clause; evidence L026, L010, H009 x2",
+  "awaiting_brad": "his answer on the empty account (pause / paper only / full cycle / watch on); hard limits P109, P092, P053, P050"
+ },
+ "thursday_2026-12-03": {
+  "preopen_0552": "lease, timer, positions, hand orders since 2026-12-02T21:15:00Z, cash check against 0.00",
+  "if_still_empty_and_flat": "short form at every run (P112)",
+  "if_funded_or_a_position": "the full text from that check-in; every gate candidate carries account_read_utc (P111); the breaker hold still stands until his words",
+  "reflection": "nothing to score: no name was priced on 12/02 (the scanner rows are in state/earnings/scan/2026-12-02/watchlist.json for the Saturday replay)",
+  "switches": "standby exit Thu 07:25 PT, plain alert Thu 08:00 PT, standby entry Thu 12:05 PT (all set)"
  }
 }
