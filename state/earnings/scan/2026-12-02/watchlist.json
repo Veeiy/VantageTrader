@@ -1,0 +1,494 @@
+{
+ "date": "2026-12-02",
+ "window": "2026-12-02 after the close and 2026-12-03 before the open",
+ "expiry": "2026-12-04",
+ "form": "SHORT FORM (P112): account value 0.00 and flat at the 14:36Z read; rows saved, nothing priced, no analyst, no news agent, no paper desk",
+ "breaker": "halted (held by the gate input): no opening order; a paper record only for a name whose sole block is the breaker (P089)",
+ "account_read_utc": "2026-12-02T14:36:30Z",
+ "account_value": 0.0,
+ "calendar_pm": [
+  "SNOW",
+  "FIVE",
+  "CRM",
+  "AI",
+  "AEO",
+  "BLBD",
+  "NTSK",
+  "DSGX"
+ ],
+ "calendar_am_next": [
+  "KR",
+  "BF.B",
+  "PVH",
+  "CM",
+  "REX",
+  "SAIC",
+  "DOO",
+  "HRL",
+  "VSXY",
+  "BF.A",
+  "DG",
+  "RY",
+  "TD"
+ ],
+ "calendar_other": {
+  "2026-12-02 am (already reported)": [
+   "DCI",
+   "SIG",
+   "M",
+   "CXM",
+   "CBRL",
+   "BNS",
+   "BMO",
+   "VFS"
+  ],
+  "2026-12-03 pm (tomorrow's window)": [
+   "GWRE",
+   "WLTH",
+   "S",
+   "PATH",
+   "VEEV",
+   "ULTA",
+   "DOCU",
+   "COO",
+   "PD",
+   "IOT",
+   "TTAN",
+   "IDT",
+   "AGX"
+  ]
+ },
+ "scanner_at_utc": "2026-12-02T14:37:31Z",
+ "scanner_total": 34,
+ "scanner_rows": [
+  {
+   "symbol": "ULTA",
+   "ivRank": 0.5826,
+   "frontIV": 0.6981,
+   "backIV": 0.4196,
+   "date": "2026-12-03",
+   "timing": "pm"
+  },
+  {
+   "symbol": "AGX",
+   "ivRank": 0.7613,
+   "frontIV": 1.0333,
+   "backIV": 0.8352,
+   "date": "2026-12-03",
+   "timing": "pm"
+  },
+  {
+   "symbol": "SNOW",
+   "ivRank": 0.6209,
+   "frontIV": 1.1054,
+   "backIV": 0.6755,
+   "date": "2026-12-02",
+   "timing": "pm"
+  },
+  {
+   "symbol": "VEEV",
+   "ivRank": 0.6212,
+   "frontIV": 0.6886,
+   "backIV": 0.5023,
+   "date": "2026-12-03",
+   "timing": "pm"
+  },
+  {
+   "symbol": "ZS",
+   "ivRank": 0.3787,
+   "frontIV": 0.632,
+   "backIV": 0.5269,
+   "date": "2026-12-02",
+   "timing": null,
+   "note": "not on the high-market-cap calendar; timing not looked up (short form)"
+  },
+  {
+   "symbol": "FIVE",
+   "ivRank": 0.5837,
+   "frontIV": 0.6674,
+   "backIV": 0.5436,
+   "date": "2026-12-02",
+   "timing": "pm"
+  },
+  {
+   "symbol": "CRM",
+   "ivRank": 0.7066,
+   "frontIV": 0.8676,
+   "backIV": 0.522,
+   "date": "2026-12-02",
+   "timing": "pm"
+  },
+  {
+   "symbol": "RY",
+   "ivRank": 0.7578,
+   "frontIV": 0.2937,
+   "backIV": 0.2471,
+   "date": "2026-12-03",
+   "timing": "am"
+  },
+  {
+   "symbol": "BMO",
+   "ivRank": 0.5544,
+   "frontIV": 0.2975,
+   "backIV": 0.2245,
+   "date": "2026-12-02",
+   "timing": "am"
+  },
+  {
+   "symbol": "GWRE",
+   "ivRank": 0.7225,
+   "frontIV": 0.9909,
+   "backIV": 0.6932,
+   "date": "2026-12-03",
+   "timing": "pm"
+  },
+  {
+   "symbol": "DG",
+   "ivRank": 0.6375,
+   "frontIV": 0.6902,
+   "backIV": 0.4297,
+   "date": "2026-12-03",
+   "timing": "am"
+  },
+  {
+   "symbol": "TD",
+   "ivRank": 0.7013,
+   "frontIV": 0.2953,
+   "backIV": 0.2568,
+   "date": "2026-12-03",
+   "timing": "am"
+  },
+  {
+   "symbol": "SIG",
+   "ivRank": 0.5477,
+   "frontIV": 0.6121,
+   "backIV": 0.6145,
+   "date": "2026-12-02",
+   "timing": "am"
+  },
+  {
+   "symbol": "PVH",
+   "ivRank": 0.7063,
+   "frontIV": 0.7631,
+   "backIV": 0.5515,
+   "date": "2026-12-03",
+   "timing": "am"
+  },
+  {
+   "symbol": "VSXY",
+   "ivRank": 0.831,
+   "frontIV": 1.0338,
+   "backIV": 0.7446,
+   "date": "2026-12-03",
+   "timing": "am"
+  },
+  {
+   "symbol": "BNS",
+   "ivRank": 0.6622,
+   "frontIV": 0.3048,
+   "backIV": 0.2332,
+   "date": "2026-12-02",
+   "timing": "am"
+  },
+  {
+   "symbol": "DOCU",
+   "ivRank": 0.6125,
+   "frontIV": 0.9109,
+   "backIV": 0.5654,
+   "date": "2026-12-03",
+   "timing": "pm"
+  },
+  {
+   "symbol": "CBRL",
+   "ivRank": 0.4006,
+   "frontIV": 0.6495,
+   "backIV": 0.5661,
+   "date": "2026-12-02",
+   "timing": "am"
+  },
+  {
+   "symbol": "TTAN",
+   "ivRank": 0.7213,
+   "frontIV": 0.9483,
+   "backIV": 0.7124,
+   "date": "2026-12-03",
+   "timing": "pm"
+  },
+  {
+   "symbol": "KR",
+   "ivRank": 0.7171,
+   "frontIV": 0.4897,
+   "backIV": 0.3352,
+   "date": "2026-12-03",
+   "timing": "am"
+  },
+  {
+   "symbol": "COO",
+   "ivRank": 0.708,
+   "frontIV": 0.7012,
+   "backIV": 0.4846,
+   "date": "2026-12-02",
+   "timing": "pm",
+   "calendar_date": "2026-12-03",
+   "note": "scanner and calendar disagree on the date"
+  },
+  {
+   "symbol": "TCOM",
+   "ivRank": 0.552,
+   "frontIV": 0.3715,
+   "backIV": 0.385,
+   "date": "2026-12-02",
+   "timing": null,
+   "note": "not on the high-market-cap calendar; timing not looked up (short form)"
+  },
+  {
+   "symbol": "IOT",
+   "ivRank": 0.5212,
+   "frontIV": 1.0889,
+   "backIV": 0.6809,
+   "date": "2026-12-03",
+   "timing": "pm"
+  },
+  {
+   "symbol": "NTSK",
+   "ivRank": 0.3761,
+   "frontIV": 1.2564,
+   "backIV": 0.9322,
+   "date": "2026-12-02",
+   "timing": "pm"
+  },
+  {
+   "symbol": "BBW",
+   "ivRank": 0.8568,
+   "frontIV": 0.9745,
+   "backIV": 0.7528,
+   "date": "2026-12-03",
+   "timing": null,
+   "note": "not on the high-market-cap calendar; timing not looked up (short form)"
+  },
+  {
+   "symbol": "S",
+   "ivRank": 0.5735,
+   "frontIV": 1.1535,
+   "backIV": 0.6805,
+   "date": "2026-12-03",
+   "timing": "pm"
+  },
+  {
+   "symbol": "HRL",
+   "ivRank": 0.7743,
+   "frontIV": 0.5285,
+   "backIV": 0.3416,
+   "date": "2026-12-03",
+   "timing": "am"
+  },
+  {
+   "symbol": "M",
+   "ivRank": 0.4581,
+   "frontIV": 0.55,
+   "backIV": 0.4344,
+   "date": "2026-12-02",
+   "timing": "am"
+  },
+  {
+   "symbol": "AEO",
+   "ivRank": 0.5761,
+   "frontIV": 1.0468,
+   "backIV": 0.6044,
+   "date": "2026-12-02",
+   "timing": "pm"
+  },
+  {
+   "symbol": "SWBI",
+   "ivRank": 0.9474,
+   "frontIV": 0.9265,
+   "backIV": 0.6594,
+   "date": "2026-12-03",
+   "timing": null,
+   "note": "not on the high-market-cap calendar; timing not looked up (short form)"
+  },
+  {
+   "symbol": "PD",
+   "ivRank": 0.3143,
+   "frontIV": 1.0302,
+   "backIV": 0.7386,
+   "date": "2026-12-03",
+   "timing": "pm"
+  },
+  {
+   "symbol": "PATH",
+   "ivRank": 0.35,
+   "frontIV": 1.0563,
+   "backIV": 0.6929,
+   "date": "2026-12-03",
+   "timing": "pm"
+  },
+  {
+   "symbol": "AI",
+   "ivRank": 0.4788,
+   "frontIV": 1.1872,
+   "backIV": 0.7774,
+   "date": "2026-12-02",
+   "timing": "pm"
+  },
+  {
+   "symbol": "CAL",
+   "ivRank": 0.6531,
+   "frontIV": 1.2799,
+   "backIV": 1.1823,
+   "date": "2026-12-03",
+   "timing": null,
+   "note": "not on the high-market-cap calendar; timing not looked up (short form)"
+  }
+ ],
+ "in_window": [
+  "SNOW",
+  "FIVE",
+  "CRM",
+  "AI",
+  "AEO",
+  "NTSK",
+  "KR",
+  "PVH",
+  "HRL",
+  "VSXY",
+  "DG",
+  "RY",
+  "TD"
+ ],
+ "timing_unknown": [
+  "ZS",
+  "TCOM",
+  "BBW",
+  "SWBI",
+  "CAL"
+ ],
+ "skipped": [
+  {
+   "symbol": "BLBD",
+   "why": "on the calendar, not on the scanner list (options volume under 1500 a day or price under 10)"
+  },
+  {
+   "symbol": "DSGX",
+   "why": "on the calendar, not on the scanner list (options volume under 1500 a day or price under 10)"
+  },
+  {
+   "symbol": "BF.B",
+   "why": "on the calendar, not on the scanner list (options volume under 1500 a day or price under 10)"
+  },
+  {
+   "symbol": "CM",
+   "why": "on the calendar, not on the scanner list (options volume under 1500 a day or price under 10)"
+  },
+  {
+   "symbol": "REX",
+   "why": "on the calendar, not on the scanner list (options volume under 1500 a day or price under 10)"
+  },
+  {
+   "symbol": "SAIC",
+   "why": "on the calendar, not on the scanner list (options volume under 1500 a day or price under 10)"
+  },
+  {
+   "symbol": "DOO",
+   "why": "on the calendar, not on the scanner list (options volume under 1500 a day or price under 10)"
+  },
+  {
+   "symbol": "BF.A",
+   "why": "on the calendar, not on the scanner list (options volume under 1500 a day or price under 10)"
+  }
+ ],
+ "to_analyst": [],
+ "names": [
+  {
+   "symbol": "SNOW",
+   "timing": "pm",
+   "date": "2026-12-02",
+   "status": "not priced: empty account"
+  },
+  {
+   "symbol": "FIVE",
+   "timing": "pm",
+   "date": "2026-12-02",
+   "status": "not priced: empty account"
+  },
+  {
+   "symbol": "CRM",
+   "timing": "pm",
+   "date": "2026-12-02",
+   "status": "not priced: empty account"
+  },
+  {
+   "symbol": "AI",
+   "timing": "pm",
+   "date": "2026-12-02",
+   "status": "not priced: empty account"
+  },
+  {
+   "symbol": "AEO",
+   "timing": "pm",
+   "date": "2026-12-02",
+   "status": "not priced: empty account"
+  },
+  {
+   "symbol": "NTSK",
+   "timing": "pm",
+   "date": "2026-12-02",
+   "status": "not priced: empty account"
+  },
+  {
+   "symbol": "KR",
+   "timing": "am",
+   "date": "2026-12-03",
+   "status": "not priced: empty account"
+  },
+  {
+   "symbol": "PVH",
+   "timing": "am",
+   "date": "2026-12-03",
+   "status": "not priced: empty account"
+  },
+  {
+   "symbol": "HRL",
+   "timing": "am",
+   "date": "2026-12-03",
+   "status": "not priced: empty account"
+  },
+  {
+   "symbol": "VSXY",
+   "timing": "am",
+   "date": "2026-12-03",
+   "status": "not priced: empty account"
+  },
+  {
+   "symbol": "DG",
+   "timing": "am",
+   "date": "2026-12-03",
+   "status": "not priced: empty account"
+  },
+  {
+   "symbol": "RY",
+   "timing": "am",
+   "date": "2026-12-03",
+   "status": "not priced: empty account"
+  },
+  {
+   "symbol": "TD",
+   "timing": "am",
+   "date": "2026-12-03",
+   "status": "not priced: empty account"
+  }
+ ],
+ "non_earnings_screen": {
+  "at_utc": "2026-12-02T14:37:31Z",
+  "hits": [
+   {
+    "symbol": "BHF",
+    "ivRank": 1.0,
+    "iv30_over_hv10": 1.4937,
+    "last": 43.7,
+    "status": "not priced: empty account; not news-checked"
+   }
+  ]
+ },
+ "decision_0637": "no entry possible: account value 0.00 is under the engine floor of 400, and the breaker hold stands. Nothing priced."
+}
