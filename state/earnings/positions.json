@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01T21:28:51Z",
+ "as_of": "2026-12-02T13:54:13Z",
  "account_value": 0.0,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -495,7 +495,7 @@
   "note": "Brad added 800. No new trade: the entry window closed at 12:35 PT and nothing else on the list has edge. The money is the exit cushion."
  },
  "hand_order_watch": {
-  "last_query_utc": "2026-12-01T21:13:30Z",
+  "last_query_utc": "2026-12-02T13:53:39Z",
   "known_hand_order_ids": [
    "6afb68fd-21cf-47fd-a743-31dc2466a80c",
    "6afb6910-9fcc-44e9-8235-050faabbdeac",
@@ -3800,5 +3800,23 @@
   "if_funded_or_a_position": "the full text from that check-in; every gate candidate carries account_read_utc (P111); the breaker hold still stands until his words",
   "reflection": "score MDB, OKTA, MRVL, CRDO, GTLB and M from option history (leg ids in state/earnings/scan/2026-12-01/watchlist.json and batch_A.json; M: the 22/25/28 fly of the sweep): one read-only analyst for six names. The last live-priced set until the account is funded.",
   "switches": "standby exit Wed 07:25 PT, plain alert Wed 08:00 PT, standby entry Wed 12:05 PT (all set)"
+ },
+ "check_2026-12-02_0554_preopen": {
+  "at_utc": "2026-12-02T13:54:13Z",
+  "lease": "head, taken 13:53:39Z",
+  "timer": "06:36 PT exit timer started in the session",
+  "account_read_utc": "2026-12-02T13:53:59Z",
+  "portfolio": {
+   "total_value": 0.0,
+   "cash": 0.0,
+   "buying_power": 0.0
+  },
+  "cash_check": "0.00 against 0.00 recorded on 2026-12-01: no change, no banking query made",
+  "positions": "no option position, no shares",
+  "hand_orders": "none since 2026-12-01T21:13:30Z (option and equity orders, agent_initiated false)",
+  "due_this_morning": "nothing: no position, nothing expiring, no leftover wing",
+  "empty_account": "under 400 and flat at this read: the short form applies at the next check-in unless its own read differs (P112); the test is made again at every run",
+  "breaker": "halted, held until his words",
+  "message_to_brad": "none (nothing is wrong)"
  }
 }
