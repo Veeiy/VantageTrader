@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03T20:16:42Z",
+ "as_of": "2026-12-03T21:20:13Z",
  "account_value": 0.0,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -495,7 +495,7 @@
   "note": "Brad added 800. No new trade: the entry window closed at 12:35 PT and nothing else on the list has edge. The money is the exit cushion."
  },
  "hand_order_watch": {
-  "last_query_utc": "2026-12-03T20:16:36Z",
+  "last_query_utc": "2026-12-03T21:12:41Z",
   "known_hand_order_ids": [
    "6afb68fd-21cf-47fd-a743-31dc2466a80c",
    "6afb6910-9fcc-44e9-8235-050faabbdeac",
@@ -4212,5 +4212,56 @@
   "positions": "no option position, no shares",
   "hand_orders": "none since 2026-12-03T19:47:38Z (option and equity orders, agent_initiated false)",
   "not_run": "account watch, paper desk, last-look timer"
+ },
+ "reflection_2026-12-03": {
+  "at_utc": "2026-12-03T21:20:13Z",
+  "form": "short (P112)",
+  "realized_by_agent_usd": 0.0,
+  "since_start_usd": 108.69,
+  "account_value": 0.0,
+  "account_read_utc": "2026-12-03T21:13:20Z",
+  "balance_reads_today": "11 at 12 task firings; the entry backup's \"covered\" leaned on a read 2 minutes old",
+  "hand_orders": "none since 00:00 UTC (option and equity, agent_initiated false; queried after the 21:12:41Z clock read)",
+  "closes": {
+   "SPY": 739.08,
+   "QQQ": 672.11,
+   "IWM": 276.69,
+   "note": "last regular trades 20:59:59Z; changes against the official 12/02 closes 738.86, 666.26, 276.97: +0.03%, +0.88%, -0.10%",
+   "VIX_settle": 18.46,
+   "VIX_settle_venue_time": "16:15:01 ET",
+   "VIX_0725_bar_open": 19.62
+  },
+  "same_hours": {
+   "SPY": "+0.39%",
+   "QQQ": "+0.45%",
+   "IWM": "+0.17%"
+  },
+  "scored": "nothing: no name was priced on 12/02",
+  "scan": "23 scanner rows, 11 in window, 4 timing unknown, non-earnings hits BHF and NLY; nothing priced (state/earnings/scan/2026-12-03/watchlist.json)",
+  "usage": {
+   "before_this_run_usd": 24.91,
+   "head_usd": 24.91,
+   "calls": 57,
+   "cold_starts": 2,
+   "cold_usd": 14.05,
+   "rewrites": 1,
+   "rewrite_usd": 2.02,
+   "subagents_usd": 0,
+   "finding": "the first call of the day cost 12.02 (784k tokens written after the overnight gap); the one cold call inside a wake (11:18 PT, 2.02) came with the summarization of the session's context (902k to 159k) and a re-sent tool list. No tool-list re-send at any wake before it and no rewrite; the first call of the 10 later wakes was warm. Hourly gaps 3,572 to 3,598 s against a 3,600 s cache life.",
+   "p113_day": "1 of 5 (2026-12-03 to 12-09): rewrites 1 (2.02), subagents 0",
+   "expect_2026-12-04": "first call near 4 to 5 dollars at a 250k to 300k conversation"
+  },
+  "tasks": "the seven trading tasks enabled, last runs succeeded (get_trigger on each id, 21:13Z); the three switches stand at Fri 12/04 07:25, 08:00 and 12:05 PT",
+  "ledger": "evidence L010 neutral (11 of 12 commits checked); no proposal, no rule change",
+  "awaiting_brad": "his answer on the empty account (pause / paper only / full cycle / watch on); hard limits P109, P092, P053, P050",
+  "brad_report": "none: Thursday, nothing changed since the 12/02 report; the cost line goes into Friday's scorecard"
+ },
+ "friday_2026-12-04": {
+  "preopen_0552": "lease, timer, positions, hand orders since 2026-12-03T21:12:41Z, cash check against 0.00",
+  "preopen_lease_line": "git pull --rebase; lease take (exit 5: stop, the standby holds the lease); when it prints changed true: run selfcheck FIRST, then git add state/earnings/trader_lease.json, commit, push (L010: the lease commit went unchecked on 12/02 and 12/03; a third miss becomes a proposal at Friday's scorecard)",
+  "if_still_empty_and_flat": "short form at every run (P112); Friday window is Fri pm / Mon am; no Friday spread scan in the short form",
+  "if_funded_or_a_position": "the full text from that check-in; every gate candidate carries account_read_utc (P111); the breaker hold still stands until his words",
+  "reflection": "nothing to score (no name priced on 12/03); the weekly scorecard runs as usual with the week's cost line (12/01 to 12/04), the implemented_not_verified count, the largest one-day loss share and the scan-coverage line; PLAN.md section 1 updated; check the day's first call against the 4 to 5 dollar expectation",
+  "switches": "standby exit Fri 07:25 PT, plain alert Fri 08:00 PT, standby entry Fri 12:05 PT (all set); on Friday they move to Mon 12/07"
  }
 }

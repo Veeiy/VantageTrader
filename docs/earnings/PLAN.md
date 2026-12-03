@@ -265,6 +265,15 @@ larger than the account. No money in or out.
   (a) from the transcripts of two weeks, do the rewrites follow the wakes or the clock; (b) price
   one firing in a fresh session that reads the repo (the texts already live there) against one
   wake of the head session. Go or no-go written into FINDINGS.md; no schedule change before it.
+  Two days of data (2026-12-03), not a conclusion: on 12/02 the tool list was re-sent at 6 wakes
+  and each was a rewrite; on 12/03 it was re-sent at no wake before 11:18 PT and there was no
+  rewrite (the one cold call inside a wake came with the summarization of the session's context,
+  902k to 159k tokens, which writes a new conversation whatever the tool list does); the first
+  call of the 10 later wakes was warm. Saturday also prices: (c) the first call of the day, which
+  costs in proportion to the conversation ($12 at 784k tokens on 12/03; expected near $4 to $5 on
+  12/04 at 250k to 300k); (d) the cache margin: the hourly gaps were 3,572 to 3,598 s against a
+  3,600 s cache life, warm by 2 to 28 seconds; (e) whether the scan should count tool-list
+  re-sends and summarizations apart from rewrites.
 
 ## Sources
 - Muravyev and Ni, "Why do option returns change sign from day to night?", Journal of Financial
