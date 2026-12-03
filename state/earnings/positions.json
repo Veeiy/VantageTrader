@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03T14:37:01Z",
+ "as_of": "2026-12-03T15:16:32Z",
  "account_value": 0.0,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -495,7 +495,7 @@
   "note": "Brad added 800. No new trade: the entry window closed at 12:35 PT and nothing else on the list has edge. The money is the exit cushion."
  },
  "hand_order_watch": {
-  "last_query_utc": "2026-12-03T14:36:13Z",
+  "last_query_utc": "2026-12-03T15:16:21Z",
   "known_hand_order_ids": [
    "6afb68fd-21cf-47fd-a743-31dc2466a80c",
    "6afb6910-9fcc-44e9-8235-050faabbdeac",
@@ -4090,5 +4090,20 @@
   "scan": "calendar and both scanner calls saved to state/earnings/scan/2026-12-03/watchlist.json: 23 scanner rows, 11 names in the window, two non-earnings hits (BHF, NLY); nothing priced",
   "not_run": "vol analyst, news agent, paper desk, account watch, pilot timer"
  },
- "pilot_2026-12-03": "pilot: not run, account under the floor"
+ "pilot_2026-12-03": "pilot: not run, account under the floor",
+ "check_2026-12-03_0716_hourly": {
+  "at_utc": "2026-12-03T15:16:32Z",
+  "kind": "hourly",
+  "form": "short form (P112): under 400 and flat at this read",
+  "account_read_utc": "2026-12-03T15:16:26Z",
+  "portfolio": {
+   "total_value": 0.0,
+   "cash": 0.0,
+   "buying_power": 0.0
+  },
+  "balance": "0.00 against 0.00: no change",
+  "positions": "no option position, no shares",
+  "hand_orders": "none since 2026-12-03T14:36:13Z (option and equity orders, agent_initiated false)",
+  "not_run": "account watch, paper desk, last-look timer"
+ }
 }
