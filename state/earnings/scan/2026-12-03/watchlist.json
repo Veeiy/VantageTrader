@@ -356,5 +356,6 @@
    }
   ]
  },
- "decision_0637": "no entry possible: account value 0.00 is under the engine floor of 400, and the breaker hold stands. Nothing priced."
+ "decision_0637": "no entry possible: account value 0.00 is under the engine floor of 400, and the breaker hold stands. Nothing priced.",
+ "midday_0945": "short form (P112): account value 0.00 and flat at the 17:45Z read; no re-quote, no analyst; nothing priced"
 }
