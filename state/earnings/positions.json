@@ -4195,6 +4195,7 @@
   "positions": "no option position, no shares",
   "hand_orders": "none since 2026-12-03T19:18:44Z (option and equity orders, agent_initiated false)",
   "not_run": "account watch, paper desk, last-look timer",
-  "decision": "no_trade: account under the floor (recorded in the watchlist file and pushed)"
+  "decision": "no_trade: account under the floor (recorded in the watchlist file and pushed)",
+  "switch": "standby entry moved to Fri 2026-12-04 12:05 PT (enabled), at 19:47:55Z"
  }
 }
