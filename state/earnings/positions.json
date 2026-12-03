@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03T13:53:45Z",
+ "as_of": "2026-12-03T14:37:01Z",
  "account_value": 0.0,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -495,7 +495,7 @@
   "note": "Brad added 800. No new trade: the entry window closed at 12:35 PT and nothing else on the list has edge. The money is the exit cushion."
  },
  "hand_order_watch": {
-  "last_query_utc": "2026-12-03T13:53:28Z",
+  "last_query_utc": "2026-12-03T14:36:13Z",
   "known_hand_order_ids": [
    "6afb68fd-21cf-47fd-a743-31dc2466a80c",
    "6afb6910-9fcc-44e9-8235-050faabbdeac",
@@ -4070,5 +4070,25 @@
   "empty_account": "under 400 and flat at this read: the short form applies at the next check-in unless its own read differs (P112)",
   "breaker": "halted, held until his words",
   "message_to_brad": "none (nothing is wrong)"
- }
+ },
+ "check_2026-12-03_0636_exit": {
+  "at_utc": "2026-12-03T14:37:01Z",
+  "by": "the in-session timer (06:36 PT)",
+  "lease": "head, unchanged",
+  "account_read_utc": "2026-12-03T14:36:20Z",
+  "portfolio": {
+   "total_value": 0.0,
+   "cash": 0.0,
+   "buying_power": 0.0
+  },
+  "balance": "0.00 against 0.00: no change",
+  "positions": "no option position, no shares, no open order",
+  "hand_orders": "none since 13:53:28Z",
+  "exits": "none due",
+  "form": "short form (P112): under 400 and flat at this read",
+  "switches": "standby exit moved to Fri 2026-12-04 07:25 PT, plain alert to Fri 2026-12-04 08:00 PT (both enabled)",
+  "scan": "calendar and both scanner calls saved to state/earnings/scan/2026-12-03/watchlist.json: 23 scanner rows, 11 names in the window, two non-earnings hits (BHF, NLY); nothing priced",
+  "not_run": "vol analyst, news agent, paper desk, account watch, pilot timer"
+ },
+ "pilot_2026-12-03": "pilot: not run, account under the floor"
 }
