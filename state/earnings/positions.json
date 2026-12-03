@@ -2154,14 +2154,14 @@
   "SPY": "-3.1% (693.56): hard macro veto level"
  },
  "hub": {
-  "refreshed_utc": "2026-12-02T21:26:38Z",
+  "refreshed_utc": "2026-12-03T21:20:50Z",
   "book": {
-   "version": 28,
-   "blob": "6de80ee9619526fb7013df2ab55992db"
+   "version": 29,
+   "blob": "8ba87f97e8aacdb18f7d9b88ded59720"
   },
   "model": {
-   "version": 29,
-   "blob": "f0227510118cda06677eb30b410e2db8"
+   "version": 30,
+   "blob": "d246f7665282212b2c784f14cb8acab3"
   },
   "spots": 12,
   "quotes": 8,
@@ -4254,7 +4254,8 @@
   "tasks": "the seven trading tasks enabled, last runs succeeded (get_trigger on each id, 21:13Z); the three switches stand at Fri 12/04 07:25, 08:00 and 12:05 PT",
   "ledger": "evidence L010 neutral (11 of 12 commits checked); no proposal, no rule change",
   "awaiting_brad": "his answer on the empty account (pause / paper only / full cycle / watch on); hard limits P109, P092, P053, P050",
-  "brad_report": "none: Thursday, nothing changed since the 12/02 report; the cost line goes into Friday's scorecard"
+  "brad_report": "none: Thursday, nothing changed since the 12/02 report; the cost line goes into Friday's scorecard",
+  "hub": "book v29, model v30, refreshed 21:20:50Z (a ledger row was added); the export read clean (no account number, no banking detail); the spots document already matched (IWM, SPY) and was not rewritten"
  },
  "friday_2026-12-04": {
   "preopen_0552": "lease, timer, positions, hand orders since 2026-12-03T21:12:41Z, cash check against 0.00",
