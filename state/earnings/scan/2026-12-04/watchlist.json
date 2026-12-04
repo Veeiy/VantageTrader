@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-04",
+ "window": "2026-12-04 after the close and 2026-12-07 before the open (Friday: a weekend hold)",
+ "expiry": "2026-12-11",
+ "form": "SHORT FORM (P112): account value 0.00 and flat at the 14:36Z read; rows saved, nothing priced, no analyst, no news agent, no paper desk, no Friday spread scan",
+ "breaker": "halted (held by the gate input): no opening order; a paper record only for a name whose sole block is the breaker (P089)",
+ "account_read_utc": "2026-12-04T14:36:30Z",
+ "account_value": 0.0,
+ "calendar_pm": [],
+ "calendar_am_next": [],
+ "calendar_other": {
+  "2026-12-04 am (already reported)": [
+   "NTIOF"
+  ],
+  "2026-12-07 pm (Monday's window)": [
+   "TOL"
+  ]
+ },
+ "scanner_at_utc": "2026-12-04T14:36:55Z",
+ "scanner_total": 3,
+ "scanner_rows": [
+  {
+   "symbol": "TOL",
+   "ivRank": 0.6028,
+   "frontIV": 0.4794,
+   "backIV": 0.3777,
+   "date": "2026-12-07",
+   "timing": "pm"
+  },
+  {
+   "symbol": "HUBG",
+   "ivRank": 0.9526,
+   "frontIV": 0.8841,
+   "backIV": 0.9309,
+   "date": "2026-12-04",
+   "timing": "unknown"
+  },
+  {
+   "symbol": "MEI",
+   "ivRank": 0.6067,
+   "frontIV": 2.1396,
+   "backIV": 1.3323,
+   "date": "2026-12-04",
+   "timing": "unknown"
+  }
+ ],
+ "in_window": [],
+ "timing_unknown": [
+  "HUBG",
+  "MEI"
+ ],
+ "skipped": [
+  {
+   "symbol": "NTIOF",
+   "why": "reported before today's open; not on the scanner list (options volume under 1500 a day or price under 10)"
+  },
+  {
+   "symbol": "TOL",
+   "why": "reports Monday after the close: Monday's window, not this one"
+  }
+ ],
+ "to_analyst": [],
+ "names": [
+  {
+   "symbol": "HUBG",
+   "timing": "unknown",
+   "date": "2026-12-04",
+   "status": "not priced: empty account; timing not confirmed"
+  },
+  {
+   "symbol": "MEI",
+   "timing": "unknown",
+   "date": "2026-12-04",
+   "status": "not priced: empty account; timing not confirmed"
+  }
+ ],
+ "non_earnings_screen": {
+  "at_utc": "2026-12-04T14:36:55Z",
+  "hits": [
+   {
+    "symbol": "BMY",
+    "ivRank": 0.83,
+    "iv30_over_hv10": 1.1547,
+    "last": 64.32,
+    "status": "not priced: empty account; not news-checked"
+   },
+   {
+    "symbol": "BHF",
+    "ivRank": 0.9842,
+    "iv30_over_hv10": 1.461,
+    "last": 44.4,
+    "status": "not priced: empty account; not news-checked"
+   },
+   {
+    "symbol": "NLY",
+    "ivRank": 0.801,
+    "iv30_over_hv10": 1.4251,
+    "last": 17.745,
+    "status": "not priced: empty account; not news-checked"
+   }
+  ]
+ },
+ "decision_0637": "no entry possible: account value 0.00 is under the engine floor of 400, and the breaker hold stands. Nothing priced. No name on the calendar reports tonight or Monday before the open."
+}
