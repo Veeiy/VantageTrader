@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04T21:25:37Z",
+ "as_of": "2026-12-04T21:26:41Z",
  "account_value": 0.0,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -2154,14 +2154,14 @@
   "SPY": "-3.1% (693.56): hard macro veto level"
  },
  "hub": {
-  "refreshed_utc": "2026-12-03T21:20:50Z",
+  "refreshed_utc": "2026-12-04T21:26:21Z",
   "book": {
-   "version": 29,
-   "blob": "8ba87f97e8aacdb18f7d9b88ded59720"
+   "version": 30,
+   "blob": "ffd739855e63d3bbf3da5cfab21d2d63"
   },
   "model": {
-   "version": 30,
-   "blob": "d246f7665282212b2c784f14cb8acab3"
+   "version": 31,
+   "blob": "cb35e3ca6a009ae47f823394270e85b8"
   },
   "spots": 12,
   "quotes": 8,
@@ -4486,7 +4486,8 @@
   "tasks": "the seven trading tasks enabled, last runs succeeded (get_trigger on each id, about 21:15Z); the standby exit switch and the plain alert stand at Mon 12/07 07:25 and 08:00 PT (get_trigger, about 21:20Z), the standby entry switch at Mon 12/07 12:05 PT (update_trigger response, 19:47:07Z); the Saturday research task is enabled for 2026-12-05 09:00 PT",
   "noted_not_changed": "the stored prompts of the two standby switches still say \"max $350 per name\", and the entry one says to skip Fridays. Both err on the careful side and FAILOVER.md overrides them. This run edits a task only to carry out an approved proposal, so nothing was edited; on Saturday's list.",
   "ledger": "evidence L010 supports (12 of 12 commits checked, the lease commit included); no proposal, no rule change",
-  "awaiting_brad": "his answer on the empty account (pause / paper only / full cycle / watch on); hard limits P109, P092, P053, P050"
+  "awaiting_brad": "his answer on the empty account (pause / paper only / full cycle / watch on); hard limits P109, P092, P053, P050",
+  "hub": "book v30, model v31, refreshed 21:26:21Z (a ledger row was added); the export read clean (no account number, no banking detail); the spots document already matched (IWM, SPY) and was not rewritten; the two old files were deleted after the batch"
  },
  "monday_2026-12-07": {
   "preopen_0552": "lease, timer, positions, hand orders since 2026-12-04T21:12:34Z, cash check against 0.00",
