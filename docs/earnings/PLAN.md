@@ -8,19 +8,31 @@ at what size, what is only tested, and what has to be true before anything grows
 by ledgered decisions (`state/earnings/proposals.jsonl`), not by mood.
 
 ## 1. Where things stand
-- Live record (2026-11-27): 18 closed trades, 10 wins, +$96 since the start (-$259 this week).
-  The week's one live trade was DKS, an owner-lane fly through four waived gates: -$275. The
-  agent's own gates opened nothing. The same-day pilot stays at -$28 on 3 trades.
+- Live record (2026-12-04): 19 closed trades, 11 wins, +$109 since the start (+$13 this week, all
+  of it Brad's own sale of his last 5 ANT shares). The agent opened nothing this week on any
+  line. The same-day pilot stays at -$28 on 3 trades.
+- The account is empty: $0 and flat since Tuesday 2026-12-01, 07:06 PT. Brad moved $990 out on
+  11/27 and the last $466.89 out on 12/01. Under $400 the engine halts on its own rule, so
+  nothing trades whatever the breaker says. Every scheduled run takes its short form (P112)
+  until a balance read shows $400 or more, or any position or order: the balance, the hand-order
+  check, the scan saved, nothing priced. His words change that: "full cycle", "paper only",
+  "watch on", "pause".
 - The account breaker has been halted since 2026-11-24 (three losses in a row, one of them
-  Brad's ANT stock trade). It lifts on his words only: "reset breaker", or "yes P092" to count
-  option structures only.
-- Account $1,453 on 2026-11-27; buying power $994. Brad's 5 ANT shares are 31% of it at cost,
-  just over his 30% per-name ceiling, which the gate now applies to every entry (P103): at this
-  size no name may risk more than $436.
-- Still no proven edge: 18 trades is too few. Fills, not signals, decide the small trades. Paper,
-  kept apart since 2026-11-25: the same-day desk is -$1,021 at the mid over 78 flies (-$2,941 to
-  -$3,801 at the natural); this week's nine skipped earnings names sum to -$1,126 at 1x after
-  cost, so the gates earned their keep.
+  Brad's ANT stock trade). The engine's own count went back to 0 when his ANT sale closed as a
+  winner on 11/29; the halt is held by the gates' input until his words: "reset breaker", "yes
+  P092" to count option structures only, "yes P109" or "no P109" on whether a halt outlasts a
+  winner.
+- When money comes back, the 30% per-name ceiling sets the size (P103; in the pilot's gate too
+  since P107). At $467 it was $140 a name and none of the week's floor flies ($195 to $517 at
+  risk) fit under it.
+- Still no proven edge: 19 trades is too few. Fills, not signals, decide the small trades. Paper,
+  kept apart since 2026-11-25: the same-day desk is -$984 at the mid over 92 flies (-$3,154
+  crossing); this week's seven skipped earnings names sum to -$61 at the prints and -$725 after
+  a 7% cost at one contract, and one name (MDB, -$1,115) carries that.
+- What watching costs, in list-price usage (a comparison unit, not a bill): about $201 this
+  week, $110 of it on the three empty days with no agent running. It is the head session's own
+  conversation written to the cache again at wakes, not work the short form could skip (section
+  9, item 9; go or no-go on Saturday 2026-12-05).
 - Research 2026-11-28: the replay holds 206 clean events. The premium is still there (short
   straddle +7.0% of the straddle, t 2.4, down from +10.0%) and the capped fly makes $24 before
   costs (t 2.3), but costs take it: -$7.7 a fly at a 7% cost at the $600 cap (se $10.5), about
@@ -274,6 +286,16 @@ larger than the account. No money in or out.
   12/04 at 250k to 300k); (d) the cache margin: the hourly gaps were 3,572 to 3,598 s against a
   3,600 s cache life, warm by 2 to 28 seconds; (e) whether the scan should count tool-list
   re-sends and summarizations apart from rewrites.
+  Third day (2026-12-04), still not a conclusion: (c) held, the first call cost $4.20 at 294k
+  tokens. Seven rewrites, $23.58. The tool list was re-sent at six wakes: five were followed 1
+  to 4 seconds later by a rewrite (07:16, 08:16, 09:16, 09:45 and 10:16 PT, about $20), the
+  sixth (06:46 PT) by the 06:48 summarization of the context. The other rewrite came with the
+  09:47 summarization (the two together about $4). The five wakes with no re-send (06:36,
+  11:16, 11:46, 12:16 and 13:12 PT) started warm at $0.11 to $0.20, and the hourly gaps stayed
+  warm at 3,575 to 3,588 s. Evidence for (e): split that way, the re-sends alone sit right on
+  P113's $20 line; the measure keeps the scan's own count ($23.58) and its definition is not
+  changed while the five days run. P113 after two of its five days: rewrites $2 and $24 (over
+  $20 on one), agents $0 on both.
 
 ## Sources
 - Muravyev and Ni, "Why do option returns change sign from day to night?", Journal of Financial

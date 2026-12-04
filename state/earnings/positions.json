@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04T20:16:08Z",
+ "as_of": "2026-12-04T21:25:37Z",
  "account_value": 0.0,
  "cap_total_max_loss": 466.89,
  "execution": {
@@ -495,7 +495,7 @@
   "note": "Brad added 800. No new trade: the entry window closed at 12:35 PT and nothing else on the list has edge. The money is the exit cushion."
  },
  "hand_order_watch": {
-  "last_query_utc": "2026-12-04T20:15:59Z",
+  "last_query_utc": "2026-12-04T21:12:34Z",
   "known_hand_order_ids": [
    "6afb68fd-21cf-47fd-a743-31dc2466a80c",
    "6afb6910-9fcc-44e9-8235-050faabbdeac",
@@ -4422,5 +4422,79 @@
   "positions": "no option position, no shares",
   "hand_orders": "none since 2026-12-04T19:46:45Z (option and equity orders, agent_initiated false)",
   "not_run": "account watch, paper desk, last-look timer"
+ },
+ "reflection_2026-12-04": {
+  "at_utc": "2026-12-04T21:25:37Z",
+  "form": "short (P112), with the weekly scorecard",
+  "realized_by_agent_usd": 0.0,
+  "week_usd": 13.06,
+  "week_note": "all of it Brad's own sale of his last 5 ANT shares (Sunday evening 11/29 PT); the agent placed, reviewed and closed nothing",
+  "since_start_usd": 108.69,
+  "account_value": 0.0,
+  "account_read_utc": "2026-12-04T21:21:03Z",
+  "balance_reads_today": "12 at 12 task firings (05:53 to 13:20 PT): every one 0 and flat; the entry backup's \"covered\" leaned on a read 2 minutes old; the reflection read twice (13:13 and 13:20 PT)",
+  "hand_orders": "none since 00:00 UTC (option and equity, agent_initiated false; queried after the 21:12:34Z clock read)",
+  "closes": {
+   "SPY": 728.14,
+   "QQQ": 654.5561,
+   "IWM": 275.83,
+   "note": "last regular trades 20:59:59Z; changes against the official 12/03 closes 739.18, 672.16, 276.71: -1.49%, -2.62%, -0.32%",
+   "VIX_settle": 21.67,
+   "VIX_settle_venue_time": "16:15:01 ET",
+   "VIX_settle_note": "+17.4% from 18.46; two earlier reads stamped 16:13:01 and 16:13:31 ET (21.8, 21.79) were not written",
+   "VIX_0725_bar_open": 21.27,
+   "VIX_0725_note": "+15.2% from 18.46: inside v1.14's soft band (up 15% to under 25%, VIX under 30); no gate ran (short form)"
+  },
+  "same_hours": {
+   "SPY": "-0.26%",
+   "QQQ": "-0.08%",
+   "IWM": "-0.17%"
+  },
+  "scored": "nothing: no name was priced on 12/03",
+  "scan": "3 scanner rows, 0 in window, 2 timing unknown (HUBG, MEI), non-earnings hits BMY, BHF and NLY; nothing priced (state/earnings/scan/2026-12-04/watchlist.json); TOL reports Mon 12/07 after the close",
+  "usage": {
+   "before_this_run_usd": 35.27,
+   "head_usd": 35.27,
+   "calls": 59,
+   "cold_starts": 8,
+   "cold_usd": 27.77,
+   "rewrites": 7,
+   "rewrite_usd": 23.58,
+   "subagents_usd": 0,
+   "first_call": "4.20 at a 294k conversation: inside the 4 to 5 dollars expected on Thursday",
+   "finding": "the tool list was re-sent at six wakes: five were followed 1 to 4 seconds later by a rewrite (07:16, 08:16, 09:16, 09:45, 10:16 PT, about 19.9), the sixth (06:46 PT) by the 06:48 summarization of the context; the other rewrite came with the 09:47 summarization (the two about 3.9). The five wakes with no re-send (06:36, 11:16, 11:46, 12:16, 13:12 PT) started warm at 0.11 to 0.20. Hourly gaps 3,575 to 3,588 s.",
+   "p113_day": "2 of 5 (2026-12-03 to 12-09): rewrites 2.02 then 23.58 (over 20 on 1 of 2 days), subagents 0 on both",
+   "week": "Mon 49.11, Tue 42.34, Wed 49.51, Thu 24.91, Fri 35.27: 201.14 at list prices, each before its reflection run; 109.69 on the three short-form days"
+  },
+  "scorecard": "state/earnings/reflections/scorecard_2026-12-04.md (week 11/30 to 12/04, five sessions); PLAN.md section 1 replaced with the 12/04 record, section 9 item 9 extended",
+  "scorecard_numbers": {
+   "implemented_not_verified": 43,
+   "largest_one_day_loss_share": "0: no losing day (the account fell by Brad's transfers only)",
+   "scan_coverage_last_replay": "21 of 23 priced names were on a watchlist (CRWD 0.86 and ZS 1.74 were not)",
+   "skipped_names_after_7pct_cost_1_contract": {
+    "RBRK": -104.4,
+    "CRDO": -30.65,
+    "GTLB": -115.5,
+    "M": -74.79,
+    "MDB": -1114.9,
+    "OKTA": 661.21,
+    "MRVL": 54.41,
+    "sum": -724.62
+   },
+   "grades": "A 15, A- 2, B+ 3, B 1, C+ 1, C 5, D 2 (29 decisions)"
+  },
+  "tasks": "the seven trading tasks enabled, last runs succeeded (get_trigger on each id, about 21:15Z); the standby exit switch and the plain alert stand at Mon 12/07 07:25 and 08:00 PT (get_trigger, about 21:20Z), the standby entry switch at Mon 12/07 12:05 PT (update_trigger response, 19:47:07Z); the Saturday research task is enabled for 2026-12-05 09:00 PT",
+  "noted_not_changed": "the stored prompts of the two standby switches still say \"max $350 per name\", and the entry one says to skip Fridays. Both err on the careful side and FAILOVER.md overrides them. This run edits a task only to carry out an approved proposal, so nothing was edited; on Saturday's list.",
+  "ledger": "evidence L010 supports (12 of 12 commits checked, the lease commit included); no proposal, no rule change",
+  "awaiting_brad": "his answer on the empty account (pause / paper only / full cycle / watch on); hard limits P109, P092, P053, P050"
+ },
+ "monday_2026-12-07": {
+  "preopen_0552": "lease, timer, positions, hand orders since 2026-12-04T21:12:34Z, cash check against 0.00",
+  "preopen_lease_line": "git pull --rebase; lease take (exit 5: stop, the standby holds the lease); when it prints changed true: run selfcheck FIRST, then git add state/earnings/trader_lease.json, commit, push (L010: followed on 12/04, 12 of 12)",
+  "if_still_empty_and_flat": "short form at every run (P112); Monday's window is Mon pm / Tue am; TOL reports Mon after the close (on the calendar since Friday), saved and not priced in the short form",
+  "if_funded_or_a_position": "the full text from that check-in; every gate candidate carries account_read_utc (P111); the breaker hold still stands until his words",
+  "reflection": "nothing to score (no name priced on 12/04); P113 day 3 of 5: the usage line with rewrites, split by tool-list re-sends and summarizations as on 12/04",
+  "switches": "standby exit Mon 07:25 PT, plain alert Mon 08:00 PT, standby entry Mon 12:05 PT (all set); on Monday they move to Tue 12/08",
+  "saturday_2026-12-05": "09:00 PT research: the trend-day filter test (H016, P075), the week's replay, the next 20 of P102, the universe file (P100, before 12/17), the cost go or no-go into FINDINGS.md (P113, PLAN.md section 9 item 9), and the two standby switch prompts (stale cap line, skip-Fridays line)"
  }
 }
