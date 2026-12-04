@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "holder": "head",
-  "since": "2026-12-03T13:53:28Z",
+  "since": "2026-12-04T13:53:28Z",
   "session": "session_018FLvMEhsok7fEKo5QjYahD",
   "reason": null,
   "history": [
@@ -107,6 +107,13 @@
       "date": "2026-12-02",
       "holder": "head",
       "since": "2026-12-02T13:53:39Z",
+      "session": "session_018FLvMEhsok7fEKo5QjYahD",
+      "reason": null
+    },
+    {
+      "date": "2026-12-03",
+      "holder": "head",
+      "since": "2026-12-03T13:53:28Z",
       "session": "session_018FLvMEhsok7fEKo5QjYahD",
       "reason": null
     }
