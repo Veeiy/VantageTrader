@@ -23,8 +23,9 @@ by ledgered decisions (`state/earnings/proposals.jsonl`), not by mood.
   P092" to count option structures only, "yes P109" or "no P109" on whether a halt outlasts a
   winner.
 - When money comes back, the 30% per-name ceiling sets the size (P103; in the pilot's gate too
-  since P107). At $467 it was $140 a name and none of the week's floor flies ($195 to $517 at
-  risk) fit under it.
+  since P107). At $467 it was $140 a name: three of the four floor flies priced this week ($195
+  to $517 at risk) were over it. The fourth (M, $136) fit and had only the breaker hold against
+  it, on a balance that had already gone to $0.
 - Still no proven edge: 19 trades is too few. Fills, not signals, decide the small trades. Paper,
   kept apart since 2026-11-25: the same-day desk is -$984 at the mid over 92 flies (-$3,154
   crossing); this week's seven skipped earnings names sum to -$61 at the prints and -$725 after

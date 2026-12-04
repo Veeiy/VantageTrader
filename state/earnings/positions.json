@@ -4432,7 +4432,7 @@
   "since_start_usd": 108.69,
   "account_value": 0.0,
   "account_read_utc": "2026-12-04T21:21:03Z",
-  "balance_reads_today": "12 at 12 task firings (05:53 to 13:20 PT): every one 0 and flat; the entry backup's \"covered\" leaned on a read 2 minutes old; the reflection read twice (13:13 and 13:20 PT)",
+  "balance_reads_today": "12 reads at 11 of the 12 task firings (05:53 to 13:20 PT), every one 0 and flat; the entry backup's \"covered\" leaned on a read 2 minutes old; the reflection read twice (13:13 and 13:20 PT)",
   "hand_orders": "none since 00:00 UTC (option and equity, agent_initiated false; queried after the 21:12:34Z clock read)",
   "closes": {
    "SPY": 728.14,
