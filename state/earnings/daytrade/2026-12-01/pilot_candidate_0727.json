@@ -1,0 +1,60 @@
+{
+ "symbol": "IWM",
+ "spot": 273.7,
+ "prev_close": 273.6,
+ "K": 274,
+ "expiry": "2026-12-01",
+ "call": {
+  "bid": 0.55,
+  "ask": 0.56
+ },
+ "put": {
+  "bid": 0.84,
+  "ask": 0.85
+ },
+ "wings": {
+  "call_strike": 275,
+  "put_strike": 273,
+  "call": {
+   "bid": 0.21,
+   "ask": 0.22
+  },
+  "put": {
+   "bid": 0.43,
+   "ask": 0.44
+  }
+ },
+ "same_hours_moves": [
+  0.007325,
+  -0.00447,
+  -0.009937,
+  -0.003357,
+  -0.016234,
+  -0.022515,
+  0.001357,
+  0.008075,
+  0.025521,
+  0.003227
+ ],
+ "event_ahead": false,
+ "macro_veto": false,
+ "exits_pending": false,
+ "circuit_breaker": "halted 2026-11-24 06:52 PT at three losses in a row; held until Brad's words (reset breaker, or yes P092)",
+ "account_value": 466.89,
+ "open_risk_usd": 0.0,
+ "buying_power": 466.89,
+ "open_intraday": 0,
+ "entries_today": 0,
+ "vix_0725": 20.46,
+ "vix_prev_close": 21.96,
+ "quotes_at_utc": "2026-12-01T15:27:30Z",
+ "leg_ids": {
+  "274C": "d735a8eb-28c3-49db-b933-cdbb803f1edd",
+  "274P": "a83ed4e5-3bcb-4245-a02f-0a9702198ae5",
+  "275C": "d8104efd-9495-4c65-a16f-d61dfd02ad30",
+  "273P": "29990846-4166-4e60-a9f6-9b853c607453",
+  "276C": "add0d9b9-9615-4186-9f18-2e73d8dfc100",
+  "272P": "4fbf3505-77b0-4529-a1ce-b31ea39b3a17"
+ },
+ "note": "VIX read at 15:27:16Z (07:27 PT). Wings at the strikes nearest 1x the 1.40 straddle: one strike out. The 272/276 pair was quoted too: 272P 0.21/0.22, 276C 0.07/0.08."
+}

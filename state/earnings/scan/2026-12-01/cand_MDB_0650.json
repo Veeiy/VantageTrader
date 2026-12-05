@@ -1,0 +1,31 @@
+{
+ "symbol": "MDB",
+ "timing": "pm",
+ "spot": 326.605,
+ "prev_close": 327.89,
+ "K": 327.5,
+ "call": {
+  "bid": 23.95,
+  "ask": 25.45
+ },
+ "put": {
+  "bid": 24.15,
+  "ask": 25.6
+ },
+ "hist_moves": [
+  0.128423,
+  0.379584,
+  0.222337,
+  -0.222393,
+  0.030306,
+  -0.135441
+ ],
+ "regime_20d": 0.0337,
+ "flags": [],
+ "macro_veto": false,
+ "circuit_breaker": "halted 2026-11-24 06:52 PT at three losses in a row; held until Brad's words (reset breaker, or yes P092)",
+ "account_value": 466.89,
+ "open_risk_usd": 0.0,
+ "buying_power": 466.89,
+ "note": "no news check yet: flags empty for the numbers only"
+}

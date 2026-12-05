@@ -1,0 +1,44 @@
+{
+ "symbol": "RBRK",
+ "timing": "pm",
+ "spot": 119.0575,
+ "prev_close": 112.89,
+ "K": 119.0,
+ "call": {
+  "bid": 7.4,
+  "ask": 8.3
+ },
+ "put": {
+  "bid": 7.1,
+  "ask": 8.5
+ },
+ "wings": {
+  "call_strike": 134,
+  "put_strike": 104,
+  "call": {
+   "bid": 2.0,
+   "ask": 2.85
+  },
+  "put": {
+   "bid": 2.0,
+   "ask": 2.5
+  }
+ },
+ "hist_moves": [
+  -0.006696,
+  -0.180508,
+  0.224904,
+  -0.010922,
+  -0.046623,
+  -0.130536
+ ],
+ "regime_20d": 0.04147,
+ "flags": [],
+ "macro_veto": false,
+ "circuit_breaker": "halted 2026-11-24 06:52 PT at three losses in a row; held until Brad's words (reset breaker, or yes P092)",
+ "tick": 0.05,
+ "account_value": 466.89,
+ "open_risk_usd": 0.0,
+ "buying_power": 466.89,
+ "note": "no news check run: the gate is expected to block on size; flags left empty for the numbers only"
+}

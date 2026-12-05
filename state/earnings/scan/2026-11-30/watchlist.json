@@ -1,0 +1,513 @@
+{
+ "date": "2026-11-30",
+ "window": "Mon 11/30 after the close and Tue 12/01 before the open",
+ "expiry": "2026-12-04",
+ "breaker": "halted (held by the gates' manual input since 11/30): paper only, no opening order whatever a gate prints",
+ "calendar_pm": [
+  "RBRK"
+ ],
+ "calendar_am_next": [
+  "VSTS",
+  "NIO",
+  "CPRT"
+ ],
+ "calendar_other": {
+  "CHA": "reported this morning (am 11/30): Friday's window",
+  "NAT": "reported this morning (am 11/30): Friday's window",
+  "tomorrow_pm_window": [
+   "NTAP",
+   "TCOM",
+   "CRDO",
+   "HQY",
+   "NCNO",
+   "OKTA",
+   "MDB",
+   "ASAN",
+   "MRVL",
+   "GTLB",
+   "BOX"
+  ]
+ },
+ "scanner_at_utc": "2026-11-30T14:39Z",
+ "scanner_total": 12,
+ "scanner_rows": {
+  "MDB": {
+   "earnings_date": "2026-12-01",
+   "timing": "pm",
+   "last": 324.875,
+   "avg_options_volume": 38635,
+   "ivRank": 0.728,
+   "frontIV": 1.2894,
+   "backIV": 0.855
+  },
+  "OKTA": {
+   "earnings_date": "2026-12-01",
+   "timing": "pm",
+   "last": 212.97,
+   "avg_options_volume": 12371,
+   "ivRank": 0.796,
+   "frontIV": 1.1882,
+   "backIV": 0.799
+  },
+  "NTAP": {
+   "earnings_date": "2026-12-01",
+   "timing": "pm",
+   "last": 174.68,
+   "avg_options_volume": 4393,
+   "ivRank": 0.865,
+   "frontIV": 0.8518,
+   "backIV": 0.6817
+  },
+  "MRVL": {
+   "earnings_date": "2026-12-01",
+   "timing": "pm",
+   "last": 146.21,
+   "avg_options_volume": 112377,
+   "ivRank": 0.659,
+   "frontIV": 1.1646,
+   "backIV": 0.869
+  },
+  "CRDO": {
+   "earnings_date": "2026-12-01",
+   "timing": "pm",
+   "last": 122.87,
+   "avg_options_volume": 24605,
+   "ivRank": 0.758,
+   "frontIV": 1.4172,
+   "backIV": 1.1266
+  },
+  "RBRK": {
+   "earnings_date": "2026-11-30",
+   "timing": "pm",
+   "last": 116.92,
+   "avg_options_volume": 8238,
+   "ivRank": 0.713,
+   "frontIV": 1.0907,
+   "backIV": 0.7768
+  },
+  "BMA": {
+   "earnings_date": "2026-11-30 (scanner only; the calendar had it on 11/25 pm and does not list it today)",
+   "timing": "unknown",
+   "last": 53.88,
+   "avg_options_volume": 6760,
+   "ivRank": 0.662,
+   "frontIV": 0.9138,
+   "backIV": 0.642
+  },
+  "BOX": {
+   "earnings_date": "2026-12-01",
+   "timing": "pm",
+   "last": 45.6309,
+   "avg_options_volume": 3176,
+   "ivRank": 0.935,
+   "frontIV": 0.6873,
+   "backIV": 0.5962
+  },
+  "GTLB": {
+   "earnings_date": "2026-12-01",
+   "timing": "pm",
+   "last": 45.5875,
+   "avg_options_volume": 15260,
+   "ivRank": 0.788,
+   "frontIV": 1.1703,
+   "backIV": 0.7888
+  },
+  "TCOM": {
+   "earnings_date": "2026-12-01",
+   "timing": "pm",
+   "last": 41.38,
+   "avg_options_volume": 4182,
+   "ivRank": 0.661,
+   "frontIV": 0.4935,
+   "backIV": 0.3998
+  },
+  "CPRT": {
+   "earnings_date": "2026-12-01",
+   "timing": "am",
+   "last": 32.74,
+   "avg_options_volume": 4595,
+   "ivRank": 0.809,
+   "frontIV": 0.5143,
+   "backIV": 0.454
+  },
+  "SMMT": {
+   "earnings_date": "2026-12-01 (scanner only; get_earnings_results: last report 2026-11-04 pm, next 2027-02-22 unverified)",
+   "timing": "not a report",
+   "last": 17.78,
+   "pct_change_today": 0.6726,
+   "avg_options_volume": 20076,
+   "ivRank": 0.389,
+   "frontIV": 1.225,
+   "backIV": 0.8495
+  }
+ },
+ "in_window": [
+  {
+   "symbol": "RBRK",
+   "why": "calendar pm today and on the scanner",
+   "status": "to_analyst",
+   "spot_0639": 116.92,
+   "prev_close": 112.89,
+   "intraday_pct": 0.0357
+  },
+  {
+   "symbol": "CPRT",
+   "why": "calendar am tomorrow and on the scanner",
+   "status": "to_analyst",
+   "spot_0639": 32.74,
+   "prev_close": 33.2,
+   "intraday_pct": -0.0139
+  },
+  {
+   "symbol": "VSTS",
+   "why": "calendar am tomorrow; not on the scanner list (average options volume under 1,500 a day)",
+   "status": "skipped: scanner_dropped",
+   "spot_0639": 14.84
+  },
+  {
+   "symbol": "NIO",
+   "why": "calendar am tomorrow; not on the scanner list (last 2.795, under the $10 floor)",
+   "status": "skipped: scanner_dropped",
+   "spot_0639": 2.795
+  },
+  {
+   "symbol": "BMA",
+   "why": "scanner date 11/30 for the second scan running, never on the calendar for it; monthly expiries only at the 11/25 check",
+   "status": "dropped: earnings_date_unconfirmed, no_expiry"
+  },
+  {
+   "symbol": "SMMT",
+   "why": "scanner date 12/01 is stale: its last report was 11/04 and the next is 2027-02-22; +67% today on something else",
+   "status": "dropped: not_a_report"
+  }
+ ],
+ "skipped": [
+  "VSTS",
+  "NIO"
+ ],
+ "to_analyst": [
+  "RBRK",
+  "CPRT"
+ ],
+ "names": [
+  {
+   "symbol": "RBRK",
+   "timing": "pm",
+   "spot": 119.0575,
+   "prev_close": 112.89,
+   "intraday_pct": 0.05463,
+   "K": 119.0,
+   "strike_step": 1,
+   "straddle_mid": 15.65,
+   "straddle_pct": 0.13145,
+   "atm_spread_pct": 0.14696,
+   "hist_moves": [
+    -0.006696,
+    -0.180508,
+    0.224904,
+    -0.010922,
+    -0.046623,
+    -0.130536
+   ],
+   "avg_hist_move": 0.100031,
+   "median_hist_move": 0.08858,
+   "max_hist_move": 0.224904,
+   "n_hist": 6,
+   "regime_20d": 0.04147,
+   "edge_ratio": 0.8953,
+   "past_moves_beyond_breakevens": "3/6",
+   "quotes_at_utc": "2026-11-30T17:47:31Z",
+   "status": "analyzed",
+   "call": {
+    "id": "915323e6-b83d-435b-b4bf-2aa41f1d5385",
+    "bid": 7.4,
+    "ask": 8.3,
+    "oi": 4
+   },
+   "put": {
+    "id": "b8b447b1-537a-488f-b132-642139fee6d2",
+    "bid": 7.1,
+    "ask": 8.5,
+    "oi": 2
+   },
+   "wings_floor_0p9x": {
+    "call_strike": 134,
+    "put_strike": 104,
+    "call": {
+     "id": "e823fb68-b169-45f9-99e9-93d132436261",
+     "bid": 2.0,
+     "ask": 2.85
+    },
+    "put": {
+     "id": "9ce21297-bfe6-473f-be82-854c8acd09c2",
+     "bid": 2.0,
+     "ask": 2.5
+    },
+    "credit_mid": 10.975,
+    "credit_natural": 9.15,
+    "width": 15.0,
+    "max_loss_mid": 402.5,
+    "max_loss_natural": 585.0,
+    "breakevens": [
+     108.025,
+     129.975
+    ],
+    "tick": "0.05 below 3.00, 0.10 at/above 3.00 (min_ticks)"
+   },
+   "wings_1p5x": {
+    "call_strike": 142,
+    "put_strike": 96,
+    "call": {
+     "id": "9408fc83-cde4-49ed-88b5-1ebf1cc08a14",
+     "bid": 0.9,
+     "ask": 1.25
+    },
+    "put": {
+     "id": "bb051f67-91bf-4057-b1de-b90ec2b52616",
+     "bid": 0.9,
+     "ask": 1.15
+    },
+    "credit_mid": 13.55,
+    "credit_natural": 12.1,
+    "width": 23.0,
+    "max_loss_mid": 945.0,
+    "max_loss_natural": 1090.0,
+    "breakevens": [
+     105.45,
+     132.55
+    ],
+    "tick": "0.05 below 3.00, 0.10 at/above 3.00 (min_ticks)"
+   },
+   "gate": {
+    "run_at_utc": "2026-11-30T17:52Z",
+    "exit_code": 3,
+    "tier": "near_miss",
+    "blocked_by": [
+     "intraday_move_too_large",
+     "circuit_breaker",
+     "name_risk_cap",
+     "max_loss_exceeds_cap",
+     "exit_not_feasible"
+    ],
+    "gate_edge_ratio": 0.8951,
+    "name_cap_usd": 140.07,
+    "note": "both flies give the same five blocks; sector_same_direction was not supplied, so the 5 to 7% intraday band blocks"
+   },
+   "blocked": "intraday_move_5_to_7pct, name_risk_cap (30% ceiling 140.07), max_loss_exceeds_cap, exit_not_feasible, circuit_breaker",
+   "news_check": "not run: the name fails four rules besides the breaker, so there is no entry and no paper fly under P089",
+   "notes": "morning record (dropped at the 25% spread check, quotes 06:40 PT) kept under morning_0640",
+   "morning_0640": {
+    "symbol": "RBRK",
+    "timing": "pm",
+    "status": "dropped",
+    "blocked": "atm_spread_gt_25pct",
+    "spot": 115.76,
+    "intraday_pct": 0.02542,
+    "atm_spread_pct": 0.2895,
+    "K": 116,
+    "straddle_mid": 15.2,
+    "straddle_pct": 0.1313,
+    "body_quotes": "call 6.90/9.40 (OI 17), put 6.10/8.00 (OI 3) at 14:40:07Z",
+    "notes": "quotes ten minutes after the open; six past reports, so history would pass; re-priced at the 11:46 sweep for the paper record (P089), with a news check first if it passes the numbers"
+   }
+  },
+  {
+   "symbol": "CPRT",
+   "timing": "am",
+   "status": "dropped",
+   "blocked": "no_expiry",
+   "spot": 32.77,
+   "intraday_pct": -0.01295,
+   "notes": "no 2026-12-04 expiry; the earliest listed is 2026-12-18"
+  }
+ ],
+ "analyst": {
+  "quotes_at_utc": "2026-11-30T14:40:20Z",
+  "result": "neither passes: RBRK dropped at the 25% ATM spread check (28.95%, body legs with open interest of 17 and 3), CPRT has no 2026-12-04 expiry",
+  "caveat": "RBRK's quotes were taken ten minutes after the open: it is re-priced at the 11:46 sweep for the paper record",
+  "file": "state/earnings/scan/2026-11-30/batch_A/batch_A.json"
+ },
+ "non_earnings_screen": {
+  "at_utc": "2026-11-30T14:39Z",
+  "filters": "avg options volume >= 15000, last >= 10, ivRank >= 0.8, atmIv30Day / statVol10Day > 1.15",
+  "hits": {
+   "XLP": [
+    0.841,
+    1.335
+   ],
+   "NLY": [
+    1.0,
+    1.482
+   ]
+  },
+  "note": "[ivRank, IV30 over HV10]. Not news-checked (P098: the breaker is halted, no entry is possible)."
+ },
+ "macro_0639": {
+  "at_utc": "2026-11-30T14:39:09Z",
+  "SPY": 0.0044,
+  "QQQ": 0.0089,
+  "IWM": 0.0013,
+  "VIX": 23.45,
+  "VIX_prev_close": 23.81,
+  "VIX_change": -0.0151,
+  "tier1_before_next_exit": "none (no FOMC decision, CPI or payrolls between now and Tue 06:45 PT; payrolls are Fri 12/04)",
+  "note": "no veto at 06:39 PT"
+ },
+ "decision_0641": {
+  "at_utc": "2026-11-30T14:41Z",
+  "decision": "no_trade",
+  "reasons": [
+   "account breaker halted (held)",
+   "no name passes the numbers: RBRK spread, CPRT no expiry"
+  ]
+ },
+ "midday_0946": {
+  "at_utc": "2026-11-30T17:46:18Z",
+  "RBRK": {
+   "spot": 119.02,
+   "prev_close": 112.89,
+   "intraday_pct": 0.0543,
+   "K": 119,
+   "call": {
+    "bid": 7.4,
+    "ask": 8.3,
+    "oi": 4
+   },
+   "put": {
+    "bid": 7.5,
+    "ask": 8.3,
+    "oi": 2
+   },
+   "straddle_mid": 15.75,
+   "straddle_pct": 0.1323,
+   "atm_spread_pct": 0.1079,
+   "n_past_reports": 6,
+   "status": "passes the rule that dropped it this morning (spread 10.8%, was 29%) and has 6 past reports: sent to the analyst (batch B) for history, regime and wings",
+   "note": "a 1.5x fly on a 15.75 straddle is some 24 points wide: far above the 140.07 name ceiling at this account size, so the gate is expected to block it on the name cap as well as the breaker"
+  },
+  "CPRT": {
+   "spot": 32.555,
+   "intraday_pct": -0.0194,
+   "status": "still no 2026-12-04 expiry: dropped"
+  },
+  "macro": {
+   "at_utc": "2026-11-30T17:46:16Z",
+   "SPY": 0.0063,
+   "QQQ": 0.0121,
+   "IWM": 0.0001,
+   "VIX": 22.31,
+   "VIX_prev_close": 23.81,
+   "VIX_change": -0.063,
+   "note": "no veto at 09:46 PT"
+  },
+  "hand_orders_since_0916": "none",
+  "breaker": "halted (held): no opening order whatever the gate prints"
+ },
+ "analyst_midday": {
+  "quotes_at_utc": "2026-11-30T17:47Z",
+  "file": "state/earnings/scan/2026-11-30/batch_B/batch_B.json",
+  "result": "RBRK edge 0.895 (near-miss tier), spread 14.7%, +5.5% on the day; floor fly 104/119/134 max loss 585 natural, 1.5x fly 96/119/142 max loss 1,090 natural: neither fits 140.07"
+ },
+ "decision_0952": {
+  "at_utc": "2026-11-30T17:52Z",
+  "decision": "no_trade",
+  "reasons": [
+   "RBRK blocked by five rules, the breaker among them",
+   "CPRT no weekly expiry"
+  ],
+  "for_the_sweep": "nothing is breaker-only: the 11:46 sweep re-reads RBRK's intraday move and has no paper fly to book unless that changes and the size fits, which it cannot at 140.07"
+ },
+ "sweep_1147": {
+  "quotes_at_utc": "2026-11-30T19:47:38Z",
+  "macro": {
+   "at_utc": "2026-11-30T19:47:12Z",
+   "SPY": "+0.61% (732.77 vs 728.32)",
+   "QQQ": "+1.16% (658.52 vs 650.99)",
+   "IWM": "-0.09% (273.55 vs 273.79)",
+   "VIX": "22.14 at 19:47:16Z vs 23.81 (-7.0%)",
+   "veto": "none"
+  },
+  "RBRK": {
+   "spot": 117.13,
+   "prev_close": 112.89,
+   "intraday_move": 0.037559,
+   "K": 117,
+   "call": {
+    "id": "6048c492-c8a4-4721-827d-7e3413d24231",
+    "bid": 7.6,
+    "ask": 8.5
+   },
+   "put": {
+    "id": "430b4ea0-2a9e-4bae-9e66-b4217c1aece1",
+    "bid": 7.3,
+    "ask": 8.2
+   },
+   "straddle_mid": 15.8,
+   "straddle_pct": 0.134893,
+   "atm_spread": {
+    "call": 0.1118,
+    "put": 0.1161,
+    "straddle": 0.1139,
+    "worst": 0.1161
+   },
+   "edge_ratio": 0.872,
+   "tier": "near_miss",
+   "floor_fly_0p9x": {
+    "put_wing": 102,
+    "put_id": "fd64c607-19e3-4e51-a4b1-cfa64891e0aa",
+    "put": {
+     "bid": 1.75,
+     "ask": 2.75
+    },
+    "call_wing": 132,
+    "call_id": "b7d03f87-c74c-4105-8aa4-363fa72917c4",
+    "call": {
+     "bid": 2.35,
+     "ask": 3.2
+    },
+    "width": 15,
+    "width_over_straddle": 0.9494,
+    "credit_mid": 10.775,
+    "credit_natural": 8.95,
+    "max_loss_mid": 422.5,
+    "max_loss_floor": 508.7,
+    "max_loss_natural": 605.0,
+    "breakevens_mid": [
+     106.225,
+     127.775
+    ]
+   },
+   "gate": {
+    "input": "cand_RBRK_sweep.json",
+    "exit_code": 3,
+    "action": "no_trade",
+    "blocked_by": [
+     "circuit_breaker",
+     "name_risk_cap",
+     "max_loss_exceeds_cap",
+     "exit_not_feasible"
+    ],
+    "name_risk_cap": 140.07,
+    "contracts": 0,
+    "circuit_breaker_input": "breaker.hold_input"
+   },
+   "changed_since_0947": "the intraday move is back under 5% (3.8% against 5.5%), so that gate passes now; the three size blocks stand: the narrowest allowed fly risks 509 at the credit floor against a name cap of 140.07",
+   "breaker_only": false,
+   "paper_fly": "none (P089 books one only when the breaker is the sole block); no news check run, flags empty for the numbers only",
+   "wider_1p5x": "not re-quoted: it risks more than the floor fly, which already fails the cap"
+  },
+  "CPRT": "no weekly expiry (unchanged)"
+ },
+ "decision_1147": {
+  "at_utc": "2026-11-30T19:48:15Z",
+  "decision": "no_trade",
+  "sweep": "final (11:46 PT run)",
+  "reasons": [
+   "RBRK: circuit_breaker (held), name_risk_cap, max_loss_exceeds_cap, exit_not_feasible",
+   "CPRT: no weekly expiry"
+  ],
+  "orders": "none placed, none reviewed",
+  "paper_records": "none: no name is blocked by the breaker alone",
+  "standby_entry_switch": "moved to Tue 2026-12-01 12:05 PT"
+ }
+}

@@ -1,0 +1,81 @@
+PAPER SCORING BRIEF (read-only). Date of this run: Wed 2026-12-02, after the close.
+
+You are a read-only analyst for an options trading record. You price six iron flies that were NOT traded,
+from option price history, so the reflection can say what each would have made or lost. Market data only.
+
+HARD LIMITS
+- Read-only. Never place, review, change or cancel any order. Never create or change an alert, a watchlist
+  or a scan. Never read accounts, positions, orders, portfolio or banking: you need none of them.
+- Never TSLA.
+- Use only these Robinhood tools (load their schemas with ToolSearch first, one call:
+  "select:mcp__Robinhood__get_option_chains,mcp__Robinhood__get_option_instruments,mcp__Robinhood__get_option_historicals,mcp__Robinhood__get_equity_historicals"):
+  get_option_chains, get_option_instruments, get_option_historicals, get_equity_historicals.
+- Write only inside your scratch folder: /home/user/VantageTrader/state/earnings/scan/2026-12-02/score_1201/
+  Do not edit any other file. Do not run git. No foreground wait longer than 240 seconds.
+- Do not guess a number. A leg with no bar at the needed time is written as missing, with the nearest
+  bars you did find and their times, and its row is marked "incomplete".
+
+THE SIX NAMES (expiry 2026-12-04 for all; entry day Tue 2026-12-01; exit day Wed 2026-12-02)
+  MDB   reported 12/01 after the close. No fly was priced live (edge ratio 1.445, blocked on edge).
+  OKTA  reported 12/01 after the close. No fly priced live (edge 1.269, blocked on edge).
+  MRVL  reported 12/01 after the close. No fly priced live (edge 1.232, blocked on edge).
+  CRDO  reported 12/01 after the close. Fly priced at the 11:48 PT sweep: 105P / 121 body / 137C (edge 0.921).
+  GTLB  reported 12/01 after the close. Fly priced at the sweep: 40P / 46 body / 52C (edge 0.736).
+  M     reported 12/02 before the open. Fly priced at the sweep: 22P / 25 body / 28C (edge 0.753).
+        M chain id bc9b7d65-cd82-40cc-adbf-a91547ae47bb. Leg ids: 25C 50632aa6-703a-4645-914c-c4f78f56447a,
+        25P 0aaaba09-2425-44f9-9d68-1866f00138ee, 28C 7a9eba73-ce43-45aa-9b1c-edc0184b0c3f,
+        22P b25c6afa-761d-49f2-a1b7-a4fb8af1899f.
+  Body leg ids from the morning read (use them only if the strike matches what you need):
+        MDB 327.5C f9d4180f-06b8-44a8-b512-0ec8cdd6e027, 327.5P 7214d50d-0267-43f6-98fa-f81661bc0693
+        OKTA 212.5C 33db7e7c-dae9-4a11-abf5-62d63c765837, 212.5P 95a3860a-53f9-4669-8b79-a6512ff8ea69
+        MRVL 148C 6748dc11-3fac-4daf-9de6-0000cd7e249e, 148P beb3c3c9-9126-4209-8827-09a425a996f8
+
+METHOD (the same as every earlier scoring in this record)
+1. Stock: get_equity_historicals, 30-minute bars, for 2026-12-01 and 2026-12-02. Record for each name the
+   CLOSE of the bar that begins 2026-12-01T20:30Z (the entry reference) and the OPEN and CLOSE of the bar
+   that begins 2026-12-02T15:00Z (07:00 PT, the exit reference), plus the open of the 14:30Z bar.
+2. Bodies.
+   - For CRDO, GTLB and M: the body of the sweep fly (121, 46, 25) for the "sweep" row.
+   - For the 1x and 2x rows of EVERY name: the listed strike nearest the stock's 20:30Z bar close
+     (the at-the-money strike at the close). For M that is very likely 25 again; say so if it is.
+3. Legs: find the instrument ids with get_option_instruments (expiry 2026-12-04; the contracts are still
+   active, not expired). Then get_option_historicals with 30-minute bars covering both days.
+   ENTRY price of a leg = the CLOSE of its bar that begins 2026-12-01T20:30Z.
+   EXIT price of a leg  = the OPEN of its bar that begins 2026-12-02T15:00Z. Also record that bar's CLOSE.
+   These are last-trade prints, not mids, and the legs are not simultaneous: say so in the method line.
+   If a leg's 20:30Z bar has no trade, use the last bar of 12/01 that has one and record its time.
+   If a bar's close looks like a stray print (far from its open and from the neighbouring bars), record
+   both the close and the open, use the more plausible one in the row, and say which and why.
+4. Straddle at entry = entry price of the body call + entry price of the body put (at-the-close body).
+   1x wings: the listed strikes nearest body - straddle and body + straddle.
+   2x wings: the listed strikes nearest body - 2 x straddle and body + 2 x straddle.
+   Record the real ratio (width / straddle) of each fly.
+5. For each fly (short the body call and put, long the two wings), per 1 contract:
+   credit_mid   = body call + body put - put wing - call wing   (entry prints)
+   exit_cost    = the same sum on the exit prints (exit bar OPENS)
+   pnl_mid_usd  = round((credit_mid - exit_cost) * 100)
+   pnl_after_cost_usd = pnl_mid_usd - 0.07 * credit_mid * 100     (7% of the entry credit)
+   pnl_at_exit_bar_close_usd = the same P/L with the exit bar CLOSES
+   max_loss_usd = (width - credit_mid) * 100, width = the wider side
+   Also: entry_spot, exit_spot (exit bar open), realized_move = exit_spot / entry_spot - 1,
+   implied_move = straddle / entry_spot, realized_over_implied = abs(realized_move) / implied_move.
+6. Rows to produce (15 at most):
+   MDB: 1x, 2x.   OKTA: 1x, 2x.   MRVL: 1x, 2x.
+   CRDO: sweep (105/121/137), 1x, 2x.   GTLB: sweep (40/46/52), 1x, 2x.   M: sweep (22/25/28), 1x, 2x.
+   trade_id: "<SYMBOL>-20261201-U1-sweep", "-1x", "-2x".
+
+OUTPUT
+Write /home/user/VantageTrader/state/earnings/scan/2026-12-02/score_1201/scores.json :
+{ "method": "<one paragraph>",
+  "names": { "<SYMBOL>": { "stock": {"entry_close":..,"exit_bar_open":..,"exit_bar_close":..,"open_1430Z":..},
+                           "body_at_close": .., "straddle_entry": ..,
+                           "legs": { "<strike><C|P>": {"id":"..","entry":..,"entry_bar":"<UTC begin>","exit_open":..,"exit_close":..,"note":".."} },
+                           "rows": [ {"trade_id":"..","strikes":[put_wing, body, call_wing],"width_over_straddle":..,
+                                      "credit_mid":..,"exit_cost":..,"pnl_mid_usd":..,"pnl_after_cost_usd":..,
+                                      "pnl_at_exit_bar_close_usd":..,"max_loss_usd":..,"entry_spot":..,"exit_spot":..,
+                                      "realized_move":..,"implied_move":..,"realized_over_implied":..,
+                                      "complete": true|false, "note":".."} ] } },
+  "problems": ["<anything missing, stale or odd, one line each>"] }
+Check every row's arithmetic once with a short python3 script that reads your own file (keep the script
+in the same folder). Then reply with ONE short message: the path, the number of complete rows, and for
+each row "trade_id: pnl_mid / pnl_after_cost / at bar close", plus the problems list. Nothing else.

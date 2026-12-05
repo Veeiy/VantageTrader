@@ -1,0 +1,44 @@
+{
+ "symbol": "GTLB",
+ "timing": "pm",
+ "spot": 46.025,
+ "prev_close": 46.22,
+ "K": 46.0,
+ "call": {
+  "bid": 2.8,
+  "ask": 3.2
+ },
+ "put": {
+  "bid": 2.75,
+  "ask": 3.3
+ },
+ "wings": {
+  "call_strike": 52.0,
+  "put_strike": 40.0,
+  "call": {
+   "bid": 0.85,
+   "ask": 1.2
+  },
+  "put": {
+   "bid": 0.7,
+   "ask": 0.85
+  }
+ },
+ "hist_moves": [
+  -0.105958,
+  -0.073545,
+  -0.127738,
+  -0.061798,
+  -0.02797,
+  0.0998
+ ],
+ "regime_20d": 0.0173,
+ "flags": [],
+ "macro_veto": false,
+ "circuit_breaker": "halted 2026-11-24 06:52 PT at three losses in a row; held until Brad's words (reset breaker, or yes P092)",
+ "tick": 0.05,
+ "account_value": 466.89,
+ "open_risk_usd": 0.0,
+ "buying_power": 466.89,
+ "note": "midday re-quote 09:46 to 09:47 PT; no news check yet (flags empty for the numbers only)"
+}
