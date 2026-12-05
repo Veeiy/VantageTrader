@@ -262,10 +262,41 @@ larger than the account. No money in or out.
   events is too thin to pass. (i) The verdict line is written first. Rows at other scales
   (1.05 and 1.43, the live range), at other caps ($436, none) and with the stdev the market
   really showed after the report are description, not a second try.
+  READ FOR THE RETEST, written 2026-12-05 09:07 PT before any report after 2026-11-28 is scored
+  (the reopen condition above asks for it): the remaining stdev at the exit is B x sqrt(sessions
+  left / 252), where B is the scanner's backIV in `scanner_rows` of the watchlist file of the
+  entry day E (`state/earnings/scan/<E>/watchlist.json`). No scale is fitted, to the replay or
+  to anything else. A name with no row on day E is out and counted. The rest is the method note
+  of 2026-11-28 unchanged ((a) to (c) and (e) to (i)), and the bar is the same. It runs once,
+  when 60 flies as traded on reports after 2026-11-28 have a row.
   (6) NEXT TEST, 2026-12-05: the pilot trend-day filter (P075, H016). Pass bar, written 2026-11-21: on the same-hours
   replay (60 or more sessions a fund, SPY, QQQ, IWM), flies on days with VIX up 8% or more at
   07:25 PT against the rest; it passes only if the kept days average +$10 a fly after costs with
   a per-day t of 2 on sessions it was not found in (line B's restart rule). Otherwise parked.
+  METHOD NOTE, written 2026-12-05 09:07 PT before the VIX series is set against any fly result
+  (the bar above is not touched; these are the choices it left open): (a) THE SAMPLE is the
+  same-hours replay as it stands, `state/earnings/daytrade/replay/raw_{SPY,QQQ,IWM}.jsonl`, 64
+  sessions a fund, 2026-08-18 to 2026-11-16, the flies `intraday_replay.py` builds and keeps by
+  default (clean entry prints; the pilot's gates are NOT applied). All 64 sessions come before
+  2026-11-20, the day the idea came from, and no VIX reading was ever set against them: all
+  count as sessions it was not found in. (b) THE READING is the open of the five-minute VIX bar
+  that begins at 07:25 PT (14:25Z to 2026-10-30, 15:25Z from 2026-11-02), the reading
+  `vix_log.json` records. Source: Yahoo ^VIX five-minute bars from 2026-09-14 (it keeps 60
+  sessions) and Robinhood index bars before that; the two are compared on five shared sessions
+  first, and if they differ by more than 0.5% of the level on any of them Robinhood is used for
+  all 64. THE PRIOR CLOSE is the official VIX close of the session before (Yahoo daily bar,
+  checked against the closes in `vix_log.json`). Change = reading / prior close - 1. BLOCKED
+  means +8.0% or more; the line is fixed. (c) THE RESULT of a fly is its 11:00 PT exit (line
+  B's exit) after the script's own round-trip cost (SPY $8, QQQ $8, IWM $5), by `pnl_at`: a bad
+  11:00 mark takes the nearest usable bar, as in every table since 2026-11-16. (d) THE
+  STATISTIC: per day, the mean of that day's flies; over the kept days, the mean, the standard
+  error across days and t = mean / se. It PASSES only if the kept days average +$10 or more AND
+  that t is 2 or more. A day with no reading is out and counted. (e) ALSO PRINTED, as the record
+  of P075's own measure and H016's own test and not as a second bar: the blocked days (count,
+  mean, worst day) and kept minus blocked with a Welch t across days. (f) DESCRIPTION ONLY, on
+  the same days: lines at 5% and 10%; the 10:00 and 12:00 PT exits; the flies the pilot's gates
+  pass; IWM alone. (g) The verdict line is written first. Every row states its count and its
+  worst day.
   (7) The non-earnings screen (P098, 2026-11-25): it runs every morning, has two live trades
   (NVDA -70.32, PCG +19.37) and no line in section 3. By 2026-12-12 it either gets a written
   recipe (structure, entry rule, exit) and starts section 5 at step 1, or the screen is dropped.
